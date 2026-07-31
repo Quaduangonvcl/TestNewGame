@@ -1,0 +1,28 @@
+CMakeFiles/rrolf-client.dir/workspaces/biggRoff.io/Shared/pb.c.obj: \
+  /workspaces/biggRoff.io/Shared/pb.c \
+  /workspaces/biggRoff.io/Shared/pb.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/stdint.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/stdint.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/bits/alltypes.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/assert.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/features.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/inttypes.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/inttypes.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/stdio.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/wasi/api.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/stddef.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/stddef.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/__stddef_header_macro.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/__stddef_ptrdiff_t.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/__stddef_size_t.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/__stddef_wchar_t.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/__stddef_null.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/__stddef_max_align_t.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/__stddef_offsetof.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/compat/stdlib.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/stdlib.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/alloca.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/compat/string.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/string.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/strings.h \
+  /workspaces/biggRoff.io/Client/../Shared/MagicNumber.h

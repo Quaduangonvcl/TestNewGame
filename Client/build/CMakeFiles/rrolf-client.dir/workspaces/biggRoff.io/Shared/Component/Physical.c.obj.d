@@ -1,0 +1,27 @@
+CMakeFiles/rrolf-client.dir/workspaces/biggRoff.io/Shared/Component/Physical.c.obj: \
+  /workspaces/biggRoff.io/Shared/Component/Physical.c \
+  /workspaces/biggRoff.io/Client/../Shared/Component/Physical.h \
+  /workspaces/biggRoff.io/Client/../Shared/Bitset.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/stdint.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/stdint.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/bits/alltypes.h \
+  /workspaces/biggRoff.io/Client/../Shared/Component/Common.h \
+  /workspaces/biggRoff.io/Client/../Shared/Entity.h \
+  /workspaces/biggRoff.io/Client/../Shared/Utilities.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/stdio.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/wasi/api.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/stddef.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/stddef.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/__stddef_header_macro.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/__stddef_ptrdiff_t.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/__stddef_size_t.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/__stddef_wchar_t.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/__stddef_null.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/__stddef_max_align_t.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/__stddef_offsetof.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/features.h \
+  /workspaces/biggRoff.io/Client/../Shared/Vector.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/compat/string.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/string.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/strings.h \
+  /workspaces/biggRoff.io/Client/../Shared/pb.h

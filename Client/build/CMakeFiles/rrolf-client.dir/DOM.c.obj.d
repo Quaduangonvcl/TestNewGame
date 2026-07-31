@@ -1,0 +1,21 @@
+CMakeFiles/rrolf-client.dir/DOM.c.obj: \
+  /workspaces/biggRoff.io/Client/DOM.c \
+  /workspaces/biggRoff.io/Client/../Client/DOM.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/stdint.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/stdint.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/bits/alltypes.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/emscripten.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/emscripten/emscripten.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/emscripten/em_asm.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/emscripten/em_js.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/emscripten/em_macros.h \
+  /workspaces/emsdk/upstream/lib/clang/24/include/stdbool.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/stdbool.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/emscripten/em_types.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/emscripten/promise.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/compat/stdlib.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/stdlib.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/features.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/alloca.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/emscripten/version.h \
+  /workspaces/emsdk/upstream/emscripten/cache/sysroot/include/emscripten/wget.h
