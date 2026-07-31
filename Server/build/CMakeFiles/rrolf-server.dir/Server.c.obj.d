@@ -1,8 +1,8 @@
 CMakeFiles/rrolf-server.dir/Server.c.obj: \
-  /workspaces/biggRoff.io/Server/Server.c \
-  /workspaces/biggRoff.io/Server/../Server/Server.h \
-  /workspaces/biggRoff.io/Server/../Server/Client.h \
-  /usr/lib/llvm-18/lib/clang/18/include/stdint.h /usr/include/stdint.h \
+  /workspaces/TestNewGame/Server/Server.c \
+  /workspaces/TestNewGame/Server/../Server/Server.h \
+  /workspaces/TestNewGame/Server/../Server/Client.h \
+  /usr/lib/llvm-19/lib/clang/19/include/stdint.h /usr/include/stdint.h \
   /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
   /usr/include/features.h /usr/include/features-time64.h \
   /usr/include/x86_64-linux-gnu/bits/wordsize.h \
@@ -18,14 +18,14 @@ CMakeFiles/rrolf-server.dir/Server.c.obj: \
   /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
   /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
   /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
-  /workspaces/biggRoff.io/Server/../Shared/Bitset.h \
-  /workspaces/biggRoff.io/Server/../Shared/Rivet.h \
-  /workspaces/biggRoff.io/Server/../Shared/Utilities.h \
-  /usr/include/stdio.h /usr/lib/llvm-18/lib/clang/18/include/stddef.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stddef_size_t.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stddef_null.h \
-  /usr/lib/llvm-18/lib/clang/18/include/stdarg.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stdarg___gnuc_va_list.h \
+  /workspaces/TestNewGame/Server/../Shared/Bitset.h \
+  /workspaces/TestNewGame/Server/../Shared/Rivet.h \
+  /workspaces/TestNewGame/Server/../Shared/Utilities.h \
+  /usr/include/stdio.h /usr/lib/llvm-19/lib/clang/19/include/stddef.h \
+  /usr/lib/llvm-19/lib/clang/19/include/__stddef_size_t.h \
+  /usr/lib/llvm-19/lib/clang/19/include/__stddef_null.h \
+  /usr/lib/llvm-19/lib/clang/19/include/stdarg.h \
+  /usr/lib/llvm-19/lib/clang/19/include/__stdarg___gnuc_va_list.h \
   /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
   /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
   /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
@@ -37,28 +37,28 @@ CMakeFiles/rrolf-server.dir/Server.c.obj: \
   /usr/include/x86_64-linux-gnu/bits/floatn.h \
   /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
   /usr/include/x86_64-linux-gnu/bits/stdio.h \
-  /workspaces/biggRoff.io/Server/../Shared/StaticData.h \
-  /workspaces/biggRoff.io/Server/../Shared/Entity.h \
-  /workspaces/biggRoff.io/Server/../Server/Simulation.h \
-  /workspaces/biggRoff.io/Server/../Shared/SimulationCommon.h \
-  /workspaces/biggRoff.io/Server/../Shared/Component/Ai.h \
-  /workspaces/biggRoff.io/Server/../Shared/Component/Common.h \
-  /workspaces/biggRoff.io/Server/../Shared/Vector.h \
-  /workspaces/biggRoff.io/Server/../Shared/Component/Arena.h \
-  /workspaces/biggRoff.io/Server/../Server/SpatialHash.h \
-  /workspaces/biggRoff.io/Server/../Shared/Component/Centipede.h \
-  /workspaces/biggRoff.io/Server/../Shared/Component/Drop.h \
-  /workspaces/biggRoff.io/Server/../Shared/Component/Flower.h \
-  /workspaces/biggRoff.io/Server/../Shared/Component/Health.h \
-  /workspaces/biggRoff.io/Server/../Shared/Component/Mob.h \
-  /workspaces/biggRoff.io/Server/../Shared/Component/Petal.h \
-  /workspaces/biggRoff.io/Server/../Shared/Component/Physical.h \
-  /workspaces/biggRoff.io/Server/../Shared/Component/PlayerInfo.h \
-  /workspaces/biggRoff.io/Server/../Shared/Component/Relations.h \
-  /workspaces/biggRoff.io/Server/../Shared/Component/Web.h \
-  /workspaces/biggRoff.io/Server/../Shared/Component/Nest.h \
-  /workspaces/biggRoff.io/Server/../Server/Squad.h \
-  /workspaces/biggRoff.io/Server/../Shared/Squad.h /usr/include/assert.h \
+  /workspaces/TestNewGame/Server/../Shared/StaticData.h \
+  /workspaces/TestNewGame/Server/../Shared/Entity.h \
+  /workspaces/TestNewGame/Server/../Server/Simulation.h \
+  /workspaces/TestNewGame/Server/../Shared/SimulationCommon.h \
+  /workspaces/TestNewGame/Server/../Shared/Component/Ai.h \
+  /workspaces/TestNewGame/Server/../Shared/Component/Common.h \
+  /workspaces/TestNewGame/Server/../Shared/Vector.h \
+  /workspaces/TestNewGame/Server/../Shared/Component/Arena.h \
+  /workspaces/TestNewGame/Server/../Server/SpatialHash.h \
+  /workspaces/TestNewGame/Server/../Shared/Component/Centipede.h \
+  /workspaces/TestNewGame/Server/../Shared/Component/Drop.h \
+  /workspaces/TestNewGame/Server/../Shared/Component/Flower.h \
+  /workspaces/TestNewGame/Server/../Shared/Component/Health.h \
+  /workspaces/TestNewGame/Server/../Shared/Component/Mob.h \
+  /workspaces/TestNewGame/Server/../Shared/Component/Petal.h \
+  /workspaces/TestNewGame/Server/../Shared/Component/Physical.h \
+  /workspaces/TestNewGame/Server/../Shared/Component/PlayerInfo.h \
+  /workspaces/TestNewGame/Server/../Shared/Component/Relations.h \
+  /workspaces/TestNewGame/Server/../Shared/Component/Web.h \
+  /workspaces/TestNewGame/Server/../Shared/Component/Nest.h \
+  /workspaces/TestNewGame/Server/../Server/Squad.h \
+  /workspaces/TestNewGame/Server/../Shared/Squad.h /usr/include/assert.h \
   /usr/include/ctype.h /usr/include/x86_64-linux-gnu/bits/endian.h \
   /usr/include/x86_64-linux-gnu/bits/endianness.h \
   /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
@@ -68,6 +68,7 @@ CMakeFiles/rrolf-server.dir/Server.c.obj: \
   /usr/include/x86_64-linux-gnu/bits/flt-eval-method.h \
   /usr/include/x86_64-linux-gnu/bits/fp-logb.h \
   /usr/include/x86_64-linux-gnu/bits/fp-fast.h \
+  /usr/include/x86_64-linux-gnu/bits/mathcalls-macros.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls-helper-functions.h \
   /usr/include/x86_64-linux-gnu/bits/mathcalls.h /usr/include/pthread.h \
   /usr/include/sched.h /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
@@ -105,10 +106,11 @@ CMakeFiles/rrolf-server.dir/Server.c.obj: \
   /usr/include/x86_64-linux-gnu/bits/getopt_core.h \
   /usr/include/x86_64-linux-gnu/bits/unistd_ext.h \
   /usr/local/include/libwebsockets.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stdarg_va_list.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stdarg_va_arg.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stdarg___va_copy.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stdarg_va_copy.h \
+  /usr/lib/llvm-19/lib/clang/19/include/__stdarg_header_macro.h \
+  /usr/lib/llvm-19/lib/clang/19/include/__stdarg_va_list.h \
+  /usr/lib/llvm-19/lib/clang/19/include/__stdarg_va_arg.h \
+  /usr/lib/llvm-19/lib/clang/19/include/__stdarg___va_copy.h \
+  /usr/lib/llvm-19/lib/clang/19/include/__stdarg_va_copy.h \
   /usr/local/include/lws_config.h \
   /usr/include/x86_64-linux-gnu/sys/types.h /usr/include/endian.h \
   /usr/include/x86_64-linux-gnu/bits/byteswap.h \
@@ -122,15 +124,17 @@ CMakeFiles/rrolf-server.dir/Server.c.obj: \
   /usr/include/x86_64-linux-gnu/asm/posix_types.h \
   /usr/include/x86_64-linux-gnu/asm/posix_types_64.h \
   /usr/include/asm-generic/posix_types.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stddef_ptrdiff_t.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stddef_wchar_t.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stddef_max_align_t.h \
-  /usr/lib/llvm-18/lib/clang/18/include/__stddef_offsetof.h \
+  /usr/lib/llvm-19/lib/clang/19/include/__stddef_header_macro.h \
+  /usr/lib/llvm-19/lib/clang/19/include/__stddef_ptrdiff_t.h \
+  /usr/lib/llvm-19/lib/clang/19/include/__stddef_wchar_t.h \
+  /usr/lib/llvm-19/lib/clang/19/include/__stddef_max_align_t.h \
+  /usr/lib/llvm-19/lib/clang/19/include/__stddef_offsetof.h \
   /usr/include/stdlib.h /usr/include/x86_64-linux-gnu/bits/waitflags.h \
   /usr/include/x86_64-linux-gnu/bits/waitstatus.h /usr/include/alloca.h \
   /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h \
-  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h /usr/include/poll.h \
-  /usr/include/x86_64-linux-gnu/sys/poll.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/sys/capability.h /usr/include/linux/capability.h \
+  /usr/include/poll.h /usr/include/x86_64-linux-gnu/sys/poll.h \
   /usr/include/x86_64-linux-gnu/bits/poll.h /usr/include/netdb.h \
   /usr/include/netinet/in.h /usr/include/x86_64-linux-gnu/sys/socket.h \
   /usr/include/x86_64-linux-gnu/bits/types/struct_iovec.h \
@@ -150,7 +154,7 @@ CMakeFiles/rrolf-server.dir/Server.c.obj: \
   /usr/include/gnutls/abstract.h /usr/include/gnutls/x509.h \
   /usr/include/gnutls/pkcs7.h /usr/include/gnutls/pkcs11.h \
   /usr/include/gnutls/openpgp.h \
-  /usr/lib/llvm-18/lib/clang/18/include/limits.h /usr/include/limits.h \
+  /usr/lib/llvm-19/lib/clang/19/include/limits.h /usr/include/limits.h \
   /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
   /usr/include/x86_64-linux-gnu/bits/local_lim.h \
   /usr/include/linux/limits.h \
@@ -278,15 +282,15 @@ CMakeFiles/rrolf-server.dir/Server.c.obj: \
   /usr/local/include/libwebsockets/lws-dht-dnssec.h \
   /usr/local/include/libwebsockets/lws-html.h \
   /usr/local/include/libwebsockets/qrcodegen.h \
-  /usr/lib/llvm-18/lib/clang/18/include/stdbool.h \
+  /usr/lib/llvm-19/lib/clang/19/include/stdbool.h \
   /usr/local/include/libwebsockets/lws-smtp-client.h \
   /usr/local/include/libwebsockets/lws-dir-notify.h \
-  /workspaces/biggRoff.io/Server/../Server/EntityAllocation.h \
-  /workspaces/biggRoff.io/Server/../Server/Logs.h \
-  /workspaces/biggRoff.io/Server/../Server/UpdateProtocol.h \
-  /workspaces/biggRoff.io/Server/../Server/Waves.h \
-  /workspaces/biggRoff.io/Server/../Shared/Api.h \
-  /workspaces/biggRoff.io/Server/../Shared/Binary.h \
-  /workspaces/biggRoff.io/Server/../Shared/Crypto.h \
-  /workspaces/biggRoff.io/Server/../Shared/cJSON.h \
-  /workspaces/biggRoff.io/Server/../Shared/pb.h
+  /workspaces/TestNewGame/Server/../Server/EntityAllocation.h \
+  /workspaces/TestNewGame/Server/../Server/Logs.h \
+  /workspaces/TestNewGame/Server/../Server/UpdateProtocol.h \
+  /workspaces/TestNewGame/Server/../Server/Waves.h \
+  /workspaces/TestNewGame/Server/../Shared/Api.h \
+  /workspaces/TestNewGame/Server/../Shared/Binary.h \
+  /workspaces/TestNewGame/Server/../Shared/Crypto.h \
+  /workspaces/TestNewGame/Server/../Shared/cJSON.h \
+  /workspaces/TestNewGame/Server/../Shared/pb.h

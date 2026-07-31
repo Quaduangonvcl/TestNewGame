@@ -2065,6 +2065,14 @@ static int api_lws_callback(struct lws *ws, enum lws_callback_reasons reason,
     case LWS_CALLBACK_CLIENT_ESTABLISHED:
     {
         puts("connected to api server");
+        lws_callback_on_writable(ws);
+    }
+    break;
+    case LWS_CALLBACK_CLIENT_WRITEABLE:
+    {
+        if (this->api_hello_sent)
+            break;
+        this->api_hello_sent = 1;
         this->api_ws_ready = 1;
         char *lobby_id =
 #ifdef RIVET_BUILD
@@ -2076,7 +2084,7 @@ static int api_lws_callback(struct lws *ws, enum lws_callback_reasons reason,
         rr_binary_encoder_init(&encoder, outgoing_message);
         rr_binary_encoder_write_uint8(&encoder, 101);
         rr_binary_encoder_write_nt_string(&encoder, lobby_id);
-        lws_write(this->api_client, encoder.start, encoder.at - encoder.start,
+        lws_write(ws, encoder.start, encoder.at - encoder.start,
                   LWS_WRITE_BINARY);
     }
     break;

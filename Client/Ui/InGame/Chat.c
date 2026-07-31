@@ -72,9 +72,9 @@ static void compute_chat_suggestions(struct rr_game *game, int cursor_pos)
     }
     else
     {
-    char *space = strrchr(text, ' ');
+        char *space = strchr(text + 1, ' ');
         int len;
-        if (space >= active_end)
+        if (space == NULL || space >= active_end)
         {
             len = active_end - (text + 1);
         }

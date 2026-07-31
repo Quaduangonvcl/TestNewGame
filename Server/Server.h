@@ -47,6 +47,7 @@ struct rr_server
     struct lws *api_client;
     struct rr_squad squads[RR_MAX_CLIENT_COUNT];
     uint8_t api_ws_ready;
+    uint8_t api_hello_sent;
     char server_alias[16];
 };
 
