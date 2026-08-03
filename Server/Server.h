@@ -49,6 +49,7 @@ struct rr_server
     uint8_t api_ws_ready;
     uint8_t api_hello_sent;
     char server_alias[16];
+    uint32_t anonymous_counter;
 };
 
 uint8_t rr_biome_to_wave_sim(uint8_t biome);
@@ -56,6 +57,7 @@ void rr_destroy_wave_arena(struct rr_simulation *, EntityIdx);
 void rr_server_init(struct rr_server *);
 void rr_server_free(struct rr_server *);
 
+uint8_t rr_server_client_get_id(struct rr_server *, struct rr_server_client *);
 uint8_t rr_client_create_squad(struct rr_server *, struct rr_server_client *,
                                uint8_t biome, uint8_t is_wave);
 uint8_t rr_client_find_squad(struct rr_server *, struct rr_server_client *,

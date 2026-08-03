@@ -335,6 +335,7 @@ RR_DECLARE_MAZE(GARDEN, 80)
 RR_DECLARE_MAZE(WAVE_HC, 10)
 RR_DECLARE_MAZE(WAVE_GA, 10)
 RR_DECLARE_MAZE(WAVE_OC, 10)
+RR_DECLARE_MAZE(OCEAN, 80)
 
 extern struct rr_maze_declaration RR_MAZES[rr_biome_id_max];
 extern struct rr_maze_declaration RR_WAVE_MAZES[3];

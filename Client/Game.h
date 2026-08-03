@@ -75,18 +75,20 @@ struct rr_game_chat_message
 {
     uint8_t type;
     char sender_name[16];
-    char message[64];
-    char text[100];
+    char message[512];
+    char text[560];
 };
 
 #define CHAT_MAX_SUGGESTIONS 12
+#define CHAT_MAX_MESSAGES 60
 
 struct rr_game_chat
 {
     uint8_t chat_active; // 0 = inactive, 1 = local, 2 = squad
     uint8_t chat_type;
+    uint8_t chat_follow_bottom;
     uint32_t at;
-    struct rr_game_chat_message messages[10];
+    struct rr_game_chat_message messages[CHAT_MAX_MESSAGES];
     char sending[64];
     char suggestions[CHAT_MAX_SUGGESTIONS][64];
     uint8_t suggestion_count;
@@ -118,6 +120,10 @@ struct rr_game_cache
     uint8_t hold_defense;
     uint8_t show_loot;
     uint8_t disable_leave_hotkey;
+    uint8_t hide_other_petals;
+    uint8_t hide_custom_walls;
+    uint8_t hide_decor;
+    uint8_t hide_mobs;
     char nickname[128];
 };
 
@@ -186,6 +192,9 @@ struct rr_game
     struct rr_game_squad squad;
     struct rr_dev_cheats dev_cheats;
     struct rr_game_squad other_squads[RR_SQUAD_COUNT];
+    uint16_t pending_wave_join;
+    uint16_t pending_wave_start;
+    uint8_t last_wave_biome;
 
     struct rr_rivet_account rivet_account;
     struct rr_websocket socket;

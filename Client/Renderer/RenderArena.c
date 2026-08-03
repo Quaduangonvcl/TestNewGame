@@ -230,10 +230,13 @@ void render_background(struct rr_component_player_info *player_info,
         grid = RR_MAZES[arena->biome].maze;
     }
 
-    render_map_features(renderer, arena->biome, maze_dim, grid_size, leftX,
-                        topY, rightX, bottomY);
+    if (!this->cache.hide_decor && !this->cache.low_performance_mode)
+        render_map_features(renderer, arena->biome, maze_dim, grid_size, leftX,
+                            topY, rightX, bottomY);
 
-    if (!this->squad.squad_is_wave && cw_biome_uses_custom(arena->biome))
+    if (!this->squad.squad_is_wave && !this->cache.hide_custom_walls &&
+        !this->cache.low_performance_mode &&
+        cw_biome_uses_custom(arena->biome))
     {
         render_custom_map(renderer, arena->biome, grid, maze_dim, grid_size,
                           leftX, topY, rightX, bottomY);

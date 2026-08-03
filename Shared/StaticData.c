@@ -99,11 +99,11 @@ struct rr_petal_data RR_PETAL_DATA[rr_petal_id_max] = {
     {rr_petal_id_mint,        rr_rarity_id_unusual, offensive, 5.0f,  10.0f,  10.0f,  50, 25, {1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1}},
     {rr_petal_id_hornet_egg,  rr_rarity_id_unusual, offensive, 3.0f,  25.0f,  10.0f,  25,100, {3,3,3,2,2,2,1,1,1,1,1,1,1,1,1,1,1}},
     {rr_petal_id_honeybee_egg,rr_rarity_id_unusual, defensive, 1.0f,  25.0f,  10.0f,  25,100, {3,3,3,2,2,2,1,1,1,1,1,1,1,1,1,1,1}},
-    {rr_petal_id_sawblade,    rr_rarity_id_common,   offensive,22.0f,  30.0f,   0.0f,  63,  0, {1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2}},
+    {rr_petal_id_sawblade,    rr_rarity_id_exotic,   offensive,22.0f,  30.0f,   0.0f,  63,  0, {1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2}},
     {rr_petal_id_rock,        rr_rarity_id_common,   offensive,9.0f,  100.0f,   0.0f, 100,  0, {1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2}},
-    {rr_petal_id_stick,       rr_rarity_id_unusual,  defensive, 1.0f,  10.0f,  10.0f,  25,100, {3,3,3,2,2,2,1,1,1,1,1,1,1,1,1,1,1}},
-    {rr_petal_id_mjolnir,     rr_rarity_id_epic,     offensive,35.0f,  1020.5f,   0.0f,  125,  0, {1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2}},
-    {rr_petal_id_moon,        rr_rarity_id_rare,     offensive,2.0f,  3200.0f,   0.0f,  900,  0, {1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1}},
+    {rr_petal_id_stick,       rr_rarity_id_epic,  defensive, 1.0f,  10.0f,  10.0f,  25,100, {3,3,3,2,2,2,1,1,1,1,1,1,1,1,1,1,1}},
+    {rr_petal_id_mjolnir,     rr_rarity_id_supernova,     offensive,35.0f,  1020.5f,   0.0f,  125,  0, {1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2}},
+    {rr_petal_id_moon,        rr_rarity_id_exotic,     offensive,2.0f,  3200.0f,   0.0f,  900,  0, {1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1}},
     {rr_petal_id_cactus,        rr_rarity_id_common,   defensive, 1.0f,  15.0f,   0.0f,  50,  0, {1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2}},
     {rr_petal_id_cactus_golden, rr_rarity_id_unusual,  defensive, 2.0f,  25.0f,   0.0f,  50,  0, {1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2}},
     {rr_petal_id_fangs,         rr_rarity_id_unusual,  offensive,20.0f,  15.0f,  10.0f,  60,  0, {1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2}},
@@ -195,7 +195,7 @@ struct rr_mob_data RR_MOB_DATA[rr_mob_id_max] = {
     {rr_mob_id_pachycephalosaurus, rr_rarity_id_common, rr_rarity_id_max - 1,  35, 20, 20.0f, rr_rarity_id_common, rr_rarity_id_common, rr_rarity_id_common,  {{rr_petal_id_fossil,   0.1},{rr_petal_id_berry,      0.1},{rr_petal_id_web,       0.05}}},
     {rr_mob_id_ornithomimus,       rr_rarity_id_common, rr_rarity_id_max - 1,  25, 10, 20.0f, rr_rarity_id_common, rr_rarity_id_common, rr_rarity_id_max,     {{rr_petal_id_feather,  0.1},{rr_petal_id_droplet,   0.05},{rr_petal_id_pellet,     0.1}}},
     {rr_mob_id_ankylosaurus,       rr_rarity_id_common, rr_rarity_id_max - 1,  50, 10, 30.0f, rr_rarity_id_common, rr_rarity_id_common, rr_rarity_id_max,     {{rr_petal_id_club,    0.15},{rr_petal_id_gravel,     0.1}}},
-    {rr_mob_id_meteor,             rr_rarity_id_common, rr_rarity_id_max - 1, 100, 10, 32.0f, rr_rarity_id_common, rr_rarity_id_max,    rr_rarity_id_max,     {{rr_petal_id_magnet,   0.5},{rr_petal_id_uranium,   0.25}}},
+    {rr_mob_id_meteor,             rr_rarity_id_common, rr_rarity_id_max - 1, 100, 10, 32.0f, rr_rarity_id_common, rr_rarity_id_max,    rr_rarity_id_max,     {{rr_petal_id_magnet,   0.5},{rr_petal_id_uranium,   0.05},{rr_petal_id_fireball,   1.0},{rr_petal_id_meteor, 2.0}}},
     {rr_mob_id_quetzalcoatlus,     rr_rarity_id_common, rr_rarity_id_max - 1,  65, 20, 28.0f, rr_rarity_id_common, rr_rarity_id_common, rr_rarity_id_common,  {{rr_petal_id_beak,    0.25},{rr_petal_id_fossil,     0.1},{rr_petal_id_lightning, 0.05}}},
     {rr_mob_id_edmontosaurus,      rr_rarity_id_common, rr_rarity_id_max - 1,  50, 15, 30.0f, rr_rarity_id_common, rr_rarity_id_common, rr_rarity_id_max,     {{rr_petal_id_bone,    0.15},{rr_petal_id_fossil,     0.1},{rr_petal_id_third_eye, 0.05}}},
     {rr_mob_id_ant,                rr_rarity_id_common, rr_rarity_id_max - 1,  10, 10, 20.0f, rr_rarity_id_common, rr_rarity_id_max,    rr_rarity_id_max,     {{rr_petal_id_pellet,   0.1},{rr_petal_id_leaf,       0.1},{rr_petal_id_mandible,  0.05}}},
@@ -571,7 +571,7 @@ void rr_static_data_init()
     init(WAVE_HC);
     init(WAVE_GA);
     init(WAVE_OC);
-
+    init(OCEAN);
 
 #ifdef RR_SERVER
     print_chances(1);  // c
@@ -774,6 +774,51 @@ RR_DEFINE_MAZE(WAVE_OC, 10) = {
 };
 RR_DEFINE_MAZE(BURROW, 4) = {{1, 1}, {0, 1}};
 
+RR_DEFINE_MAZE(OCEAN, 80) = {
+// clang-format off
+    {_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_},
+    {_,_,_,c,c,c,c,c,_,_,c,c,c,c,c,c,c,_,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,_},
+    {_,_,c,c,c,c,c,c,c,_,_,c,c,c,_,_,c,_,c,_,_,c,_,_,c,_,_,_,_,_,_,_,_,_,_,_,_,_,c,_},
+    {_,c,c,c,c,c,c,c,c,c,_,_,c,_,_,c,c,_,c,c,_,_,_,c,c,_,c,c,c,c,c,_,c,c,c,_,c,_,c,_},
+    {_,c,c,_,_,_,c,c,c,c,_,_,c,_,_,c,_,_,c,c,c,_,_,c,c,_,c,c,c,_,c,_,c,_,c,_,c,c,c,_},
+    {_,c,_,_,c,_,_,c,c,c,_,_,c,c,_,c,_,_,c,c,c,c,_,c,c,_,c,c,c,_,c,c,c,_,c,c,c,_,_,_},
+    {_,c,_,c,c,c,_,c,c,c,_,_,_,c,_,c,c,_,_,_,_,_,_,_,c,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_},
+    {_,c,_,c,c,_,_,c,c,_,_,c,c,c,_,_,c,c,c,_,_,c,c,c,c,c,c,c,c,c,c,c,c,c,c,_,c,c,c,_},
+    {_,c,_,c,c,_,c,c,_,_,c,c,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,c,c,c,_,c,_},
+    {_,c,c,c,_,_,c,c,_,c,c,_,_,c,c,c,c,c,c,c,c,_,_,_,c,c,c,c,c,c,c,c,c,_,_,_,_,_,c,_},
+    {_,c,c,_,_,c,c,c,_,c,_,_,c,c,c,c,c,_,_,_,c,c,c,c,c,_,_,_,_,_,_,_,c,c,c,_,_,_,c,_},
+    {_,c,c,c,c,c,c,_,_,c,_,_,c,c,_,_,_,_,_,_,_,_,_,_,_,_,_,c,c,c,c,_,_,_,c,c,c,c,c,_},
+    {_,c,c,c,c,c,_,_,c,c,_,_,c,c,c,c,c,c,_,_,_,c,c,c,c,c,c,c,c,c,c,c,c,_,_,_,_,c,_,_},
+    {_,c,c,c,c,_,_,c,c,_,_,_,c,c,_,_,_,c,c,c,c,c,_,_,c,c,c,c,c,c,c,c,c,c,c,c,_,_,_,_},
+    {_,c,c,c,_,_,c,c,_,_,_,_,_,_,_,_,_,_,_,_,_,c,c,_,_,_,_,c,c,_,_,c,c,c,c,c,c,_,_,_},
+    {_,c,c,_,_,c,c,_,_,c,c,c,c,c,c,c,c,c,c,c,_,_,c,_,_,_,c,c,c,_,_,_,_,_,_,c,c,c,_,_},
+    {_,c,_,_,c,c,c,_,c,c,_,_,_,_,_,c,c,c,c,c,c,_,c,c,_,c,c,c,c,c,c,c,c,c,_,_,c,c,c,_},
+    {_,c,_,_,c,c,_,_,c,_,_,c,c,c,_,_,c,c,c,_,c,_,c,c,_,_,c,c,_,_,_,c,c,c,c,_,_,c,c,_},
+    {_,c,_,_,c,c,_,c,c,_,c,c,c,c,c,_,_,_,_,_,c,_,c,c,c,_,_,_,_,c,_,_,_,_,c,c,_,_,c,_},
+    {_,c,_,_,c,c,_,c,c,_,c,c,c,c,c,c,c,c,c,c,c,_,c,c,c,c,_,c,c,c,c,c,c,_,_,c,c,_,c,_},
+    {_,c,c,_,c,c,_,c,c,_,c,c,c,c,c,_,_,_,_,_,_,_,_,_,c,c,c,c,c,c,c,c,c,c,_,c,c,_,c,_},
+    {_,c,c,_,c,c,_,c,c,_,_,c,c,c,_,_,c,c,c,c,c,c,c,_,_,c,c,c,c,_,_,_,c,c,_,c,c,_,c,_},
+    {_,c,c,_,c,c,_,c,c,c,_,_,_,_,_,c,c,c,c,c,c,c,c,c,_,_,c,_,_,_,_,c,c,c,_,c,_,_,c,_},
+    {_,c,c,_,c,c,_,_,c,c,c,c,c,c,c,c,c,c,_,_,_,c,c,c,c,_,_,_,c,c,c,c,c,_,_,c,_,c,c,_},
+    {_,c,c,_,c,c,c,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,c,c,c,c,c,c,c,c,c,_,_,c,c,_,c,c,_},
+    {_,c,c,_,_,c,c,c,c,c,_,_,_,c,c,c,c,c,c,c,c,c,_,_,c,c,c,c,_,_,_,_,_,c,c,_,_,c,c,_},
+    {_,c,c,_,_,_,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,c,_,_,c,c,_,_,c,c,c,c,c,c,_,c,c,c,_},
+    {_,c,c,c,_,_,_,_,_,c,c,c,c,c,_,_,_,_,_,_,c,c,c,c,_,_,_,_,c,c,c,c,c,_,_,_,c,c,c,_},
+    {_,c,_,c,c,_,_,_,_,_,_,_,_,_,_,_,c,c,_,_,_,c,c,c,_,c,c,c,c,c,_,_,_,_,_,_,_,c,c,_},
+    {_,c,_,_,c,c,_,_,_,c,c,c,c,_,_,c,c,c,c,_,_,c,c,_,_,c,c,c,c,_,_,c,c,c,c,_,_,c,c,_},
+    {_,c,_,_,_,c,c,_,_,c,c,c,c,c,c,c,c,c,c,_,_,c,c,_,c,c,c,_,_,_,c,c,c,c,c,c,_,c,c,_},
+    {_,c,_,_,c,c,c,c,_,c,c,_,_,_,c,c,c,c,_,_,c,c,_,_,c,c,_,_,c,_,_,c,c,c,c,c,_,c,c,_},
+    {_,c,_,c,c,c,c,c,_,c,c,c,_,_,_,c,_,_,_,c,c,_,_,c,c,_,_,c,c,_,_,_,c,c,c,_,_,c,c,_},
+    {_,c,_,c,c,_,c,c,_,_,c,c,c,_,_,c,c,_,_,c,c,_,c,c,c,c,c,c,_,_,c,_,c,c,c,_,_,c,c,_},
+    {_,c,_,c,_,_,_,c,c,_,_,c,c,c,_,c,c,_,c,c,c,c,c,c,c,c,_,_,_,c,c,c,c,c,_,_,_,_,c,_},
+    {_,c,_,c,c,_,c,c,c,c,_,c,c,c,_,_,c,_,c,c,c,c,c,c,c,_,_,c,c,c,c,c,c,c,_,_,_,_,c,_},
+    {_,c,_,c,c,c,c,c,c,c,_,_,c,c,c,_,c,_,_,c,c,c,_,_,_,_,c,c,c,c,_,_,c,c,c,_,_,c,c,_},
+    {_,c,_,_,_,_,_,_,_,_,_,c,c,c,c,_,c,c,_,_,_,_,_,c,c,c,c,c,c,_,_,_,c,c,c,c,c,c,_,_},
+    {_,c,c,c,c,c,c,c,c,c,c,c,c,c,_,_,c,c,c,c,c,c,c,c,c,c,c,_,_,_,_,_,_,c,c,c,c,_,_,_},
+    {_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_}
+};
+// clang-format on
+
 #define MAZE_ENTRY(MAZE, GRID_SIZE)                                            \
     (sizeof(RR_MAZE_##MAZE[0]) / sizeof(struct rr_maze_grid)), GRID_SIZE,      \
         &RR_MAZE_##MAZE[0][0]
@@ -794,7 +839,11 @@ struct rr_maze_declaration RR_MAZES[rr_biome_id_max] = {
         {3, 4, 1, 1, 3, 4, 1}  // #0
     }},
     {MAZE_ENTRY(BURROW, 512), 0},
-    {MAZE_ENTRY(HELL_CREEK, 1024), 0},
+    {MAZE_ENTRY(OCEAN, 1024), 3, {
+        {11, 17, 3, 3, 12, 19, 1},  // 0
+        {18, 3, 2, 2, 18, 3, 20},   // 1
+        {5, 30, 2, 2, 5, 30, 40},   // 2
+    }},
 };
 
 struct rr_maze_declaration RR_WAVE_MAZES[3] = {

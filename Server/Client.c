@@ -267,6 +267,11 @@ int rr_server_client_read_from_api(struct rr_server_client *this,
     rr_binary_encoder_read_nt_string(encoder, this->rivet_account.uuid);
     rr_binary_encoder_read_nt_string(encoder, this->rivet_account.token);
     rr_binary_encoder_read_nt_string(encoder, this->rivet_account.name);
+    if (this->rivet_account.name[0] == 0)
+    {
+        snprintf(this->rivet_account.name, sizeof this->rivet_account.name,
+                 "Anonymous%u", ++this->server->anonymous_counter);
+    }
     rr_binary_encoder_read_nt_string(encoder, this->rivet_account.id);
     this->experience = rr_binary_encoder_read_float64(encoder);
     this->checkpoint = rr_binary_encoder_read_uint8(encoder);

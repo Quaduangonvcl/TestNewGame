@@ -56,7 +56,10 @@ CMakeFiles/rrolf-server.dir/EntityAllocation.c.obj: \
   /workspaces/TestNewGame/Server/../Shared/Component/Web.h \
   /workspaces/TestNewGame/Server/../Shared/Component/Nest.h \
   /workspaces/TestNewGame/Server/../Server/Client.h \
+  /workspaces/TestNewGame/Server/../Server/Server.h \
   /workspaces/TestNewGame/Server/../Server/Simulation.h \
+  /workspaces/TestNewGame/Server/../Server/Squad.h \
+  /workspaces/TestNewGame/Server/../Shared/Squad.h \
   /workspaces/TestNewGame/Server/../Server/Waves.h /usr/include/math.h \
   /usr/include/x86_64-linux-gnu/bits/math-vector.h \
   /usr/include/x86_64-linux-gnu/bits/libm-simd-decl-stubs.h \
@@ -96,5 +99,4 @@ CMakeFiles/rrolf-server.dir/EntityAllocation.c.obj: \
   /usr/include/string.h \
   /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
   /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
-  /usr/include/strings.h \
-  /workspaces/TestNewGame/Server/../Shared/Squad.h
+  /usr/include/strings.h

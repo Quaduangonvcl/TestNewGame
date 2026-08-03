@@ -16,6 +16,7 @@
 
 #include <Server/EntityAllocation.h>
 #include <Server/Client.h>
+#include <Server/Server.h>
 #include <Server/Simulation.h>
 #include <Server/Waves.h>
 
@@ -65,11 +66,11 @@ EntityIdx rr_simulation_alloc_player(struct rr_simulation *this,
     if (rr_frand() < 0.001)
         rr_component_physical_set_angle(physical, rr_frand() * M_PI * 2);
 
-    memcpy(rr_simulation_add_flower(this, flower_id)->nickname,
-           player_info->squad_member->nickname,
-           sizeof player_info->squad_member->nickname);
-    rr_component_flower_set_level(rr_simulation_get_flower(this, flower_id),
-                                  player_info->level);
+    struct rr_component_flower *flower =
+        rr_simulation_add_flower(this, flower_id);
+    snprintf(flower->nickname, sizeof flower->nickname, "%s",
+             player_info->squad_member->nickname);
+    rr_component_flower_set_level(flower, player_info->level);
     rr_simulation_get_flower(this, flower_id)->saved_angle = physical->angle;
     rr_component_health_set_max_health(
         health, 300 * pow(1.0256, player_info->level - 1));
@@ -119,7 +120,7 @@ EntityIdx rr_simulation_alloc_petal(struct rr_simulation *this, EntityIdx arena,
         physical->knockback_scale = 10.0f;
     }
     else if (id == rr_petal_id_basic)
-        rr_component_physical_set_radius(physical, 18);
+        rr_component_physical_set_radius(physical, 10);
     else if (id == rr_petal_id_fireball)
         rr_component_physical_set_radius(physical, 13);
     else if (id == rr_petal_id_sawblade)

@@ -26,6 +26,10 @@ uint32_t get_spawn_rarity(uint32_t wave);
 // Backward compat: uses float difficulty (for Simulation.c)
 uint32_t get_spawn_rarity_float(float difficulty);
 
+// Zone spawn rarity: exact per-difficulty table for letters 0-60,
+// wave-based fallback for letters above 60 (t..B).
+uint8_t get_spawn_rarity_by_difficulty(uint8_t difficulty);
+
 // Supernova unlocked at wave 220+
 uint32_t get_spawn_rarity_with_supernova(uint32_t wave);
 

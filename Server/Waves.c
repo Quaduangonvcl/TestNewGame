@@ -21,6 +21,7 @@
 #include <string.h>
 
 #include <Server/Simulation.h>
+#include <Shared/Squad.h>
 #include <Shared/StaticData.h>
 #include <Shared/Utilities.h>
 
@@ -153,6 +154,98 @@ uint32_t get_spawn_rarity(uint32_t wave)
 uint32_t get_spawn_rarity_float(float difficulty)
 {
     return get_spawn_rarity((uint32_t)difficulty);
+}
+
+// ─── Zone rarity table (per maze difficulty) ─────────────────────
+// Exact cumulative distribution per difficulty letter (0-60).
+// Letters above 60 (t..B) are not in the table and keep the
+// wave-based behavior via get_spawn_rarity().
+
+struct rr_zone_rarity_row
+{
+    uint8_t difficulty;
+    uint8_t count;
+    uint8_t rarity[4];
+    float threshold[4];
+};
+
+static struct rr_zone_rarity_row const rr_zone_rarity_table[] = {
+    // difficulty 1  (c): Common 93.06% / Unusual 6.94%
+    {1,  2, {rr_rarity_id_common, rr_rarity_id_unusual},
+     {0.9306, 1.0}},
+    // difficulty 4  (C): Common 78.49% / Unusual 21.51%
+    {4,  2, {rr_rarity_id_common, rr_rarity_id_unusual},
+     {0.7849, 1.0}},
+    // difficulty 8  (u): Common 29.31% / Unusual 70.69%
+    {8,  2, {rr_rarity_id_common, rr_rarity_id_unusual},
+     {0.2931, 1.0}},
+    // difficulty 12 (U): Common 0.20% / Unusual 55.46% / Rare 44.34%
+    {12, 3, {rr_rarity_id_common, rr_rarity_id_unusual, rr_rarity_id_rare},
+     {0.0020, 0.5566, 1.0}},
+    // difficulty 16 (r): Unusual 5.09% / Rare 94.91%
+    {16, 2, {rr_rarity_id_unusual, rr_rarity_id_rare},
+     {0.0509, 1.0}},
+    // difficulty 20 (R): Rare 37.84% / Epic 62.16%
+    {20, 2, {rr_rarity_id_rare, rr_rarity_id_epic},
+     {0.3784, 1.0}},
+    // difficulty 24 (e): Rare 0.72% / Epic 99.28%
+    {24, 2, {rr_rarity_id_rare, rr_rarity_id_epic},
+     {0.0072, 1.0}},
+    // difficulty 28 (E): Epic 38.11% / Legendary 61.89%
+    {28, 2, {rr_rarity_id_epic, rr_rarity_id_legendary},
+     {0.3811, 1.0}},
+    // difficulty 32 (l): Epic 0.75% / Legendary 99.25%
+    {32, 2, {rr_rarity_id_epic, rr_rarity_id_legendary},
+     {0.0075, 1.0}},
+    // difficulty 36 (L): Legendary 85.80% / Mythic 14.20%
+    {36, 2, {rr_rarity_id_legendary, rr_rarity_id_mythic},
+     {0.8580, 1.0}},
+    // difficulty 40 (m): Legendary 45.88% / Mythic 54.12%
+    {40, 2, {rr_rarity_id_legendary, rr_rarity_id_mythic},
+     {0.4588, 1.0}},
+    // difficulty 44 (M): Legendary 1.95% / Mythic 97.72% / Exotic 0.33%
+    {44, 3, {rr_rarity_id_legendary, rr_rarity_id_mythic,
+             rr_rarity_id_exotic},
+     {0.0195, 0.9972, 1.0}},
+    // difficulty 48 (x): Mythic 98.35% / Exotic 1.65%
+    {48, 2, {rr_rarity_id_mythic, rr_rarity_id_exotic},
+     {0.9835, 1.0}},
+    // difficulty 52 (X): Mythic 69.48% / Exotic 30.02% / Ancient 0.5%
+    {52, 3, {rr_rarity_id_mythic, rr_rarity_id_exotic,
+             rr_rarity_id_ancient},
+     {0.6948, 0.9950, 1.0}},
+    // difficulty 57 (a): Mythic 53.15% / Exotic 45.60%
+    //                  / Ancient 1% / Eternal 0.25%
+    {57, 4, {rr_rarity_id_mythic, rr_rarity_id_exotic,
+             rr_rarity_id_ancient, rr_rarity_id_eternal},
+     {0.5315, 0.9875, 0.9975, 1.0}},
+    // difficulty 60 (A): Mythic 9.83% / Exotic 87.67%
+    //                  / Ancient 2% / Eternal 0.5%
+    {60, 4, {rr_rarity_id_mythic, rr_rarity_id_exotic,
+             rr_rarity_id_ancient, rr_rarity_id_eternal},
+     {0.0983, 0.9750, 0.9950, 1.0}},
+};
+
+uint8_t get_spawn_rarity_by_difficulty(uint8_t difficulty)
+{
+    for (uint64_t i = 0; i < sizeof(rr_zone_rarity_table) /
+                                   sizeof(rr_zone_rarity_table[0]);
+         ++i)
+    {
+        if (rr_zone_rarity_table[i].difficulty != difficulty)
+            continue;
+        float roll = rr_frand();
+        for (uint8_t r = 0; r < rr_zone_rarity_table[i].count; ++r)
+            if (roll < rr_zone_rarity_table[i].threshold[r])
+                return rr_zone_rarity_table[i].rarity[r];
+        return rr_zone_rarity_table[i]
+            .rarity[rr_zone_rarity_table[i].count - 1];
+    }
+    // Not in table (letters t..B, difficulty > 60): keep wave-based.
+    uint32_t zone_wave = difficulty * 5 / 2;
+    if (zone_wave < RR_WAVE_FIRST)
+        zone_wave = RR_WAVE_FIRST;
+    return get_spawn_rarity(zone_wave);
 }
 
 // For waves 220+, rolls Supernova into the pool

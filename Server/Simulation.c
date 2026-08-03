@@ -47,6 +47,9 @@ static void set_respawn_zone(struct rr_component_arena *arena, uint32_t x,
 #define SPAWN_ZONE_X 1
 #define SPAWN_ZONE_Y 1
 
+#define OCEAN_SPAWN_X 12
+#define OCEAN_SPAWN_Y 19
+
 static void set_special_zone(uint8_t biome, uint8_t (*fun)(), uint32_t x,
                              uint32_t y, uint32_t w, uint32_t h)
 {
@@ -150,6 +153,8 @@ static struct zone zone_positions[ZONE_POSITION_COUNT] = {
 
 static void set_spawn_zones(uint8_t biome)
 {
+    if (biome == rr_biome_id_ocean)
+        return;
     uint32_t dim = RR_MAZES[biome].maze_dim;
     for (uint64_t i = 0; i < ZONE_POSITION_COUNT; i++)
     {
@@ -168,7 +173,10 @@ void rr_simulation_init(struct rr_simulation *this)
     struct rr_component_arena *arena = rr_simulation_add_arena(this, id);
     arena->biome = RR_GLOBAL_BIOME;
     rr_component_arena_spatial_hash_init(arena, this);
-    set_respawn_zone(arena, SPAWN_ZONE_X, SPAWN_ZONE_Y);
+    if (arena->biome == rr_biome_id_ocean)
+        set_respawn_zone(arena, OCEAN_SPAWN_X, OCEAN_SPAWN_Y);
+    else
+        set_respawn_zone(arena, SPAWN_ZONE_X, SPAWN_ZONE_Y);
     set_spawn_zones(arena->biome);
 }
 
@@ -244,10 +252,7 @@ static void spawn_mob(struct rr_simulation *this, uint32_t grid_x,
         id = get_spawn_id(arena->biome, grid);
     if (id >= rr_mob_id_max)
         return;
-    uint32_t zone_wave = grid->difficulty * 5 / 2;
-    if (zone_wave < RR_WAVE_FIRST)
-        zone_wave = RR_WAVE_FIRST;
-    uint8_t rarity = get_spawn_rarity(zone_wave);
+    uint8_t rarity = get_spawn_rarity_by_difficulty(grid->difficulty);
     if (!should_spawn_at(id, rarity))
         return;
     for (uint32_t n = 0; n < 10; ++n)

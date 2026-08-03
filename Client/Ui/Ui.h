@@ -198,6 +198,8 @@ rr_ui_owner_button_init(float,
 
 extern struct rr_ui_element *rr_ui_scroll_container_init(struct rr_ui_element *,
                                                          float);
+extern void rr_ui_scroll_container_scroll_to_bottom(struct rr_ui_element *);
+extern void rr_ui_scroll_container_scroll(struct rr_ui_element *, float);
 
 extern struct rr_ui_element *rr_ui_text_input_init(float, float, char *,
                                                    uint32_t, char *);

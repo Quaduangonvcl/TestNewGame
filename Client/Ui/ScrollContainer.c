@@ -62,17 +62,17 @@ static void scroll_container_on_render(struct rr_ui_element *this,
         if (shift && child_w > this->abs_width)
         {
             game->block_fov_adjustment = 1;
-            data->x += game->input_data->scroll_delta * 0.4;
+            data->x += game->input_data->scroll_delta * 1.2;
         }
         else if (child_h > this->abs_height)
         {
             game->block_fov_adjustment = 1;
-            data->y += game->input_data->scroll_delta * 0.4;
+            data->y += game->input_data->scroll_delta * 1.2;
         }
         else if (child_w > this->abs_width)
         {
             game->block_fov_adjustment = 1;
-            data->x += game->input_data->scroll_delta * 0.4;
+            data->x += game->input_data->scroll_delta * 1.2;
         }
     }
 
@@ -210,4 +210,27 @@ struct rr_ui_element *rr_ui_scroll_container_init(struct rr_ui_element *c,
     this->poll_events = scroll_container_poll_events;
     this->resizeable = rr_ui_scroll_container;
     return this;
+}
+
+void rr_ui_scroll_container_scroll_to_bottom(struct rr_ui_element *this)
+{
+    struct scroll_container_metadata *data = this->data;
+    float child_h = this->elements.start[0]->abs_height;
+    data->y = child_h - this->abs_height;
+    if (data->y < 0)
+        data->y = 0;
+    data->lerp_y = data->y;
+}
+
+void rr_ui_scroll_container_scroll(struct rr_ui_element *this, float delta)
+{
+    struct scroll_container_metadata *data = this->data;
+    float child_h = this->elements.start[0]->abs_height;
+    if (child_h <= this->abs_height)
+        return;
+    data->y += delta;
+    if (data->y > child_h - this->abs_height)
+        data->y = child_h - this->abs_height;
+    if (data->y < 0)
+        data->y = 0;
 }

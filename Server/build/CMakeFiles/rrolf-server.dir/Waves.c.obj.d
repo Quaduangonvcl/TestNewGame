@@ -94,4 +94,5 @@ CMakeFiles/rrolf-server.dir/Waves.c.obj: \
   /workspaces/TestNewGame/Server/../Shared/Rivet.h \
   /workspaces/TestNewGame/Server/../Shared/Component/Relations.h \
   /workspaces/TestNewGame/Server/../Shared/Component/Web.h \
-  /workspaces/TestNewGame/Server/../Shared/Component/Nest.h
+  /workspaces/TestNewGame/Server/../Shared/Component/Nest.h \
+  /workspaces/TestNewGame/Server/../Shared/Squad.h

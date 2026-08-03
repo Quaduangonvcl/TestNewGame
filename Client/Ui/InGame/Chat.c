@@ -16,6 +16,7 @@
 
 #include <Client/Ui/Ui.h>
 
+#include <stdlib.h>
 #include <string.h>
 #include <stdio.h>
 #include <math.h>
@@ -32,6 +33,20 @@
 #include <Client/DOM.h>
 
 static uint8_t min_level_to_chat = 0;
+static struct rr_ui_element *chat_log_scroll = NULL;
+static struct rr_ui_element *chat_rows[CHAT_MAX_MESSAGES];
+
+static void add_online_player_suggestions(struct rr_game *game,
+                                          const char *partial, int plen);
+
+static uint8_t chat_row_should_show(struct rr_ui_element *this,
+                                    struct rr_game *game)
+{
+    for (uint8_t i = 0; i < CHAT_MAX_MESSAGES; ++i)
+        if (chat_rows[i] == this)
+            return game->chat.messages[i].text[0] != 0;
+    return 1;
+}
 
 static int str_nicmp(const char *a, const char *b, size_t n)
 {
@@ -220,8 +235,27 @@ static void compute_chat_suggestions(struct rr_game *game, int cursor_pos)
     }
     else if (strcmp(cmd, "kill") == 0)
     {
-        strcpy(game->chat.suggestions[0], "(no arguments)");
-        game->chat.suggestion_count = 1;
+        if (arg_spaces == 0)
+        {
+            if (plen == 0 || strncmp("all", partial, plen) == 0)
+            {
+                strcpy(game->chat.suggestions[game->chat.suggestion_count], "all");
+                game->chat.suggestion_count++;
+            }
+        }
+        else if (arg_spaces == 1)
+        {
+            static const char *kill_targets[] = {"mobs", "player"};
+            for (int i = 0; i < 2 && game->chat.suggestion_count < CHAT_MAX_SUGGESTIONS; i++)
+            {
+                if (plen == 0 || strncmp(kill_targets[i], partial, plen) == 0)
+                {
+                    strcpy(game->chat.suggestions[game->chat.suggestion_count], kill_targets[i]);
+                    game->chat.suggestion_count++;
+                }
+            }
+        }
+        add_online_player_suggestions(game, partial, plen);
     }
     else if (strcmp(cmd, "speed") == 0 || strcmp(cmd, "fov") == 0)
     {
@@ -297,16 +331,13 @@ static void compute_chat_suggestions(struct rr_game *game, int cursor_pos)
     {
         if (arg_spaces == 0)
         {
-            strcpy(game->chat.suggestions[game->chat.suggestion_count], "all");
-            game->chat.suggestion_count++;
-            for (int i = 0; i < RR_SQUAD_MEMBER_COUNT && game->chat.suggestion_count < CHAT_MAX_SUGGESTIONS; i++)
+            if (plen == 0 || strncmp("all", partial, plen) == 0)
             {
-                if (!game->squad.squad_members[i].in_use) continue;
-                if (plen > 0 && str_nicmp(game->squad.squad_members[i].nickname, partial, plen) != 0) continue;
-                strcpy(game->chat.suggestions[game->chat.suggestion_count], game->squad.squad_members[i].nickname);
+                strcpy(game->chat.suggestions[game->chat.suggestion_count], "all");
                 game->chat.suggestion_count++;
             }
         }
+        add_online_player_suggestions(game, partial, plen);
     }
     else if (strcmp(cmd, "help") == 0)
     {
@@ -318,12 +349,49 @@ static void compute_chat_suggestions(struct rr_game *game, int cursor_pos)
     }
 }
 
+static void add_online_player_suggestions(struct rr_game *game,
+                                          const char *partial, int plen)
+{
+    if (game->chat.suggestion_count >= CHAT_MAX_SUGGESTIONS)
+        return;
+    for (uint8_t m = 0; m < CHAT_MAX_MESSAGES; ++m)
+    {
+        char *p = strstr(game->chat.messages[m].text, "online: ");
+        if (!p)
+            continue;
+        p += 8;
+        while (*p)
+        {
+            while (*p == ' ')
+                p++;
+            if (*p == 0)
+                break;
+            char name[32];
+            int i = 0;
+            while (*p && *p != ' ' && i < 31)
+                name[i++] = *p++;
+            name[i] = 0;
+            if (i == 0)
+                continue;
+            if (plen == 0 || strncmp(name, partial, plen) == 0 ||
+                str_nicmp(name, partial, plen) == 0)
+            {
+                if (game->chat.suggestion_count >= CHAT_MAX_SUGGESTIONS)
+                    return;
+                snprintf(game->chat.suggestions[game->chat.suggestion_count],
+                         64, "%s", name);
+                game->chat.suggestion_count++;
+            }
+        }
+    }
+}
+
 static void insert_chat_suggestion(struct rr_game *game)
 {
     if (game->chat.suggestion_count == 0) return;
     if (game->chat.selected_suggestion >= game->chat.suggestion_count) return;
     uint8_t sel = game->chat.selected_suggestion;
-    char insert_val[16] = {0};
+    char insert_val[64] = {0};
     char *sug = game->chat.suggestions[sel];
     char *paren = strchr(sug, '(');
     if (paren)
@@ -335,7 +403,7 @@ static void insert_chat_suggestion(struct rr_game *game)
         insert_val[len] = 0;
     }
     else
-        strncpy(insert_val, sug, 15);
+        strncpy(insert_val, sug, 63);
 
     char new_text[128] = {0};
     char *text = game->chat.sending;
@@ -431,6 +499,22 @@ static void chat_bar_animate(struct rr_ui_element *this, struct rr_game *game)
     this->fill = 0x80000000;
     if (!game->chat.chat_active)
         game->chat.suggestion_count = 0;
+
+    if (chat_log_scroll != NULL)
+    {
+        if (game->input_data->scroll_delta != 0 &&
+            rr_ui_mouse_over(this, game))
+        {
+            game->chat.chat_follow_bottom = 0;
+            rr_ui_scroll_container_scroll(chat_log_scroll,
+                game->input_data->scroll_delta * 1.2);
+        }
+        if (game->chat.chat_follow_bottom)
+        {
+            rr_ui_scroll_container_scroll_to_bottom(chat_log_scroll);
+            game->chat.chat_follow_bottom = 0;
+        }
+    }
 
     uint8_t error = 0;
     if (game->chat.chat_active)
@@ -573,33 +657,114 @@ static uint8_t chat_should_show(struct rr_ui_element *this,
     return r;
 }
 
+#define CHAT_LINE_LENGTH 36
+#define CHAT_MAX_LINES 28
+
+struct rr_ui_chat_line
+{
+    struct rr_game_chat_message *message;
+    uint8_t line;
+    char buf[CHAT_LINE_LENGTH + 1];
+};
+
+static size_t chat_line_wrap_end(char const *text, size_t start, size_t len)
+{
+    size_t end = start + CHAT_LINE_LENGTH;
+    if (end > len)
+        return len;
+    for (size_t i = end; i > start; --i)
+        if (text[i] == ' ')
+        {
+            end = i;
+            break;
+        }
+    return end;
+}
+
+static size_t chat_line_start(char const *text, size_t line, size_t len)
+{
+    size_t start = 0;
+    for (size_t l = 0; l < line; ++l)
+        start = chat_line_wrap_end(text, start, len) + 1;
+    return start;
+}
+
+static void chat_line_on_render(struct rr_ui_element *this,
+                                struct rr_game *game)
+{
+    struct rr_ui_chat_line *meta = this->data;
+    char const *text = meta->message->text;
+    size_t len = strlen(text);
+    size_t start = chat_line_start(text, meta->line, len);
+    if (start >= len)
+        return;
+    size_t end = chat_line_wrap_end(text, start, len);
+    memcpy(meta->buf, text + start, end - start);
+    meta->buf[end - start] = 0;
+    this->fill = meta->message->type == 1 ? 0xffffdd00 : 0xffffffff;
+    struct rr_renderer *renderer = game->renderer;
+    rr_renderer_scale(renderer, renderer->scale);
+    this->abs_width = this->width =
+        rr_renderer_get_text_size(meta->buf) * this->height;
+    rr_renderer_set_text_baseline(renderer, 1);
+    rr_renderer_set_text_align(renderer, 1);
+    rr_renderer_set_fill(renderer, this->fill);
+    rr_renderer_set_stroke(renderer, 0xff222222);
+    rr_renderer_set_text_size(renderer, this->height);
+    rr_renderer_set_line_width(renderer, this->height * 0.12);
+    rr_renderer_stroke_text(renderer, meta->buf, 0, 0);
+    rr_renderer_fill_text(renderer, meta->buf, 0, 0);
+}
+
+static uint8_t chat_line_should_show(struct rr_ui_element *this,
+                                     struct rr_game *game)
+{
+    struct rr_ui_chat_line *meta = this->data;
+    char const *text = meta->message->text;
+    return chat_line_start(text, meta->line, strlen(text)) <
+           strlen(text);
+}
+
 static struct rr_ui_element *rr_ui_chat_text_init(struct rr_game_chat_message
 *message)
 {
-    uint32_t color = message->type == 1 ? 0xffffdd00 : 0xffffffff;
-    return rr_ui_set_justify(
-        rr_ui_h_container_init(rr_ui_container_init(), 0, 10,
-            rr_ui_text_init(message->text, 16, color),
-            NULL
-        ),
-    -1, -1);
+    struct rr_ui_element *col =
+        rr_ui_set_justify(
+            rr_ui_v_container_init(rr_ui_container_init(), 0, 2, NULL), -1,
+            -1);
+    for (uint8_t line = 0; line < CHAT_MAX_LINES; ++line)
+    {
+        struct rr_ui_element *el = rr_ui_element_init();
+        struct rr_ui_chat_line *meta = malloc(sizeof *meta);
+        meta->message = message;
+        meta->line = line;
+        el->data = meta;
+        el->abs_height = el->height = 16;
+        el->abs_width = el->width = 50;
+        el->on_render = chat_line_on_render;
+        el->should_show = chat_line_should_show;
+        rr_ui_container_add_element(
+            col,
+            rr_ui_set_justify(
+                rr_ui_h_container_init(rr_ui_container_init(), 0, 10, el, NULL),
+                -1, -1));
+    }
+    return col;
 }
 
 struct rr_ui_element *rr_ui_message_box_init(struct rr_game *game)
 {
-    return rr_ui_v_container_init(rr_ui_container_init(), 0, 10,
-        rr_ui_chat_text_init(&game->chat.messages[0]),
-        rr_ui_chat_text_init(&game->chat.messages[1]),
-        rr_ui_chat_text_init(&game->chat.messages[2]),
-        rr_ui_chat_text_init(&game->chat.messages[3]),
-        rr_ui_chat_text_init(&game->chat.messages[4]),
-        rr_ui_chat_text_init(&game->chat.messages[5]),
-        rr_ui_chat_text_init(&game->chat.messages[6]),
-        rr_ui_chat_text_init(&game->chat.messages[7]),
-        rr_ui_chat_text_init(&game->chat.messages[8]),
-        rr_ui_chat_text_init(&game->chat.messages[9]),
-        NULL
-    );
+    struct rr_ui_element *messages =
+        rr_ui_v_container_init(rr_ui_container_init(), 0, 10, NULL);
+    for (uint8_t i = 0; i < CHAT_MAX_MESSAGES; ++i)
+    {
+        struct rr_ui_element *row =
+            rr_ui_chat_text_init(&game->chat.messages[i]);
+        chat_rows[i] = row;
+        row->should_show = chat_row_should_show;
+        rr_ui_container_add_element(messages, row);
+    }
+    return messages;
 }
 
 struct rr_ui_element *rr_ui_chat_bar_init(struct rr_game *game)
@@ -629,12 +794,14 @@ struct rr_ui_element *rr_ui_chat_bar_init(struct rr_game *game)
     this->on_secondary_render = chat_bar_render;
     struct rr_ui_element *messages = rr_ui_message_box_init(game);
     messages->prevent_on_event = 1;
+    chat_log_scroll = rr_ui_scroll_container_init(messages, 290);
     struct rr_ui_element *chat = rr_ui_v_container_init(rr_ui_container_init(), 10, 10,
-        rr_ui_set_justify(messages, -1, -1),
+        rr_ui_set_justify(chat_log_scroll, -1, -1),
         rr_ui_set_justify(this, -1, -1),
         NULL
     );
     chat->pass_on_event = 1;
     chat->should_show = chat_should_show;
+    game->chat.chat_follow_bottom = 1;
     return chat;
 }

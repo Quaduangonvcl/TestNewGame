@@ -4,9 +4,12 @@ CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.obj: \
   /opt/emsdk/upstream/lib/clang/24/include/stdint.h \
   /opt/emsdk/upstream/emscripten/cache/sysroot/include/stdint.h \
   /opt/emsdk/upstream/emscripten/cache/sysroot/include/bits/alltypes.h \
+  /opt/emsdk/upstream/emscripten/cache/sysroot/include/compat/stdlib.h \
+  /opt/emsdk/upstream/emscripten/cache/sysroot/include/stdlib.h \
+  /opt/emsdk/upstream/emscripten/cache/sysroot/include/features.h \
+  /opt/emsdk/upstream/emscripten/cache/sysroot/include/alloca.h \
   /opt/emsdk/upstream/emscripten/cache/sysroot/include/compat/string.h \
   /opt/emsdk/upstream/emscripten/cache/sysroot/include/string.h \
-  /opt/emsdk/upstream/emscripten/cache/sysroot/include/features.h \
   /opt/emsdk/upstream/emscripten/cache/sysroot/include/strings.h \
   /opt/emsdk/upstream/emscripten/cache/sysroot/include/stdio.h \
   /opt/emsdk/upstream/emscripten/cache/sysroot/include/wasi/api.h \
@@ -55,9 +58,6 @@ CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.obj: \
   /opt/emsdk/upstream/emscripten/cache/sysroot/include/stdbool.h \
   /opt/emsdk/upstream/emscripten/cache/sysroot/include/emscripten/em_types.h \
   /opt/emsdk/upstream/emscripten/cache/sysroot/include/emscripten/promise.h \
-  /opt/emsdk/upstream/emscripten/cache/sysroot/include/compat/stdlib.h \
-  /opt/emsdk/upstream/emscripten/cache/sysroot/include/stdlib.h \
-  /opt/emsdk/upstream/emscripten/cache/sysroot/include/alloca.h \
   /opt/emsdk/upstream/emscripten/cache/sysroot/include/emscripten/version.h \
   /opt/emsdk/upstream/emscripten/cache/sysroot/include/emscripten/wget.h \
   /workspaces/TestNewGame/Client/../Client/Socket.h \

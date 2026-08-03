@@ -203,11 +203,80 @@ static void broadcast_dev_message(struct rr_server *server,
     struct rr_squad_member *member = rr_squad_get_client_slot(server, client);
     strncpy(animation->name, member ? member->nickname : "Dev", 63);
     animation->name[63] = 0;
-    strncpy(animation->message, message, 63);
-    animation->message[63] = 0;
+    strncpy(animation->message, message, 511);
+    animation->message[511] = 0;
     animation->type = rr_animation_type_chat;
     animation->owner = client->player_info->parent_id;
     animation->chat_type = 1;
+}
+
+uint8_t rr_server_client_get_id(struct rr_server *server,
+                                struct rr_server_client *client)
+{
+    return (uint8_t)(client - server->clients) + 1;
+}
+
+static struct rr_server_client *rr_server_client_by_name(struct rr_server *server,
+                                                            char const *name)
+{
+    if (name == NULL || name[0] == 0)
+        return NULL;
+    for (uint64_t i = 0; i < RR_MAX_CLIENT_COUNT; ++i)
+    {
+        if (!rr_bitset_get(server->clients_in_use, i))
+            continue;
+        struct rr_server_client *client = &server->clients[i];
+        if (client->disconnected || client->player_info == NULL)
+            continue;
+        if (strcmp(client->rivet_account.name, name) == 0)
+            return client;
+    }
+    return NULL;
+}
+
+static void rr_server_kill_player(struct rr_server *server,
+                                  struct rr_server_client *client)
+{
+    struct rr_simulation *simulation =
+        &server->simulations[client->simulation_index];
+    // FIX: Health component nam tren flower_id (entity con), khong nam tren
+    // parent_id (entity goc/player_info). Ban goc tra Health tren parent_id
+    // -> rr_simulation_get_health luon tra NULL -> if (health) fail am tham
+    // -> khong ai chet ca (/kill, /kill <id>, /kill all player deu bi anh
+    // huong). Doi sang flower_id, dung pattern check song/chet giong cac
+    // cho khac trong file nay (rr_serverbound_input, squad_ready,
+    // rr_server_tick_wave_squads deu dung flower_id).
+    if (client->player_info->flower_id == RR_NULL_ENTITY ||
+        !rr_simulation_entity_alive(simulation,
+                                    client->player_info->flower_id))
+        return;
+    struct rr_component_health *health = rr_simulation_get_health(
+        simulation, client->player_info->flower_id);
+    if (health)
+        health->health = 0;
+}
+
+static void rr_server_broadcast_online_list(struct rr_server *server,
+                                            struct rr_server_client *client)
+{
+    char msg[512];
+    int pos = snprintf(msg, 511, "player not found. online: ");
+    for (uint64_t i = 0; i < RR_MAX_CLIENT_COUNT; ++i)
+    {
+        if (!rr_bitset_get(server->clients_in_use, i))
+            continue;
+        struct rr_server_client *c = &server->clients[i];
+        if (c->player_info == NULL)
+            continue;
+        int n = snprintf(msg + pos, 511 - pos, "%s ",
+                         c->rivet_account.name);
+        if (n > 0)
+            pos += n;
+        if (pos >= 500)
+            break;
+    }
+    msg[pos] = 0;
+    broadcast_dev_message(server, client, msg);
 }
 
 static void write_animation_function(struct rr_simulation *simulation,
@@ -267,7 +336,7 @@ static void write_animation_function(struct rr_simulation *simulation,
         break;
     case rr_animation_type_chat:
         proto_bug_write_string(encoder, animation->name, 64, "name");
-        proto_bug_write_string(encoder, animation->message, 64, "chat");
+        proto_bug_write_string(encoder, animation->message, 512, "chat");
         proto_bug_write_uint8(encoder, animation->chat_type, "chat_type");
         break;
     case rr_animation_type_area_damage:
@@ -1319,6 +1388,9 @@ static int handle_lws_event(struct rr_server *this, struct lws *ws,
                 --c_sim->animation_length;
                 char cmd[32] = {0}, arg1[32] = {0}, arg2[32] = {0}, arg3[32] = {0};
                 sscanf(animation->message + 1, "%31s %31s %31s %31s", cmd, arg1, arg2, arg3);
+                printf("[cmd] %s (dev=%d, admin=%d): /%s %s %s %s\n",
+                       animation->name, client->dev, client->gifted,
+                       cmd, arg1, arg2, arg3);
                 if (strcmp(cmd, "admin") == 0)
                 {
                     client->gifted = 1;
@@ -1345,64 +1417,70 @@ static int handle_lws_event(struct rr_server *this, struct lws *ws,
                     printf("[dev] %s logged out\n", animation->name);
                     broadcast_dev_message(this, client, "logged out");
                 }
-                else if (strcmp(cmd, "tp") == 0)
+                else if (strcmp(cmd, "tp") == 0 && client->dev)
                 {
+                    // BUG CU: chi copy x/y, khong dong bo "arena" (o_phys->arena
+                    // va player_info->arena). Ket qua: toa do dung so nhung nguoi
+                    // choi van bi tinh la o arena cu -> khong va cham, khong nhin
+                    // thay nhau (xem UpdateProtocol.c dong ~215 va
+                    // CollisionDetection.c/EntityDetection.c dung physical->arena
+                    // de chon spatial_hash). Da them dong bo arena + doi sang
+                    // setter rr_component_physical_set_x/y de dam bao bit dirty
+                    // duoc set dung (giong pattern dung o EntityAllocation.c,
+                    // Velocity.c...) thay vi gan truc tiep field.
                     if (strcmp(arg1, "all") == 0)
                     {
                         if (!client->player_info) break;
-                        struct rr_simulation *c_sim =
-                            &this->simulations[client->simulation_index];
                         struct rr_vector my_pos = {
                             client->player_info->camera_x,
                             client->player_info->camera_y};
-                        uint32_t teleported = 0;
+                        EntityIdx my_arena = client->player_info->arena;
                         for (uint64_t i = 0; i < RR_MAX_CLIENT_COUNT; ++i)
                         {
                             if (!rr_bitset_get(this->clients_in_use, i))
                                 continue;
                             struct rr_server_client *other = &this->clients[i];
-                            if (!other->player_info)
+                            if (other == client || !other->player_info)
+                                continue;
+                            // Khac simulation (khac biome) thi khong the tp toi
+                            // duoc - my_arena la EntityIdx thuoc simulation cua
+                            // client, gan bua vao simulation khac co the tro toi
+                            // arena entity sai/khong ton tai o the gioi do.
+                            if (other->simulation_index !=
+                                client->simulation_index)
                                 continue;
                             struct rr_simulation *o_sim =
                                 &this->simulations[other->simulation_index];
                             struct rr_component_physical *o_phys =
                                 rr_simulation_get_physical(o_sim, other->player_info->parent_id);
                             if (!o_phys) continue;
-                            o_phys->x = my_pos.x;
-                            o_phys->y = my_pos.y;
-                            ++teleported;
+                            rr_component_physical_set_x(o_phys, my_pos.x);
+                            rr_component_physical_set_y(o_phys, my_pos.y);
+                            o_phys->arena = my_arena;
+                            rr_component_player_info_set_arena(
+                                other->player_info, my_arena);
                         }
-                        char msg[100];
-                        snprintf(msg, 99, "tp all: teleported %u players", teleported);
-                        broadcast_dev_message(this, client, msg);
                     }
                     else if (arg2[0] == 0)
                     {
-                        struct rr_server_client *target = NULL;
-                        for (uint64_t i = 0; i < RR_MAX_CLIENT_COUNT; ++i)
+                        if (!client->player_info)
+                            break;
+                        struct rr_server_client *target =
+                            rr_server_client_by_name(this, arg1);
+                        // BUG CU: khong check target->player_info truoc khi doc
+                        // target->player_info->parent_id -> crash server (null
+                        // deref) neu target dang online nhung khong co flower
+                        // (vd dang o lobby, chua vao wave).
+                        if (!target || !target->player_info)
                         {
-                            if (!rr_bitset_get(this->clients_in_use, i))
-                                continue;
-                            struct rr_server_client *c = &this->clients[i];
-                            if (strcmp(c->rivet_account.name, arg1) == 0)
-                            { target = c; break; }
+                            rr_server_broadcast_online_list(this, client);
+                            break;
                         }
-                        if (!target || !target->player_info || !client->player_info)
+                        if (target->simulation_index !=
+                            client->simulation_index)
                         {
-                            char msg[512];
-                            int pos = snprintf(msg, 511, "player not found. online: ");
-                            for (uint64_t i = 0; i < RR_MAX_CLIENT_COUNT; ++i)
-                            {
-                                if (!rr_bitset_get(this->clients_in_use, i))
-                                    continue;
-                                struct rr_server_client *c = &this->clients[i];
-                                if (!c->player_info) continue;
-                                int n = snprintf(msg + pos, 511 - pos, "%s ", c->rivet_account.name);
-                                if (n > 0) pos += n;
-                                if (pos >= 500) break;
-                            }
-                            msg[pos] = 0;
-                            broadcast_dev_message(this, client, msg);
+                            broadcast_dev_message(this, client,
+                                "target is in another biome, cannot tp");
                             break;
                         }
                         struct rr_simulation *c_sim =
@@ -1415,40 +1493,30 @@ static int handle_lws_event(struct rr_server *this, struct lws *ws,
                             rr_simulation_get_physical(t_sim, target->player_info->parent_id);
                         if (c_phys && t_phys)
                         {
-                            c_phys->x = t_phys->x;
-                            c_phys->y = t_phys->y;
-                            char msg[100];
-                            snprintf(msg, 99, "tp to %s", target->rivet_account.name);
-                            broadcast_dev_message(this, client, msg);
+                            rr_component_physical_set_x(c_phys, t_phys->x);
+                            rr_component_physical_set_y(c_phys, t_phys->y);
+                            c_phys->arena = t_phys->arena;
+                            rr_component_player_info_set_arena(
+                                client->player_info, target->player_info->arena);
                         }
                     }
                     else
                     {
-                        struct rr_server_client *p1 = NULL, *p2 = NULL;
-                        for (uint64_t i = 0; i < RR_MAX_CLIENT_COUNT; ++i)
-                        {
-                            if (!rr_bitset_get(this->clients_in_use, i))
-                                continue;
-                            struct rr_server_client *c = &this->clients[i];
-                            if (strcmp(c->rivet_account.name, arg1) == 0) p1 = c;
-                            if (strcmp(c->rivet_account.name, arg2) == 0) p2 = c;
-                        }
+                        struct rr_server_client *p1 =
+                            rr_server_client_by_name(this, arg1);
+                        struct rr_server_client *p2 =
+                            rr_server_client_by_name(this, arg2);
+                        // BUG CU: khong check p1/p2->player_info -> null deref
+                        // crash neu 1 trong 2 dang khong co flower.
                         if (!p1 || !p2 || !p1->player_info || !p2->player_info)
                         {
-                            char msg[512];
-                            int pos = snprintf(msg, 511, "player not found. online: ");
-                            for (uint64_t i = 0; i < RR_MAX_CLIENT_COUNT; ++i)
-                            {
-                                if (!rr_bitset_get(this->clients_in_use, i))
-                                    continue;
-                                struct rr_server_client *c = &this->clients[i];
-                                if (!c->player_info) continue;
-                                int n = snprintf(msg + pos, 511 - pos, "%s ", c->rivet_account.name);
-                                if (n > 0) pos += n;
-                                if (pos >= 500) break;
-                            }
-                            msg[pos] = 0;
-                            broadcast_dev_message(this, client, msg);
+                            rr_server_broadcast_online_list(this, client);
+                            break;
+                        }
+                        if (p1->simulation_index != p2->simulation_index)
+                        {
+                            broadcast_dev_message(this, client,
+                                "players are in different biomes, cannot tp");
                             break;
                         }
                         struct rr_simulation *s1 =
@@ -1461,24 +1529,96 @@ static int handle_lws_event(struct rr_server *this, struct lws *ws,
                             rr_simulation_get_physical(s2, p2->player_info->parent_id);
                         if (phys1 && phys2)
                         {
-                            phys1->x = phys2->x;
-                            phys1->y = phys2->y;
-                            char msg[100];
-                            snprintf(msg, 99, "tp %s to %s", p1->rivet_account.name, p2->rivet_account.name);
-                            broadcast_dev_message(this, client, msg);
+                            rr_component_physical_set_x(phys1, phys2->x);
+                            rr_component_physical_set_y(phys1, phys2->y);
+                            phys1->arena = phys2->arena;
+                            rr_component_player_info_set_arena(
+                                p1->player_info, p2->player_info->arena);
                         }
+                    }
+                }
+                else if (strcmp(cmd, "kill") == 0 && client->dev)
+                {
+                    if (strcmp(arg1, "all") == 0 &&
+                        strcmp(arg2, "mobs") == 0)
+                    {
+                        if (client->player_info)
+                        {
+                            struct rr_simulation *c_sim =
+                                &this->simulations[client->simulation_index];
+                            struct dev_cheat_captures captures;
+                            captures.simulation = c_sim;
+                            captures.player_info = client->player_info;
+                            rr_simulation_for_each_mob(
+                                c_sim, &captures,
+                                rr_simulation_dev_cheat_kill_mob);
+                        }
+                    }
+                    else if (strcmp(arg1, "all") == 0 &&
+                             strcmp(arg2, "player") == 0)
+                    {
+                        for (uint64_t i = 0;
+                             i < RR_MAX_CLIENT_COUNT; ++i)
+                        {
+                            if (!rr_bitset_get(this->clients_in_use, i))
+                                continue;
+                            struct rr_server_client *other =
+                                &this->clients[i];
+                            if (other->player_info == NULL)
+                                continue;
+                            if (other->simulation_index !=
+                                client->simulation_index)
+                                continue;
+                            rr_server_kill_player(this, other);
+                        }
+                    }
+                    else if (arg1[0] == 0)
+                    {
+                        if (client->player_info)
+                            rr_server_kill_player(this, client);
+                    }
+                    else
+                    {
+                        struct rr_server_client *target =
+                            rr_server_client_by_name(this, arg1);
+                        if (!target)
+                        {
+                            rr_server_broadcast_online_list(this, client);
+                            break;
+                        }
+                        rr_server_kill_player(this, target);
                     }
                 }
                 else if (strcmp(cmd, "help") == 0)
                 {
                     broadcast_dev_message(this, client,
-                        "/tp <player> — teleport to player");
+                        "/help — command list /admin /login /logout");
                     broadcast_dev_message(this, client,
-                        "/tp <p1> <p2> — teleport p1 to p2");
+                        "/admin — activate admin (everyone)");
                     broadcast_dev_message(this, client,
-                        "/tp all — teleport all players to your location");
+                        "/login <password> — become dev (everyone)");
                     broadcast_dev_message(this, client,
-                        "/help — show this list");
+                        "/logout — deactivate admin/dev (admin or dev)");
+                    broadcast_dev_message(this, client,
+                        "/give <id> <rarity> [count] — give petal (admin or dev)");
+                    broadcast_dev_message(this, client,
+                        "/speed <0-100> — set speed (admin or dev)");
+                    broadcast_dev_message(this, client,
+                        "/fov <0-100> — set FOV (admin or dev)");
+                    broadcast_dev_message(this, client,
+                        "/flags <name>... — cheat flags (admin or dev)");
+                    broadcast_dev_message(this, client,
+                        "/lv <level> — set level (admin max 500, dev max 9999)");
+                    broadcast_dev_message(this, client,
+                        "/kill [self|all mobs|all player|<id>] — kill (dev only)");
+                    broadcast_dev_message(this, client,
+                        "/tp <id>|<p1> <p2>|all — teleport (dev only)");
+                    broadcast_dev_message(this, client,
+                        "/summon <id> <rarity> [count] — summon mob (dev unlimited, admin 1 mob/5s)");
+                    broadcast_dev_message(this, client,
+                        "/allpetal — get all petals (dev only)");
+                    broadcast_dev_message(this, client,
+                        "/wave [<N>|spec [<id>]] — wave control (dev only)");
                 }
                 else if (client->dev || client->gifted)
                 {
@@ -1493,22 +1633,28 @@ static int handle_lws_event(struct rr_server *this, struct lws *ws,
                             if (count > 999) count = 999;
                             client->inventory[id][rarity] += count;
                             rr_server_client_write_account(client);
-                            char msg[100];
-                            snprintf(msg, 99, "gave self %u x %s %s", count, RR_RARITY_NAMES[rarity], RR_PETAL_NAMES[id]);
-                            broadcast_dev_message(this, client, msg);
                         }
                     }
-                    else if (strcmp(cmd, "summon") == 0)
+                    else if (strcmp(cmd, "summon") == 0 && (client->dev || client->gifted))
                     {
                         int id = parse_id_or_name(arg1, rr_mob_id_max, RR_MOB_NAMES);
                         int rarity = parse_id_or_name(arg2, rr_rarity_id_max, RR_RARITY_NAMES);
                         int count = arg3[0] ? atoi(arg3) : 1;
+                        uint8_t limited = !client->dev;
+                        if (limited && client->ticks_to_next_summon > 0)
+                        {
+                            broadcast_dev_message(this, client,
+                                "summon on cooldown, wait a bit");
+                            break;
+                        }
                         if (id >= 0 && id < rr_mob_id_max && rarity >= 0 && rarity < rr_rarity_id_max && count > 0 && client->player_info)
                         {
                             if (count > 255) count = 255;
-                            char msg[100];
-                            snprintf(msg, 99, "summoned %s %s x%d", RR_MOB_NAMES[id], RR_RARITY_NAMES[rarity], count);
-                            broadcast_dev_message(this, client, msg);
+                            if (limited)
+                            {
+                                count = 1;
+                                client->ticks_to_next_summon = 125;
+                            }
                             struct rr_component_arena *arena = rr_simulation_get_arena(c_sim, client->player_info->arena);
                             for (uint8_t i = 0; i < count; ++i)
                                 for (uint8_t j = 0; j < 255; ++j)
@@ -1527,40 +1673,22 @@ static int handle_lws_event(struct rr_server *this, struct lws *ws,
                                 }
                         }
                     }
-                    else if (strcmp(cmd, "allpetal") == 0)
+                    else if (strcmp(cmd, "allpetal") == 0 && client->dev)
                     {
                         for (uint8_t pid = 1; pid < rr_petal_id_max; ++pid)
                             for (uint8_t r = 0; r < rr_rarity_id_max; ++r)
                                 client->inventory[pid][r] += 20;
                         rr_server_client_write_account(client);
-                        broadcast_dev_message(this, client, "allpetal given");
-                    }
-                    else if (strcmp(cmd, "kill") == 0)
-                    {
-                        if (client->player_info)
-                        {
-                            broadcast_dev_message(this, client, "killed all mobs");
-                            struct dev_cheat_captures captures;
-                            captures.simulation = c_sim;
-                            captures.player_info = client->player_info;
-                            rr_simulation_for_each_mob(c_sim, &captures, rr_simulation_dev_cheat_kill_mob);
-                        }
                     }
                     else if (strcmp(cmd, "speed") == 0)
                     {
                         float val = rr_fclamp((float)atof(arg1) / 100.0f, 0, 1);
                         client->dev_cheats.speed_percent = powf(val, 2) * 19 + 1;
-                        char msg[100];
-                        snprintf(msg, 99, "set speed to %.0f%%", val * 100);
-                        broadcast_dev_message(this, client, msg);
                     }
                     else if (strcmp(cmd, "fov") == 0)
                     {
                         float val = rr_fclamp((float)atof(arg1) / 100.0f, 0, 1);
                         client->dev_cheats.fov_percent = powf(val, 2) * 19 + 1;
-                        char msg[100];
-                        snprintf(msg, 99, "set FOV to %.0f%%", val * 100);
-                        broadcast_dev_message(this, client, msg);
                     }
                     else if (strcmp(cmd, "flags") == 0)
                     {
@@ -1602,12 +1730,11 @@ static int handle_lws_event(struct rr_server *this, struct lws *ws,
                                 }
                             }
                         }
-                        char msg[100];
-                        snprintf(msg, 99, "set flags: invisible=%d invulnerable=%d no_aggro=%d no_wall=%d no_collision=%d no_grid=%d",
+                        printf("[dev] %s set flags: invisible=%d invulnerable=%d no_aggro=%d no_wall=%d no_collision=%d no_grid=%d\n",
+                            animation->name,
                             !!client->dev_cheats.invisible, !!client->dev_cheats.invulnerable,
                             !!client->dev_cheats.no_aggro, !!client->dev_cheats.no_wall_collision,
                             !!client->dev_cheats.no_collision, !!client->dev_cheats.no_grid_influence);
-                        broadcast_dev_message(this, client, msg);
                         if (client->player_info != NULL && client->dev_cheats.invulnerable)
                         {
                             struct dev_cheat_captures captures;
@@ -1616,21 +1743,20 @@ static int handle_lws_event(struct rr_server *this, struct lws *ws,
                             rr_simulation_for_each_health(c_sim, &captures, rr_simulation_dev_cheat_set_max_health);
                         }
                     }
-                    else if (strcmp(cmd, "lv") == 0)
+                    else if (strcmp(cmd, "lv") == 0 && (client->dev || client->gifted))
                     {
                         uint32_t target = atoi(arg1);
-                        if (target >= 1 && target <= 500)
+                        uint32_t max_allowed = client->dev ? 9999 : 500;
+                        if (target >= 1 && target <= max_allowed)
                         {
                             double total = 0;
                             for (uint32_t l = 1; l < target; l++)
                                 total += xp_to_reach_level(l);
                             client->experience = total;
-                            char msg[100];
-                            snprintf(msg, 99, "set level to %u", target);
-                            broadcast_dev_message(this, client, msg);
+                            rr_server_client_write_account(client);
                         }
                     }
-                    else if (strcmp(cmd, "wave") == 0)
+                    else if (strcmp(cmd, "wave") == 0 && client->dev)
                     {
                         if (!client->in_squad)
                         {
@@ -1728,35 +1854,17 @@ static int handle_lws_event(struct rr_server *this, struct lws *ws,
                             }
                         }
                     }
-                        else if (strcmp(cmd, "help") == 0)
-                    {
+                }
+                else
+                {
+                    if (client->dev)
+                        broadcast_dev_message(this, client, "unknown command");
+                    else if (client->gifted)
                         broadcast_dev_message(this, client,
-                            "/give <id> <rarity> [count] — give petal");
+                            "no permission for this command (dev only)");
+                    else
                         broadcast_dev_message(this, client,
-                            "/summon <id> <rarity> [count] — summon mob");
-                        broadcast_dev_message(this, client,
-                            "/kill — kill all mobs");
-                        broadcast_dev_message(this, client,
-                            "/speed <0-100> — set speed");
-                        broadcast_dev_message(this, client,
-                            "/fov <0-100> — set FOV");
-                        broadcast_dev_message(this, client,
-                            "/flags <name>... — set flags");
-                        broadcast_dev_message(this, client,
-                            "/lv <level> — set level");
-                        broadcast_dev_message(this, client,
-                            "/wave <N> [/wave spec] [/wave spec <id>] — wave / special wave control");
-                        broadcast_dev_message(this, client,
-                            "/tp <player> — teleport to player");
-                        broadcast_dev_message(this, client,
-                            "/tp <p1> <p2> — teleport p1 to p2");
-                        broadcast_dev_message(this, client,
-                            "/tp all — teleport all players to your location");
-                        broadcast_dev_message(this, client,
-                            "/help — show this list");
-                        broadcast_dev_message(this, client,
-                            "commands above exclude /login and /logout");
-                    }
+                            "you need to /login as dev first");
                 }
                 break;
             }
@@ -1892,17 +2000,14 @@ static int handle_lws_event(struct rr_server *this, struct lws *ws,
                 client->dev_cheats.no_collision = flags >> 4 & 1;
                 client->dev_cheats.no_grid_influence = flags >> 5 & 1;
 
-                {
-                    char msg[100];
-                    snprintf(msg, 99, "set flags: invisible=%d invulnerable=%d no_aggro=%d no_wall=%d no_collision=%d no_grid=%d",
-                             !!client->dev_cheats.invisible,
-                             !!client->dev_cheats.invulnerable,
-                             !!client->dev_cheats.no_aggro,
-                             !!client->dev_cheats.no_wall_collision,
-                             !!client->dev_cheats.no_collision,
-                             !!client->dev_cheats.no_grid_influence);
-                    broadcast_dev_message(this, client, msg);
-                }
+                printf("[dev] %s set flags via panel: invisible=%d invulnerable=%d no_aggro=%d no_wall=%d no_collision=%d no_grid=%d\n",
+                       client->rivet_account.name,
+                       !!client->dev_cheats.invisible,
+                       !!client->dev_cheats.invulnerable,
+                       !!client->dev_cheats.no_aggro,
+                       !!client->dev_cheats.no_wall_collision,
+                       !!client->dev_cheats.no_collision,
+                       !!client->dev_cheats.no_grid_influence);
 
                 if (client->player_info != NULL && client->dev_cheats.invulnerable)
                 {
@@ -1920,11 +2025,8 @@ static int handle_lws_event(struct rr_server *this, struct lws *ws,
                                           &encoder, "speed percent"), 0, 1);
                 client->dev_cheats.speed_percent = powf(speed_percent, 2) * 19 + 1;
 
-                {
-                    char msg[100];
-                    snprintf(msg, 99, "set speed to %.0f%%", speed_percent * 100);
-                    broadcast_dev_message(this, client, msg);
-                }
+                printf("[dev] %s set speed via panel to %.0f%%\n",
+                       client->rivet_account.name, speed_percent * 100);
                 break;
             }
             case rr_dev_cheat_fov_percent:
@@ -1933,11 +2035,8 @@ static int handle_lws_event(struct rr_server *this, struct lws *ws,
                                         &encoder, "fov percent"), 0, 1);
                 client->dev_cheats.fov_percent = powf(fov_percent, 2) * 19 + 1;
 
-                {
-                    char msg[100];
-                    snprintf(msg, 99, "set FOV to %.0f%%", fov_percent * 100);
-                    broadcast_dev_message(this, client, msg);
-                }
+                printf("[dev] %s set FOV via panel to %.0f%%\n",
+                       client->rivet_account.name, fov_percent * 100);
                 break;
             }
             case rr_dev_cheat_give_petal:
@@ -2587,7 +2686,6 @@ static void rr_server_tick_wave_squads(struct rr_server *this)
             {
                 uint16_t dead_threshold =
                     squad->member_count <= 1 ? 1 : 125;
-                struct rr_server_client *left_client = NULL;
                 if (++squad->wave_dead_ticks >= dead_threshold)
                 {
                     for (uint8_t i = 0; i < RR_SQUAD_MEMBER_COUNT; ++i)
@@ -2613,35 +2711,79 @@ static void rr_server_tick_wave_squads(struct rr_server *this)
                         for (uint8_t i = 0; i < RR_SQUAD_MEMBER_COUNT; ++i)
                         {
                             if (!squad->members[i].in_use) continue;
+                            struct rr_server_client *c =
+                                squad->members[i].client;
+                            if (c != NULL)
+                            {
+                                if (c->player_info != NULL)
+                                {
+                                    rr_simulation_request_entity_deletion(
+                                        &this->simulations
+                                            [c->simulation_index],
+                                        c->player_info->parent_id);
+                                    c->player_info = NULL;
+                                }
+                            }
                             squad->members[i].playing = 0;
                         }
                     }
                     else
                     {
+                        // BUG CU: left_client bi ghi de moi vong lap -> sau
+                        // loop chi con giu client CUOI CUNG trong squad. Va
+                        // luc goi rr_client_leave_squad thi wave_state DA bi
+                        // doi thanh lobby o 2 dong duoi -> rr_squad_remove_client
+                        // (Squad.c) roi vao nhanh "leave thuong" (chi xu ly 1
+                        // nguoi), KHONG vao nhanh wave_state==active da co san,
+                        // xu ly dung cho toan bo member (null player_info tung
+                        // nguoi, reset squad/squad_pos/in_squad tung nguoi, gui
+                        // packet squad_leave tung nguoi, huy arena, memset lai
+                        // squad qua rr_squad_init). Hau qua: ca squad wipe cung
+                        // luc (2+ nguoi), tat ca tru 1 nguoi bi ket lai squad cu
+                        // phia server (in_squad=1) du entity da bi xoa, khong
+                        // nhan duoc packet squad_leave.
+                        //
+                        // Fix: khong tu tay loop+reset, ma goi thang
+                        // rr_client_leave_squad VOI 1 client con "in_use" bat ky
+                        // TRONG LUC wave_state van con la active, de no tu chay
+                        // dung nhanh active (da xu ly san day du cho toan bo
+                        // member). Khong con dung left_client/rr_destroy_wave_arena/
+                        // reset thu cong o day nua vi nhanh active da lam het.
+                        struct rr_server_client *any_client = NULL;
                         for (uint8_t i = 0; i < RR_SQUAD_MEMBER_COUNT; ++i)
                         {
                             if (!squad->members[i].in_use) continue;
-                            struct rr_server_client *c =
-                                squad->members[i].client;
-                            if (c != NULL && c->player_info != NULL)
+                            if (squad->members[i].client != NULL)
                             {
-                                rr_simulation_request_entity_deletion(
-                                    &this->simulations
-                                        [c->simulation_index],
-                                    c->player_info->parent_id);
-                                c->player_info = NULL;
-                                left_client = c;
+                                any_client = squad->members[i].client;
+                                break;
                             }
-                            squad->members[i].playing = 0;
                         }
-                        rr_destroy_wave_arena(wave_sim,
-                                              squad->wave_arena_id);
-                        squad->wave_arena_id = 0;
-                        squad->wave_state = rr_wave_state_lobby;
-                        squad->wave_countdown_ticks = 0;
-                        squad->wave_timer_ticks = 0;
-                        if (left_client != NULL)
-                            rr_client_leave_squad(this, left_client);
+                        if (any_client != NULL)
+                        {
+                            // rr_squad_remove_client (Squad.c) co tinh BO QUA
+                            // gui packet squad_leave cho chinh client truyen
+                            // vao lam tham so (gia dinh nguoi goi da tu biet
+                            // minh roi squad, xem pattern o cho xu ly
+                            // squad_join type==3 phia tren - tu goi
+                            // rr_client_leave_squad roi tu gui them packet cho
+                            // chinh client do). O day any_client la chon ngau
+                            // nhien do SERVER tu trigger (tick-based), khong
+                            // phai tu client chu dong roi, nen van phai tu gui
+                            // squad_leave cho no, neu khong client nay se
+                            // khong reset duoc simulation local (rr_simulation_init
+                            // o Game.c case rr_clientbound_squad_leave), co the
+                            // van thay entity/flower cu con sot tren man hinh.
+                            struct rr_server_client *notify_client = any_client;
+                            rr_client_leave_squad(this, any_client);
+                            struct proto_bug leave_msg;
+                            proto_bug_init(&leave_msg, outgoing_message);
+                            proto_bug_write_uint8(&leave_msg,
+                                rr_clientbound_squad_leave, "header");
+                            rr_server_client_write_message(notify_client,
+                                leave_msg.start,
+                                leave_msg.current - leave_msg.start);
+                        }
                     }
                     continue;
                 }
@@ -2765,6 +2907,8 @@ static void server_tick(struct rr_server *this)
             struct rr_server_client *client = &this->clients[i];
             if (client->ticks_to_next_squad_action > 0)
                 --client->ticks_to_next_squad_action;
+            if (client->ticks_to_next_summon > 0)
+                --client->ticks_to_next_summon;
             if (client->ticks_to_next_kick_vote > 0 &&
                 --client->ticks_to_next_kick_vote == 0 && client->in_squad)
             {

@@ -77,6 +77,7 @@ struct rr_server_client
     uint32_t record_wave[rr_biome_id_max];
     uint32_t ticks_to_next_squad_action;
     uint32_t ticks_to_next_kick_vote;
+    uint32_t ticks_to_next_summon;
     uint32_t disconnected_ticks;
     uint32_t afk_ticks;
     uint8_t joined_squad_before[RR_BITSET_ROUND(RR_SQUAD_COUNT)];

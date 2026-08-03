@@ -510,7 +510,7 @@ void rr_game_init(struct rr_game *this)
                 rr_ui_v_container_init(rr_ui_container_init(), 10, 20,
                     rr_ui_v_container_init(rr_ui_container_init(), 0, 10,
                         rr_ui_v_container_init(rr_ui_container_init(), 0, 10,
-                            rr_ui_text_init("Rysteria", 96, 0xffffffff),
+                            rr_ui_text_init("Lorteria", 96, 0xffffffff),
                             rr_ui_h_container_init(
                                 rr_ui_container_init(), 0, 20,
                                 rr_ui_link_toggle(
@@ -1217,18 +1217,19 @@ void rr_game_websocket_on_event_function(enum rr_websocket_event_type type,
                     break;
                 }
                 case rr_animation_type_chat:
-                    if (this->chat.at < 9)
+                    if (this->chat.at < CHAT_MAX_MESSAGES - 1)
                         this->chat.at++;
                     else
                     {
-                        for (uint8_t i = 0; i < 9; i++)
+                        for (uint8_t i = 0; i < CHAT_MAX_MESSAGES - 1; i++)
                             this->chat.messages[i] = this->chat.messages[i + 1];
                     }
                     struct rr_game_chat_message *message = &this->chat.messages[this->chat.at];
                     proto_bug_read_string(&encoder, message->sender_name, 64, "name");
-                    proto_bug_read_string(&encoder, message->message, 64, "chat");
+                    proto_bug_read_string(&encoder, message->message, 512, "chat");
                     message->type = proto_bug_read_uint8(&encoder, "chat_type");
                     sprintf(message->text, "%s: %s", message->sender_name, message->message);
+                    this->chat.chat_follow_bottom = 1;
                     break;
                 case rr_animation_type_area_damage:
                     particle->x = proto_bug_read_float32(&encoder, "ani x");
@@ -1268,6 +1269,13 @@ void rr_game_websocket_on_event_function(enum rr_websocket_event_type type,
             this->joined_squad = 0;
             this->wave_mode = 0;
             memset(&this->squad, 0, sizeof this->squad);
+            if (this->simulation_ready)
+            {
+                rr_simulation_init(this->simulation);
+                rr_particle_manager_clear(&this->default_particle_manager);
+                rr_particle_manager_clear(&this->foreground_particle_manager);
+            }
+            this->simulation_ready = 0;
             break;
         case rr_clientbound_account_result:
             rr_game_read_account(this, &encoder);
@@ -1324,6 +1332,9 @@ void render_drop_component(EntityIdx entity, struct rr_game *this,
 void render_health_component(EntityIdx entity, struct rr_game *this,
                              struct rr_simulation *simulation)
 {
+    if ((this->cache.hide_mobs || this->cache.low_performance_mode) &&
+        rr_simulation_has_mob(simulation, entity))
+        return;
     struct rr_renderer_context_state state;
     rr_renderer_context_state_init(this->renderer, &state);
     struct rr_component_physical *physical =
@@ -1343,9 +1354,12 @@ void render_mob_component(EntityIdx entity, struct rr_game *this,
     struct rr_component_physical *physical =
         rr_simulation_get_physical(simulation, entity);
     rr_renderer_translate(this->renderer, physical->lerp_x, physical->lerp_y);
-    rr_renderer_context_state_init(this->renderer, &state2);
-    rr_component_mob_render(entity, this, simulation);
-    rr_renderer_context_state_free(this->renderer, &state2);
+    if (!this->cache.hide_mobs && !this->cache.low_performance_mode)
+    {
+        rr_renderer_context_state_init(this->renderer, &state2);
+        rr_component_mob_render(entity, this, simulation);
+        rr_renderer_context_state_free(this->renderer, &state2);
+    }
     if (this->cache.show_hitboxes)
     {
         struct rr_component_mob *mob =
@@ -1369,6 +1383,14 @@ void render_petal_component(EntityIdx entity, struct rr_game *this,
     rr_renderer_context_state_init(this->renderer, &state1);
     struct rr_component_physical *physical =
         rr_simulation_get_physical(simulation, entity);
+    if ((this->cache.hide_other_petals ||
+         this->cache.low_performance_mode) &&
+        this->player_info != NULL &&
+        this->player_info->flower_id != RR_NULL_ENTITY &&
+        rr_simulation_has_relations(simulation, entity) &&
+        rr_simulation_get_relations(simulation, entity)->owner !=
+            this->player_info->flower_id)
+        return;
     rr_renderer_translate(this->renderer, physical->lerp_x, physical->lerp_y);
     rr_renderer_context_state_init(this->renderer, &state2);
     rr_component_petal_render(entity, this, simulation);
@@ -1615,6 +1637,42 @@ void rr_game_tick(struct rr_game *this, float delta)
     this->lerp_delta = delta;
     struct timeval start;
     struct timeval end;
+
+    if (this->pending_wave_join > 0)
+    {
+        this->pending_wave_join--;
+        if (this->pending_wave_join == 0)
+        {
+            struct proto_bug encoder;
+            proto_bug_init(&encoder, RR_OUTGOING_PACKET);
+            proto_bug_write_uint8(&encoder, this->socket.quick_verification,
+                                  "qv");
+            proto_bug_write_uint8(&encoder, rr_serverbound_squad_join,
+                                  "header");
+            proto_bug_write_uint8(&encoder, 2, "join type");
+            proto_bug_write_uint8(&encoder, this->last_wave_biome, "biome");
+            proto_bug_write_uint8(&encoder, 1, "is_wave");
+            rr_websocket_send(&this->socket, encoder.current - encoder.start);
+            this->pending_wave_start = 20;
+        }
+    }
+    if (this->pending_wave_start > 0)
+    {
+        this->pending_wave_start--;
+        if (this->pending_wave_start == 0 && this->joined_squad &&
+            this->squad.squad_is_wave &&
+            this->squad.wave_state == rr_wave_state_lobby &&
+            this->squad.squad_pos == this->squad.squad_owner)
+        {
+            struct proto_bug encoder;
+            proto_bug_init(&encoder, RR_OUTGOING_PACKET);
+            proto_bug_write_uint8(&encoder, this->socket.quick_verification,
+                                  "qv");
+            proto_bug_write_uint8(&encoder, rr_serverbound_wave_start,
+                                  "header");
+            rr_websocket_send(&this->socket, encoder.current - encoder.start);
+        }
+    }
 
     gettimeofday(&start, NULL);
     this->text_input_focused = rr_is_text_input_focused();

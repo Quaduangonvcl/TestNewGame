@@ -114,8 +114,8 @@ void rr_sandstone_inner_draw(struct rr_renderer *);
 
 void rr_kelp_draw(struct rr_renderer *);
 void rr_king_mackarel_body_draw(struct rr_renderer *);
-void rr_king_mackarel_fin1_draw(struct rr_renderer *);
-void rr_king_mackarel_fin2_draw(struct rr_renderer *);
+void rr_king_mackarel_fin_1_draw(struct rr_renderer *);
+void rr_king_mackarel_fin_2_draw(struct rr_renderer *);
 void rr_king_mackarel_head_draw(struct rr_renderer *);
 void rr_king_mackarel_tail_draw(struct rr_renderer *);
 void rr_seagull_wing1_draw(struct rr_renderer *);

@@ -60,7 +60,7 @@ struct rr_simulation_animation
             RR_CLIENT_ONLY(struct rr_vector acceleration;)
             RR_CLIENT_ONLY(float friction;)
             RR_SERVER_ONLY(uint8_t chat_type;)
-            RR_SERVER_ONLY(char message[64];)
+            RR_SERVER_ONLY(char message[512];)
             RR_SERVER_ONLY(char name[64];)
         };
     };

@@ -644,12 +644,12 @@ void rr_renderer_mob_cache_init()
                                   280, 280, rr_sandstone_middle_draw,
                                   160, 160, rr_sandstone_inner_draw, 0);
 
-    rr_renderer_spritesheet_init(&mob_sprites[21], NULL, 192, 192, rr_kelp_draw, 0);
+    rr_renderer_spritesheet_init(&mob_sprites[21], NULL, 292, 292, rr_kelp_draw, 0);
 
     rr_renderer_spritesheet_init(
         &mob_sprites[22], NULL, 336, 192, rr_king_mackarel_body_draw,
-        240, 240, rr_king_mackarel_fin1_draw,
-        240, 240, rr_king_mackarel_fin2_draw,
+        240, 240, rr_king_mackarel_fin_1_draw,
+        240, 240, rr_king_mackarel_fin_2_draw,
         336, 192, rr_king_mackarel_head_draw,
         336, 192, rr_king_mackarel_tail_draw, 0);
 

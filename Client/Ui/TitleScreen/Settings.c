@@ -388,6 +388,39 @@ struct rr_ui_element *rr_ui_settings_container_init(struct rr_game *game)
                                                 0xffffffff),
                                 NULL),
                             -1, -1),
+                        rr_ui_set_justify(
+                            rr_ui_h_container_init(
+                                rr_ui_container_init(), 0, 10,
+                                rr_ui_toggle_box_init(
+                                    &game->cache.hide_other_petals),
+                                rr_ui_text_init(
+                                    "Hide other players' petals", 15,
+                                    0xffffffff),
+                                NULL),
+                            -1, -1),
+                        rr_ui_set_justify(
+                            rr_ui_h_container_init(
+                                rr_ui_container_init(), 0, 10,
+                                rr_ui_toggle_box_init(
+                                    &game->cache.hide_custom_walls),
+                                rr_ui_text_init("Disable custom walls", 15,
+                                                0xffffffff),
+                                NULL),
+                            -1, -1),
+                        rr_ui_set_justify(
+                            rr_ui_h_container_init(
+                                rr_ui_container_init(), 0, 10,
+                                rr_ui_toggle_box_init(&game->cache.hide_decor),
+                                rr_ui_text_init("Hide decor", 15, 0xffffffff),
+                                NULL),
+                            -1, -1),
+                        rr_ui_set_justify(
+                            rr_ui_h_container_init(
+                                rr_ui_container_init(), 0, 10,
+                                rr_ui_toggle_box_init(&game->cache.hide_mobs),
+                                rr_ui_text_init("Hide mobs", 15, 0xffffffff),
+                                NULL),
+                            -1, -1),
                         NULL),
                     -1, -1),
                 50),

@@ -38,6 +38,23 @@ static void continue_to_squad_event(struct rr_ui_element *this,
             game->squad.wave_state == rr_wave_state_active)
         {
             dismissed = 1;
+            uint8_t member_count = 0;
+            for (uint8_t i = 0; i < RR_SQUAD_MEMBER_COUNT; ++i)
+                member_count += game->squad.squad_members[i].in_use;
+            if (member_count <= 1)
+            {
+                struct proto_bug encoder;
+                proto_bug_init(&encoder, RR_OUTGOING_PACKET);
+                proto_bug_write_uint8(&encoder, game->socket.quick_verification,
+                                      "qv");
+                proto_bug_write_uint8(&encoder, rr_serverbound_squad_join,
+                                      "header");
+                proto_bug_write_uint8(&encoder, 3, "join type");
+                rr_websocket_send(&game->socket,
+                                  encoder.current - encoder.start);
+                game->last_wave_biome = game->selected_biome;
+                game->pending_wave_join = 30;
+            }
         }
         else
         {
