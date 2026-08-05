@@ -45,17 +45,17 @@ void rr_component_mob_render(EntityIdx entity, struct rr_game *game,
         rr_renderer_add_color_filter(renderer, 0xffffff63, 0.3);
     uint8_t has_arena = rr_simulation_has_arena(simulation, entity);
     struct rr_component_health *health;
-    if (!has_arena)
+if (!has_arena && !game->cache.hide_damage)
     {
         health = rr_simulation_get_health(simulation, entity);
         rr_renderer_add_color_filter(renderer, 0xffff0000,
-                                     0.5 * health->damage_animation);
+                                         0.25 * health->damage_animation);
     }
     rr_renderer_set_global_alpha(renderer, 1 - physical->deletion_animation);
     rr_renderer_scale(renderer, 1 + physical->deletion_animation * 0.5);
     rr_renderer_rotate(renderer, physical->lerp_angle);
     rr_renderer_scale(renderer, RR_MOB_RARITY_SCALING[mob->rarity].radius);
-    if (mob->id == rr_mob_id_meteor)
+    if (mob->id == rr_mob_id_meteor && !game->cache.hide_particles)
     {
         struct rr_simulation_animation *particle =
             rr_particle_alloc(&game->default_particle_manager,
@@ -82,8 +82,7 @@ void rr_component_mob_render(EntityIdx entity, struct rr_game *game,
         rr_lerp(physical->animation, sinf(physical->animation_timer),
                 30 * game->lerp_delta);
 
-    uint8_t use_cache = has_arena || health->damage_animation < 0.1 ||
-                        game->cache.low_performance_mode;
+    uint8_t use_cache = has_arena || health->damage_animation < 0.1;
     uint8_t is_centi_body =
         !rr_simulation_has_centipede(simulation, entity) ||
         !rr_simulation_get_centipede(simulation, entity)->is_head;

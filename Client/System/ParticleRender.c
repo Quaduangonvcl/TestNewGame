@@ -27,8 +27,7 @@ rr_system_particle_render_tick(struct rr_game *game,
     {
         struct rr_simulation_animation *particle =
             &particle_manager->particles[i];
-        if (!game->cache.low_performance_mode)
-            rr_renderer_render_particle(game->renderer, particle);
+        rr_renderer_render_particle(game->renderer, particle);
         particle->opacity = rr_lerp(particle->opacity, 0,
                                     particle->disappearance * delta);
         if (particle->type != rr_animation_type_lightningbolt)

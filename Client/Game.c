@@ -1332,9 +1332,6 @@ void render_drop_component(EntityIdx entity, struct rr_game *this,
 void render_health_component(EntityIdx entity, struct rr_game *this,
                              struct rr_simulation *simulation)
 {
-    if ((this->cache.hide_mobs || this->cache.low_performance_mode) &&
-        rr_simulation_has_mob(simulation, entity))
-        return;
     struct rr_renderer_context_state state;
     rr_renderer_context_state_init(this->renderer, &state);
     struct rr_component_physical *physical =
@@ -1354,7 +1351,7 @@ void render_mob_component(EntityIdx entity, struct rr_game *this,
     struct rr_component_physical *physical =
         rr_simulation_get_physical(simulation, entity);
     rr_renderer_translate(this->renderer, physical->lerp_x, physical->lerp_y);
-    if (!this->cache.hide_mobs && !this->cache.low_performance_mode)
+    if (!this->cache.hide_mobs)
     {
         rr_renderer_context_state_init(this->renderer, &state2);
         rr_component_mob_render(entity, this, simulation);
@@ -1383,8 +1380,7 @@ void render_petal_component(EntityIdx entity, struct rr_game *this,
     rr_renderer_context_state_init(this->renderer, &state1);
     struct rr_component_physical *physical =
         rr_simulation_get_physical(simulation, entity);
-    if ((this->cache.hide_other_petals ||
-         this->cache.low_performance_mode) &&
+    if ((this->cache.hide_other_petals) &&
         this->player_info != NULL &&
         this->player_info->flower_id != RR_NULL_ENTITY &&
         rr_simulation_has_relations(simulation, entity) &&
@@ -1953,6 +1949,17 @@ void rr_game_tick(struct rr_game *this, float delta)
     }
     else if (!this->socket_pending)
         rr_game_connect_socket(this);
+    static uint8_t prev_low_performance_mode = 0;
+    if (prev_low_performance_mode != this->cache.low_performance_mode)
+    {
+        this->cache.hide_other_petals = this->cache.low_performance_mode;
+        this->cache.hide_custom_walls = this->cache.low_performance_mode;
+        this->cache.hide_decor = this->cache.low_performance_mode;
+        this->cache.hide_mobs = this->cache.low_performance_mode;
+        this->cache.hide_damage = this->cache.low_performance_mode;
+        this->cache.hide_particles = this->cache.low_performance_mode;
+        prev_low_performance_mode = this->cache.low_performance_mode;
+    }
     if (!this->text_input_focused)
     {
         if (rr_bitset_get_bit(this->input_data->keys_pressed_this_tick, 186))

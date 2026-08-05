@@ -60,6 +60,77 @@ static struct rr_ui_element *tooltip_petal_icon_init(uint8_t id, uint8_t rarity)
     return this;
 }
 
+// ---------------------------------------------------------------------------
+// He thong drop rate MOI (Legendary..Eternal). PHAI KHOP TUYET DOI voi ham
+// rr_roll_new_drop_rarity() trong Shared/Component/Mob.c (server). Neu 2 noi
+// nay lech nhau, tooltip se hien sai % that su - chinh la loai bug da gap
+// truoc do (Third Eye). Ly tuong nhat la chuyen bang nay thanh 1 bang dung
+// chung ca client va server (vi du dat trong Shared/StaticData.c) thay vi
+// duplicate nhu hien tai - de xuat rieng, chua lam trong file nay.
+// ---------------------------------------------------------------------------
+// ---------------------------------------------------------------------------
+// He thong drop rate MOI (Legendary..Supernova). PHAI KHOP TUYET DOI voi ham
+// rr_roll_new_drop_rarity() trong Shared/Component/Mob.c (server). Neu 2 noi
+// nay lech nhau, tooltip se hien sai % that su - chinh la loai bug da gap
+// truoc do (Third Eye). Ly tuong nhat la chuyen bang nay thanh 1 bang dung
+// chung ca client va server (vi du dat trong Shared/StaticData.c) thay vi
+// duplicate nhu hien tai - de xuat rieng, chua lam trong file nay.
+// ---------------------------------------------------------------------------
+#define RR_NEW_DROP_MAX_FIXED_TIERS_PREVIEW 3
+
+struct rr_new_drop_tier_preview
+{
+    uint8_t tier;
+    float min_pct;
+    float max_pct;
+    uint32_t quantity;
+};
+
+struct rr_new_drop_rule_preview
+{
+    struct rr_new_drop_tier_preview fixed[RR_NEW_DROP_MAX_FIXED_TIERS_PREVIEW];
+    uint8_t fixed_count;
+    uint8_t remainder_tier;
+    uint32_t remainder_quantity;
+};
+
+// Index 0 = mob rarity Legendary(4), ... , index 7 = mob rarity Supernova(11)
+// GIA TRI PHAI GIONG HET RR_NEW_DROP_RULES trong Shared/Component/Mob.c
+static struct rr_new_drop_rule_preview const RR_NEW_DROP_RULES_PREVIEW[8] = {
+    {{{rr_rarity_id_legendary, 0.01f, 0.10f, 1},
+      {rr_rarity_id_epic, 0.60f, 0.70f, 1},
+      {0, 0, 0, 0}},
+     2, rr_rarity_id_rare, 1},
+    {{{rr_rarity_id_legendary, 0.60f, 0.90f, 1},
+      {rr_rarity_id_mythic, 0.003f, 0.01f, 1},
+      {0, 0, 0, 0}},
+     2, rr_rarity_id_epic, 1},
+    {{{rr_rarity_id_legendary, 0.20f, 0.40f, 1},
+      {rr_rarity_id_exotic, 0.003f, 0.01f, 1},
+      {0, 0, 0, 0}},
+     2, rr_rarity_id_mythic, 1},
+    {{{rr_rarity_id_legendary, 0.10f, 0.30f, 1},
+      {rr_rarity_id_exotic, 0.22f, 0.65f, 1},
+      {0, 0, 0, 0}},
+     2, rr_rarity_id_mythic, 1},
+    {{{rr_rarity_id_mythic, 0.10f, 0.20f, 5},
+      {rr_rarity_id_ancient, 0.001f, 0.01f, 1},
+      {0, 0, 0, 0}},
+     2, rr_rarity_id_exotic, 2},
+    {{{rr_rarity_id_unique, 0.0001f, 0.005f, 1},
+      {rr_rarity_id_eternal, 0.01f, 0.10f, 1},
+      {rr_rarity_id_ancient, 0.20f, 0.30f, 1}},
+     3, rr_rarity_id_exotic, 10},
+    {{{rr_rarity_id_unique, 0.03f, 0.09f, 1},
+      {rr_rarity_id_eternal, 0.20f, 0.30f, 1},
+      {0, 0, 0, 0}},
+     2, rr_rarity_id_ancient, 2},
+    {{{rr_rarity_id_unique, 0.20f, 0.30f, 5},
+      {rr_rarity_id_eternal, 0.10f, 0.20f, 8},
+      {0, 0, 0, 0}},
+     2, rr_rarity_id_ancient, 12},
+};
+
 struct rr_ui_element *rr_ui_mob_tooltip_init(uint8_t id, uint8_t rarity)
 {
     char *hp = malloc((sizeof *hp) * 16);
@@ -151,83 +222,38 @@ struct rr_ui_element *rr_ui_mob_tooltip_init(uint8_t id, uint8_t rarity)
             rr_ui_h_container_init(rr_ui_container_init(), 0, 10, NULL);
 
         double merged[rr_rarity_id_max] = {0};
+        uint32_t merged_qty[rr_rarity_id_max]; // quantity item neu roll trung rarity nay (mac dinh 1)
+        for (uint8_t r = 0; r < rr_rarity_id_max; ++r)
+            merged_qty[r] = 1;
 
-        if (mob_r == rr_rarity_id_mythic)
+        if (mob_r >= rr_rarity_id_legendary && mob_r <= rr_rarity_id_supernova)
         {
-            double custom_cdf[] = {
-                RR_DROP_RARITY_COEFFICIENTS[0],
-                RR_DROP_RARITY_COEFFICIENTS[1],
-                RR_DROP_RARITY_COEFFICIENTS[2],
-                RR_DROP_RARITY_COEFFICIENTS[3],
-                0.653, 0.998, 1
-            };
-            uint8_t min_drop = rr_rarity_id_epic;
-            double prev = 0;
-            for (uint8_t d = 0; d <= 6; ++d)
+            // He thong MOI: 2-3 tier co dinh (noi suy theo seed, kep tran tai
+            // seed=1.0) + 1 tier nhan phan con lai, moi tier co quantity
+            // rieng. THAY THE hoan toan 3 nhanh dac biet cu (mythic/exotic/
+            // ancient) va viec dung cong thuc "general" cho legendary/
+            // eternal/unique/celestial/supernova.
+            uint8_t idx = mob_r - rr_rarity_id_legendary;
+            struct rr_new_drop_rule_preview const *rule =
+                &RR_NEW_DROP_RULES_PREVIEW[idx];
+            float pos = seed > 1.0f ? 1.0f : seed;
+            float pcts[RR_NEW_DROP_MAX_FIXED_TIERS_PREVIEW];
+            float used = 0.0f;
+            for (uint8_t k = 0; k < rule->fixed_count; ++k)
             {
-                double curr = pow(1 - (1 - custom_cdf[d]) * seed, 20.0);
-                if (d > 0)
-                    merged[d - 1] = curr - prev;
-                prev = curr;
+                float pct = rule->fixed[k].min_pct +
+                            pos * (rule->fixed[k].max_pct - rule->fixed[k].min_pct);
+                if (used + pct > 1.0f)
+                    pct = 1.0f - used;
+                if (pct < 0.0f)
+                    pct = 0.0f;
+                pcts[k] = pct;
+                used += pct;
+                merged[rule->fixed[k].tier] += pct;
+                merged_qty[rule->fixed[k].tier] = rule->fixed[k].quantity;
             }
-            merged[rr_rarity_id_common] = 0;
-            merged[rr_rarity_id_unusual] = 0;
-            merged[rr_rarity_id_rare] = 0;
-            for (uint8_t r = 0; r < min_drop; ++r)
-            {
-                merged[min_drop] += merged[r];
-                merged[r] = 0;
-            }
-        }
-        else if (mob_r == rr_rarity_id_exotic)
-        {
-            double custom_cdf[] = {
-                RR_DROP_RARITY_COEFFICIENTS[0],
-                RR_DROP_RARITY_COEFFICIENTS[1],
-                RR_DROP_RARITY_COEFFICIENTS[2],
-                RR_DROP_RARITY_COEFFICIENTS[3],
-                RR_DROP_RARITY_COEFFICIENTS[4],
-                0.853, 0.997, 1
-            };
-            uint8_t min_drop = rr_rarity_id_legendary;
-            double prev = 0;
-            for (uint8_t d = 0; d <= 7; ++d)
-            {
-                double curr = pow(1 - (1 - custom_cdf[d]) * seed, 10.0);
-                if (d > 0)
-                    merged[d - 1] = curr - prev;
-                prev = curr;
-            }
-            for (uint8_t r = 0; r < min_drop; ++r)
-            {
-                merged[min_drop] += merged[r];
-                merged[r] = 0;
-            }
-        }
-        else if (mob_r == rr_rarity_id_ancient)
-        {
-            double custom_cdf[] = {
-                RR_DROP_RARITY_COEFFICIENTS[0],
-                RR_DROP_RARITY_COEFFICIENTS[1],
-                RR_DROP_RARITY_COEFFICIENTS[2],
-                RR_DROP_RARITY_COEFFICIENTS[3],
-                RR_DROP_RARITY_COEFFICIENTS[4],
-                0.293, 0.853, 1
-            };
-            uint8_t min_drop = rr_rarity_id_legendary;
-            double prev = 0;
-            for (uint8_t d = 0; d <= 7; ++d)
-            {
-                double curr = pow(1 - (1 - custom_cdf[d]) * seed, 10.0);
-                if (d > 0)
-                    merged[d - 1] = curr - prev;
-                prev = curr;
-            }
-            for (uint8_t r = 0; r < min_drop; ++r)
-            {
-                merged[min_drop] += merged[r];
-                merged[r] = 0;
-            }
+            merged[rule->remainder_tier] += 1.0 - used;
+            merged_qty[rule->remainder_tier] = rule->remainder_quantity;
         }
         else
         {
@@ -264,26 +290,53 @@ struct rr_ui_element *rr_ui_mob_tooltip_init(uint8_t id, uint8_t rarity)
             }
         }
 
+        // FIX: truoc day cac rarity duoi min_rar bi merged[r]=0 va BIEN MAT
+        // hoan toan (tong % hien thi < 100%, khong giai thich duoc phan
+        // thieu la gi - day la nguon goc lech giua UI va hanh vi server that
+        // su). Gio: cong don phan bi loai thanh "miss" va hien thi ro rang.
+        double miss = 0;
         for (uint8_t r = 0; r < min_rar; ++r)
+        {
+            miss += merged[r];
             merged[r] = 0;
+        }
 
         for (uint8_t r = 0; r < rr_rarity_id_max; ++r)
         {
             if (merged[r] < 0.00001)
                 continue;
-            char *d = malloc(16);
+            char *d = malloc(24);
             float pct = (float)(merged[r] * 100);
+            char pct_str[16];
             if (pct > 1)
-                sprintf(d, "%.1f%%", pct);
+                sprintf(pct_str, "%.1f%%", pct);
             else if (pct > 0.1)
-                sprintf(d, "%.2f%%", pct);
+                sprintf(pct_str, "%.2f%%", pct);
             else
-                sprintf(d, "%.3f%%", pct);
+                sprintf(pct_str, "%.3f%%", pct);
+            if (merged_qty[r] > 1)
+                sprintf(d, "%s x%u", pct_str, merged_qty[r]);
+            else
+                sprintf(d, "%s", pct_str);
             rr_ui_container_add_element(
                 temp, rr_ui_v_container_init(
                           rr_ui_container_init(), 0, 5,
                           tooltip_petal_icon_init(p_id, r),
                           rr_ui_text_init(d, 11, 0xffffffff), NULL));
+        }
+        if (miss > 0.00001)
+        {
+            char *d = malloc(24);
+            float pct = (float)(miss * 100);
+            if (pct > 1)
+                sprintf(d, "Miss %.1f%%", pct);
+            else if (pct > 0.1)
+                sprintf(d, "Miss %.2f%%", pct);
+            else
+                sprintf(d, "Miss %.3f%%", pct);
+            rr_ui_container_add_element(
+                temp, rr_ui_set_justify(
+                          rr_ui_text_init(d, 11, 0xff888888), -1, -1));
         }
         rr_ui_h_container_set(temp);
         temp->width = temp->abs_width;

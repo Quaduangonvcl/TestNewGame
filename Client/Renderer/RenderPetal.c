@@ -17,6 +17,7 @@
 #include <Client/Renderer/ComponentRender.h>
 
 #include <math.h>
+#include <stdlib.h>
 
 #include <Client/Game.h>
 #include <Client/Renderer/Renderer.h>
@@ -36,7 +37,8 @@ void rr_component_petal_render(EntityIdx entity, struct rr_game *game,
         rr_simulation_get_health(simulation, entity);
     rr_renderer_set_global_alpha(renderer, 1 - physical->deletion_animation);
     rr_renderer_scale(renderer, 1 + physical->deletion_animation * 0.5);
-    if (petal->id == rr_petal_id_uranium && physical->on_title_screen)
+    if (petal->id == rr_petal_id_uranium && physical->on_title_screen &&
+        !game->cache.hide_particles)
     {
         rr_renderer_set_fill(renderer, 0x2063bf2e);
         rr_renderer_begin_path(renderer);
@@ -46,7 +48,7 @@ void rr_component_petal_render(EntityIdx entity, struct rr_game *game,
                             physical->radius / 15);
         rr_renderer_fill(renderer);
     }
-    if (petal->rarity >= rr_rarity_id_unique)
+    if (petal->rarity >= rr_rarity_id_ancient && !game->cache.hide_particles)
     {
         struct rr_particle_manager *particle_manager =
             petal->id != rr_petal_id_meteor
@@ -105,7 +107,7 @@ void rr_component_petal_render(EntityIdx entity, struct rr_game *game,
             particle->color = 0xffab3423;
         else if (petal->rarity >= rr_rarity_id_supernova)
         {
-            if (petal->rarity == rr_rarity_id_absolute_eternity)
+            if (petal->rarity == rr_rarity_id_supernova)
             {
                 switch (rand() % 6)
                 {
@@ -117,28 +119,19 @@ void rr_component_petal_render(EntityIdx entity, struct rr_game *game,
                 case 5: particle->color = 0xffb05cff; break;
                 }
             }
-            else
-            {
-                switch (rand() % 3)
-                {
-                case 0: particle->color = 0xff0b0e25; break;
-                case 1: particle->color = 0xff5080fb; break;
-                case 2: particle->color = 0xffe0ebfa; break;
-                }
-            }
         }
     }
     if (game->cache.tint_petals)
         rr_renderer_add_color_filter(renderer, RR_RARITY_COLORS[petal->rarity],
                                      0.4);
-    rr_renderer_add_color_filter(renderer, 0xffff0000,
-                                 0.5 * health->damage_animation);
+if (!game->cache.hide_damage)
+        rr_renderer_add_color_filter(renderer, 0xffff0000,
+                                         0.25 * health->damage_animation);
     rr_renderer_rotate(renderer, physical->lerp_angle);
 
     rr_renderer_scale(renderer, physical->radius / 10);
     uint8_t use_cache =
-        (((health->damage_animation < 0.1) | game->cache.low_performance_mode) &
-         1) &
+        ((health->damage_animation < 0.1) & 1) &
         (1 - game->cache.tint_petals);
     if (petal->id != rr_petal_id_peas || petal->detached == 1)
         rr_renderer_draw_petal(renderer, petal->id, use_cache);

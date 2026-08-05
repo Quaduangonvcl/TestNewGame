@@ -644,7 +644,7 @@ void rr_renderer_mob_cache_init()
                                   280, 280, rr_sandstone_middle_draw,
                                   160, 160, rr_sandstone_inner_draw, 0);
 
-    rr_renderer_spritesheet_init(&mob_sprites[21], NULL, 292, 292, rr_kelp_draw, 0);
+    rr_renderer_spritesheet_init(&mob_sprites[21], NULL, 400, 400, rr_kelp_draw, 0);
 
     rr_renderer_spritesheet_init(
         &mob_sprites[22], NULL, 336, 192, rr_king_mackarel_body_draw,
@@ -655,12 +655,12 @@ void rr_renderer_mob_cache_init()
 
     rr_renderer_spritesheet_init(
         &mob_sprites[23], NULL, 336, 192, rr_seagull_body_draw,
-        240, 240, rr_seagull_wing1_draw,
-        240, 240, rr_seagull_wing2_draw, 0);
+        240, 300, rr_seagull_wing1_draw,
+        240, 300, rr_seagull_wing2_draw, 0);
 
     rr_renderer_spritesheet_init(
         &mob_sprites[24], NULL, 240, 240, rr_sea_snail_body_draw,
-        192, 192, rr_sea_snail_head_draw, 0);
+        200 , 200, rr_sea_snail_head_draw, 0);
 
     rr_renderer_spritesheet_init(
         &mob_sprites[25], NULL, 336, 192, rr_pectinodon_body_draw,

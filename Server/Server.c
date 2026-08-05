@@ -188,8 +188,8 @@ static int parse_id_or_name(const char *s, uint8_t max_id,
     }
     for (uint8_t i = 0; i < max_id; i++)
         if (str_ieq(names[i], s)) return i;
-    if (max_id == rr_rarity_id_max && str_ieq(s, "ae"))
-        return rr_rarity_id_absolute_eternity;
+    if (max_id == rr_rarity_id_max && str_ieq(s, "sv"))
+        return rr_rarity_id_supernova;
     return -1;
 }
 
@@ -2492,7 +2492,7 @@ static void rr_wave_spawn_mob(struct rr_simulation *sim, EntityIdx arena_id,
     if (force_mob_id != 0)
         rarity = RR_MOB_DATA[id].min_rarity;
     else
-        rarity = get_spawn_rarity_with_supernova(wave);
+        rarity = get_spawn_rarity_with_miniboss(wave);
     if (!should_spawn_at(id, rarity))
         return;
     rr_simulation_alloc_mob(sim, arena_id, x, y, id, rarity,

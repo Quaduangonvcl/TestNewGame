@@ -30,8 +30,8 @@ uint32_t get_spawn_rarity_float(float difficulty);
 // wave-based fallback for letters above 60 (t..B).
 uint8_t get_spawn_rarity_by_difficulty(uint8_t difficulty);
 
-// Supernova unlocked at wave 220+
-uint32_t get_spawn_rarity_with_supernova(uint32_t wave);
+// Celestial (Miniboss) unlocked at wave 220+
+uint32_t get_spawn_rarity_with_miniboss(uint32_t wave);
 
 uint8_t get_spawn_id(uint8_t biome, struct rr_maze_grid *zone);
 
@@ -48,5 +48,5 @@ uint8_t rr_get_special_wave_mobs(uint8_t biome,
 uint8_t rr_special_wave_get_last_index(uint8_t biome);
 
 // ─── Boss / Miniboss system ──────────────────────────
-int rr_is_supernova_unlocked(uint32_t wave);
-int rr_is_absolute_eternity_unlocked(uint32_t wave);
+int rr_is_celestial_unlocked(uint32_t wave);
+int rr_is_supernova_boss_unlocked(uint32_t wave);

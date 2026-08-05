@@ -6,5 +6,5 @@ C_DEFINES =
 
 C_INCLUDES = -I/workspaces/TestNewGame/Client/..
 
-C_FLAGS =  -DRR_CLIENT -O3 -ffast-math -DNDEBUG --closure=1 -DWASM_BUILD -flto=auto -fno-fat-lto-objects
+C_FLAGS =  -DRR_CLIENT -O3 -ffast-math -DNDEBUG --closure=1 -DWASM_BUILD -O3 -DNDEBUG -flto=thin
 

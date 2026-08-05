@@ -23,24 +23,8 @@
 
 struct rr_renderer background_cache;
 
-static uint32_t const RR_GALAXIUM_COLORS[3] = {
-    0xffF57F95, 0xffF57F95, 0xffF57F95,
-};
-
 static uint32_t const RR_CELESTIAL_COLORS[3] = {
     0xffc86b98, 0xfff09f9c, 0xffffc1a0,
-};
-
-static uint32_t const RR_VOID_COLORS[3] = {
-    0xff000008, 0xff1a1a3a, 0xff5050a0,
-};
-
-static uint32_t const RR_SINGULARITY_COLORS[3] = {
-    0xff400040, 0xffc020c0, 0xffff80ff,
-};
-
-static uint32_t const RR_SUPERNOVA_COLORS[3] = {
-    0xff0b0e25, 0xff5080fb, 0xffe0ebfa,
 };
 
 static float const RR_MESH_ANCHOR_POS[3][2] = {
@@ -136,10 +120,10 @@ void rr_renderer_draw_background(struct rr_renderer *renderer, uint8_t rarity,
             rr_renderer_fill(renderer);
             return;
         }
-        if (rarity >= rr_rarity_id_galaxium)
+        if (rarity >= rr_rarity_id_celestial)
         {
-            uint32_t idx = rarity - rr_rarity_id_galaxium;
-            if (idx == 5)
+            uint32_t idx = rarity - rr_rarity_id_celestial;
+            if (idx == 1)
             {
                 rr_renderer_begin_path(renderer);
                 rr_renderer_round_rect(renderer, -33.0f, -33.0f, 66.0f, 66.0f, 6.0f);
@@ -172,61 +156,37 @@ void rr_renderer_draw_background(struct rr_renderer *renderer, uint8_t rarity,
                 }
                 return;
             }
-            renderer->state.filter.amount = 0.1f;
-            rr_renderer_set_fill(renderer, RR_RARITY_COLORS[rarity]);
+            {
+                uint32_t const *mesh_anchors = RR_CELESTIAL_COLORS;
+                float const (*mesh_pos)[2] = RR_MESH_ANCHOR_POS;
+                int mesh_count = 3;
+                int const grid = 14;
+                float const cell = 54.0f / grid;
+                for (int gy = 0; gy < grid; ++gy)
+                {
+                    for (int gx = 0; gx < grid; ++gx)
+                    {
+                        float u = (gx + 0.5f) / grid;
+                        float v = (gy + 0.5f) / grid;
+                        rr_renderer_set_fill(renderer, rr_mix_mesh_color_n(u, v, mesh_anchors, mesh_pos, mesh_count));
+                        rr_renderer_fill_rect(renderer, -27.0f + gx * cell, -27.0f + gy * cell,
+                                              cell + 0.5f, cell + 0.5f);
+                    }
+                }
+                return;
+            }
+        }
+        if (rarity == rr_rarity_id_unique)
+        {
+            rr_renderer_set_fill(renderer, 0xff454545);
             rr_renderer_begin_path(renderer);
             rr_renderer_round_rect(renderer, -33.0f, -33.0f, 66.0f, 66.0f, 6.0f);
             rr_renderer_fill(renderer);
-            renderer->state.filter.amount = 0.0f;
+            rr_renderer_set_fill(renderer, 0xff555555);
             rr_renderer_begin_path(renderer);
             rr_renderer_round_rect(renderer, -27.0f, -27.0f, 54.0f, 54.0f, 3.0f);
+            rr_renderer_fill(renderer);
             rr_renderer_clip(renderer);
-            uint32_t const *mesh_anchors;
-            float const (*mesh_pos)[2];
-            int mesh_count;
-            if (idx == 0)
-            {
-                mesh_anchors = RR_GALAXIUM_COLORS;
-                mesh_pos = RR_MESH_ANCHOR_POS;
-                mesh_count = 3;
-            }
-            else if (idx == 1)
-            {
-                mesh_anchors = RR_CELESTIAL_COLORS;
-                mesh_pos = RR_MESH_ANCHOR_POS;
-                mesh_count = 3;
-            }
-            else if (idx == 2)
-            {
-                mesh_anchors = RR_VOID_COLORS;
-                mesh_pos = RR_MESH_ANCHOR_POS;
-                mesh_count = 3;
-            }
-            else if (idx == 3)
-            {
-                mesh_anchors = RR_SINGULARITY_COLORS;
-                mesh_pos = RR_MESH_ANCHOR_POS;
-                mesh_count = 3;
-            }
-            else
-            {
-                mesh_anchors = RR_SUPERNOVA_COLORS;
-                mesh_pos = RR_MESH_ANCHOR_POS;
-                mesh_count = 3;
-            }
-            int const grid = 14;
-            float const cell = 54.0f / grid;
-            for (int gy = 0; gy < grid; ++gy)
-            {
-                for (int gx = 0; gx < grid; ++gx)
-                {
-                    float u = (gx + 0.5f) / grid;
-                    float v = (gy + 0.5f) / grid;
-                    rr_renderer_set_fill(renderer, rr_mix_mesh_color_n(u, v, mesh_anchors, mesh_pos, mesh_count));
-                    rr_renderer_fill_rect(renderer, -27.0f + gx * cell, -27.0f + gy * cell,
-                                          cell + 0.5f, cell + 0.5f);
-                }
-            }
             return;
         }
         renderer->state.filter.amount = 0.2f;

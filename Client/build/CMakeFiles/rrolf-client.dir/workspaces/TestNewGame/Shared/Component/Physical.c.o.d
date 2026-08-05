@@ -1,0 +1,27 @@
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.o: \
+  /workspaces/TestNewGame/Shared/Component/Physical.c \
+  /workspaces/TestNewGame/Client/../Shared/Component/Physical.h \
+  /workspaces/TestNewGame/Client/../Shared/Bitset.h \
+  /opt/emsdk/upstream/lib/clang/24/include/stdint.h \
+  /opt/emsdk/upstream/emscripten/cache/sysroot/include/stdint.h \
+  /opt/emsdk/upstream/emscripten/cache/sysroot/include/bits/alltypes.h \
+  /workspaces/TestNewGame/Client/../Shared/Component/Common.h \
+  /workspaces/TestNewGame/Client/../Shared/Entity.h \
+  /workspaces/TestNewGame/Client/../Shared/Utilities.h \
+  /opt/emsdk/upstream/emscripten/cache/sysroot/include/stdio.h \
+  /opt/emsdk/upstream/emscripten/cache/sysroot/include/wasi/api.h \
+  /opt/emsdk/upstream/lib/clang/24/include/stddef.h \
+  /opt/emsdk/upstream/emscripten/cache/sysroot/include/stddef.h \
+  /opt/emsdk/upstream/lib/clang/24/include/__stddef_header_macro.h \
+  /opt/emsdk/upstream/lib/clang/24/include/__stddef_ptrdiff_t.h \
+  /opt/emsdk/upstream/lib/clang/24/include/__stddef_size_t.h \
+  /opt/emsdk/upstream/lib/clang/24/include/__stddef_wchar_t.h \
+  /opt/emsdk/upstream/lib/clang/24/include/__stddef_null.h \
+  /opt/emsdk/upstream/lib/clang/24/include/__stddef_max_align_t.h \
+  /opt/emsdk/upstream/lib/clang/24/include/__stddef_offsetof.h \
+  /opt/emsdk/upstream/emscripten/cache/sysroot/include/features.h \
+  /workspaces/TestNewGame/Client/../Shared/Vector.h \
+  /opt/emsdk/upstream/emscripten/cache/sysroot/include/compat/string.h \
+  /opt/emsdk/upstream/emscripten/cache/sysroot/include/string.h \
+  /opt/emsdk/upstream/emscripten/cache/sysroot/include/strings.h \
+  /workspaces/TestNewGame/Client/../Shared/pb.h

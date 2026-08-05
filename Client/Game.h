@@ -124,6 +124,8 @@ struct rr_game_cache
     uint8_t hide_custom_walls;
     uint8_t hide_decor;
     uint8_t hide_mobs;
+    uint8_t hide_damage;
+    uint8_t hide_particles;
     char nickname[128];
 };
 

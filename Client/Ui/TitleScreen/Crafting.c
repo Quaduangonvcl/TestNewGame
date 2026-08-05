@@ -70,7 +70,7 @@ static uint8_t can_craft(struct rr_game *game)
            game->crafting_data.success_count == 0 &&
            game->crafting_data.count >= PETALS_PER_CRAFT &&
            game->crafting_data.crafting_id != 0 &&
-           game->crafting_data.crafting_rarity < rr_rarity_id_max - 1 &&
+           game->crafting_data.crafting_rarity <= rr_rarity_id_eternal &&
            game->crafting_data.animation == 0 &&
            !game->crafting_data.autocraft;
 }
@@ -82,7 +82,7 @@ static uint8_t can_autocraft(struct rr_game *game)
         uint32_t sum = 0;
         for (uint8_t rarity = 0; rarity < rr_rarity_id_max; ++rarity)
             sum += game->inventory[id][rarity];
-        for (uint8_t rarity = 0; rarity < rr_rarity_id_max - 1; ++rarity)
+        for (uint8_t rarity = 0; rarity <= rr_rarity_id_eternal; ++rarity)
         {
             if (sum < game->slots_unlocked + 4)
                 break;
@@ -489,27 +489,6 @@ static void crafting_xp_text_animate(struct rr_ui_element *this,
     case rr_rarity_id_unique:
         data->text = "1m xp per craft";
         break;
-    case rr_rarity_id_hyper:
-        data->text = "5m xp per craft";
-        break;
-    case rr_rarity_id_galaxium:
-        data->text = "25m xp per craft";
-        break;
-    case rr_rarity_id_celestial:
-        data->text = "125m xp per craft";
-        break;
-    case rr_rarity_id_void:
-        data->text = "500m xp per craft";
-        break;
-    case rr_rarity_id_singularity:
-        data->text = "2.5b xp per craft";
-        break;
-    case rr_rarity_id_supernova:
-        data->text = "10b xp per craft";
-        break;
-    case rr_rarity_id_absolute_eternity:
-        data->text = "10b xp per craft";
-        break;
     }
 }
 
@@ -544,7 +523,7 @@ static void crafting_inventory_button_on_event(struct rr_ui_element *this,
         count += game->crafting_data.count;
     if (data->count > 0)
     {
-        if (count >= PETALS_PER_CRAFT && data->rarity < rr_rarity_id_max - 1 &&
+        if (count >= PETALS_PER_CRAFT && data->rarity <= rr_rarity_id_eternal &&
             game->crafting_data.animation == 0 && !game->crafting_data.autocraft)
         {
             if (game->input_data->mouse_buttons_up_this_tick & 1 &&
@@ -607,7 +586,7 @@ static void crafting_inventory_button_on_render(struct rr_ui_element *this,
     if (game->crafting_data.crafting_id == data->id &&
         game->crafting_data.crafting_rarity == data->rarity)
         count += game->crafting_data.count;
-    if (count < 5 && data->rarity < rr_rarity_id_max - 1)
+    if (count < 5 || data->rarity > rr_rarity_id_eternal)
         rr_renderer_draw_background(renderer, rr_rarity_id_max + 2, 1);
     else
         rr_renderer_draw_background(renderer, data->rarity, 1);
@@ -691,9 +670,9 @@ static struct rr_ui_element *toggle_autocraft_button_init(struct rr_game *game)
 struct rr_ui_element *rr_ui_crafting_container_init(struct rr_game *game)
 {
     struct rr_ui_element *this =
-        rr_ui_2d_container_init(rr_rarity_id_max, 6, 15, 15);
+        rr_ui_2d_container_init(rr_rarity_id_unique + 1, 6, 15, 15);
     for (uint8_t id = 1; id < rr_petal_id_max; ++id)
-        for (uint8_t rarity = 0; rarity < rr_rarity_id_max; ++rarity)
+        for (uint8_t rarity = 0; rarity <= rr_rarity_id_unique; ++rarity)
             rr_ui_container_add_element(
                 this, crafting_inventory_button_init(id, rarity));
     rr_ui_set_background(this, 0x00000000);

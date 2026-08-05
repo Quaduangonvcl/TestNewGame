@@ -27,8 +27,8 @@
 
 // ─── Tiered rarity pool per wave range ──────────────────────────
 // Index 0 = Main (most common), 1 = Mid, 2 = Low (rarest).
-// Supernova (Miniboss) unlocked at wave 220+ (added as extended pool).
-// Absolute Eternity (Boss) unlocked at wave 240+.
+// Celestial (Miniboss) unlocked at wave 220+ (added as extended pool).
+// Supernova (Boss) unlocked at wave 240+.
 
 static uint8_t const rr_normal_pools[][3] = {
     // wave   1–19: Common / Unusual / Rare
@@ -47,33 +47,27 @@ static uint8_t const rr_normal_pools[][3] = {
     {rr_rarity_id_exotic,       rr_rarity_id_ancient,  rr_rarity_id_eternal},
     // wave 140–159: Ancient / Eternal / Unique
     {rr_rarity_id_ancient,      rr_rarity_id_eternal,  rr_rarity_id_unique},
-    // wave 160–179: Eternal / Unique / Hyper
-    {rr_rarity_id_eternal,      rr_rarity_id_unique,   rr_rarity_id_hyper},
-    // wave 180–194: Unique / Hyper / Galaxium
-    {rr_rarity_id_unique,       rr_rarity_id_hyper,    rr_rarity_id_galaxium},
-    // wave 195–204: Hyper / Galaxium / Celestial
-    {rr_rarity_id_hyper,        rr_rarity_id_galaxium, rr_rarity_id_celestial},
-    // wave 205–209: Galaxium / Celestial / Void
-    {rr_rarity_id_galaxium,     rr_rarity_id_celestial,rr_rarity_id_void},
-    // wave 210–219: Celestial / Void / Singularity
-    {rr_rarity_id_celestial,    rr_rarity_id_void,     rr_rarity_id_singularity},
+    // wave 160–179: Eternal / Unique / Celestial
+    {rr_rarity_id_eternal,      rr_rarity_id_unique,   rr_rarity_id_celestial},
+    // wave 180–199: Unique / Celestial / Supernova
+    {rr_rarity_id_unique,       rr_rarity_id_celestial,rr_rarity_id_supernova},
 };
 
 static uint8_t const rr_normal_pool_count =
     sizeof(rr_normal_pools) / sizeof(rr_normal_pools[0]);
 
-// Extended pool for Supernova (Miniboss) — wave 220+
-static uint8_t const rr_supernova_pool[][4] = {
-    // wave 220−239: Celestial / Void / Singularity / Supernova
-    {rr_rarity_id_celestial, rr_rarity_id_void,
-     rr_rarity_id_singularity, rr_rarity_id_supernova},
+// Extended pool for Celestial (Miniboss) — wave 220+
+static uint8_t const rr_celestial_pool[][4] = {
+    // wave 220−239: Unique / Celestial / Supernova / Celestial (Miniboss)
+    {rr_rarity_id_unique, rr_rarity_id_celestial,
+     rr_rarity_id_supernova, rr_rarity_id_celestial},
 };
 
-// Extended pool for Absolute Eternity (Boss) — wave 240+
-static uint8_t const rr_ae_pool[][4] = {
-    // wave 240+: Celestial / Void / Singularity / Absolute Eternity
-    {rr_rarity_id_celestial, rr_rarity_id_void,
-     rr_rarity_id_singularity, rr_rarity_id_absolute_eternity},
+// Extended pool for Supernova (Boss) — wave 240+
+static uint8_t const rr_supernova_boss_pool[][4] = {
+    // wave 240+: Celestial / Supernova / Supernova / Supernova (Boss)
+    {rr_rarity_id_celestial, rr_rarity_id_supernova,
+     rr_rarity_id_supernova, rr_rarity_id_supernova},
 };
 
 // ─── Main / Mid / Low ratio profiles ────────────────────────────
@@ -117,10 +111,7 @@ static uint32_t get_normal_pool_index(uint32_t wave)
     if (wave <= 139) return 6;
     if (wave <= 159) return 7;
     if (wave <= 179) return 8;
-    if (wave <= 194) return 9;
-    if (wave <= 204) return 10;
-    if (wave <= 209) return 11;
-    return 12;
+    return 9;
 }
 
 uint32_t get_spawn_rarity(uint32_t wave)
@@ -248,28 +239,28 @@ uint8_t get_spawn_rarity_by_difficulty(uint8_t difficulty)
     return get_spawn_rarity(zone_wave);
 }
 
-// For waves 220+, rolls Supernova into the pool
-uint32_t get_spawn_rarity_with_supernova(uint32_t wave)
+// For waves 220+, rolls Celestial (Miniboss) into the pool
+uint32_t get_spawn_rarity_with_miniboss(uint32_t wave)
 {
-    if (!rr_is_supernova_unlocked(wave))
+    if (!rr_is_celestial_unlocked(wave))
         return get_spawn_rarity(wave);
 
     uint8_t const *pool;
 
-    if (rr_is_absolute_eternity_unlocked(wave))
+    if (rr_is_supernova_boss_unlocked(wave))
     {
         if (rr_frand() < 0.5f)
         {
-            pool = rr_supernova_pool[0];
+            pool = rr_celestial_pool[0];
         }
         else
         {
-            pool = rr_ae_pool[0];
+            pool = rr_supernova_boss_pool[0];
         }
     }
     else
     {
-        pool = rr_supernova_pool[0];
+        pool = rr_celestial_pool[0];
     }
 
     uint32_t roll = (uint32_t)(rr_frand() * 100);
@@ -278,12 +269,12 @@ uint32_t get_spawn_rarity_with_supernova(uint32_t wave)
     return pool[3];
 }
 
-int rr_is_supernova_unlocked(uint32_t wave)
+int rr_is_celestial_unlocked(uint32_t wave)
 {
     return wave >= 220;
 }
 
-int rr_is_absolute_eternity_unlocked(uint32_t wave)
+int rr_is_supernova_boss_unlocked(uint32_t wave)
 {
     return wave >= 240;
 }

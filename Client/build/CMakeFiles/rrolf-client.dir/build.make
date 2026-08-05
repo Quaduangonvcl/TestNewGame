@@ -72,11 +72,11 @@ include CMakeFiles/rrolf-client.dir/flags.make
 CMakeFiles/rrolf-client.dir/codegen:
 .PHONY : CMakeFiles/rrolf-client.dir/codegen
 
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.obj: /workspaces/TestNewGame/Client/Assets/MapFeature/Fern3.c
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.obj -c /workspaces/TestNewGame/Client/Assets/MapFeature/Fern3.c
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.o: /workspaces/TestNewGame/Client/Assets/MapFeature/Fern3.c
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.o -MF CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.o -c /workspaces/TestNewGame/Client/Assets/MapFeature/Fern3.c
 
 CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.i"
@@ -86,11 +86,11 @@ CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/MapFeature/Fern3.c -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.obj: /workspaces/TestNewGame/Client/Assets/MapFeature/Moss.c
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.obj -c /workspaces/TestNewGame/Client/Assets/MapFeature/Moss.c
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.o: /workspaces/TestNewGame/Client/Assets/MapFeature/Moss.c
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.o -MF CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.o -c /workspaces/TestNewGame/Client/Assets/MapFeature/Moss.c
 
 CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.i"
@@ -100,11 +100,11 @@ CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/MapFeature/Moss.c -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.obj: /workspaces/TestNewGame/Client/Assets/MapFeature/WaterLettuce.c
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.obj -c /workspaces/TestNewGame/Client/Assets/MapFeature/WaterLettuce.c
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.o: /workspaces/TestNewGame/Client/Assets/MapFeature/WaterLettuce.c
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.o -MF CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.o -c /workspaces/TestNewGame/Client/Assets/MapFeature/WaterLettuce.c
 
 CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.i"
@@ -114,11 +114,11 @@ CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/MapFeature/WaterLettuce.c -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.obj: /workspaces/TestNewGame/Client/Assets/MapFeature/PalmTree.c
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.obj -c /workspaces/TestNewGame/Client/Assets/MapFeature/PalmTree.c
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.o: /workspaces/TestNewGame/Client/Assets/MapFeature/PalmTree.c
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.o -MF CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.o -c /workspaces/TestNewGame/Client/Assets/MapFeature/PalmTree.c
 
 CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.i"
@@ -128,11 +128,11 @@ CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/MapFeature/PalmTree.c -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.obj: /workspaces/TestNewGame/Client/Assets/MapFeature/BeechTree.c
-CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.obj -c /workspaces/TestNewGame/Client/Assets/MapFeature/BeechTree.c
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.o: /workspaces/TestNewGame/Client/Assets/MapFeature/BeechTree.c
+CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.o -MF CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.o -c /workspaces/TestNewGame/Client/Assets/MapFeature/BeechTree.c
 
 CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.i"
@@ -142,11 +142,11 @@ CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/MapFeature/BeechTree.c -o CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Ankylosaurus.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Ankylosaurus.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Ankylosaurus.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Ankylosaurus.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.i"
@@ -156,11 +156,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Ankylosaurus.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Ant.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Ant.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Ant.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Ant.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.i"
@@ -170,11 +170,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Ant.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Beehive.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Beehive.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Beehive.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Beehive.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.i"
@@ -184,11 +184,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Beehive.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Dakotaraptor.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Dakotaraptor.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Dakotaraptor.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Dakotaraptor.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.i"
@@ -198,11 +198,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Dakotaraptor.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Dragonfly.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Dragonfly.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Dragonfly.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Dragonfly.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.i"
@@ -212,11 +212,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Dragonfly.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Edmontosaurus.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Edmontosaurus.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Edmontosaurus.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Edmontosaurus.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.i"
@@ -226,11 +226,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Edmontosaurus.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Honeybee.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Honeybee.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Honeybee.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Honeybee.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.i"
@@ -240,11 +240,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Honeybee.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Hornet.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Hornet.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Hornet.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Hornet.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.i"
@@ -254,11 +254,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Hornet.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/HouseCentipede.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/HouseCentipede.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.o: /workspaces/TestNewGame/Client/Assets/Mob/HouseCentipede.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/HouseCentipede.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.i"
@@ -268,11 +268,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/HouseCentipede.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Ornithomimus.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Ornithomimus.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Ornithomimus.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Ornithomimus.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.i"
@@ -282,11 +282,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Ornithomimus.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Pachycephalosaurus.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Pachycephalosaurus.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Pachycephalosaurus.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Pachycephalosaurus.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.i"
@@ -296,11 +296,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Pachycephalosaurus.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Pteranodon.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Pteranodon.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Pteranodon.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Pteranodon.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.i"
@@ -310,11 +310,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Pteranodon.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Quetzalcoatlus.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Quetzalcoatlus.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Quetzalcoatlus.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Quetzalcoatlus.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.i"
@@ -324,11 +324,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Quetzalcoatlus.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Rex.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Rex.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Rex.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Rex.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.i"
@@ -338,11 +338,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Rex.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Spider.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Spider.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Spider.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Spider.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.i"
@@ -352,11 +352,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Spider.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Lanternfly.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Lanternfly.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Lanternfly.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Lanternfly.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.i"
@@ -366,11 +366,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Lanternfly.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Triceratops.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Triceratops.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Triceratops.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Triceratops.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.i"
@@ -380,11 +380,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Triceratops.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Fern.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Fern.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Fern.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Fern.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.i"
@@ -394,11 +394,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Fern.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Meteor.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Meteor.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Meteor.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Meteor.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.i"
@@ -408,11 +408,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Meteor.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Tree.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Tree.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Tree.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Tree.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.i"
@@ -422,11 +422,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Tree.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Kelp.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Kelp.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Kelp.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Kelp.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.i"
@@ -436,11 +436,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Kelp.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/KingMackarel.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/KingMackarel.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.o: /workspaces/TestNewGame/Client/Assets/Mob/KingMackarel.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/KingMackarel.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.i"
@@ -450,11 +450,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/KingMackarel.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Seagull.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Seagull.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Seagull.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Seagull.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.i"
@@ -464,11 +464,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Seagull.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/SeaSnail.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/SeaSnail.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.o: /workspaces/TestNewGame/Client/Assets/Mob/SeaSnail.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/SeaSnail.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.i"
@@ -478,11 +478,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/SeaSnail.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.obj: /workspaces/TestNewGame/Client/Assets/Mob/Pectinodon.c
-CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.obj -c /workspaces/TestNewGame/Client/Assets/Mob/Pectinodon.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.o: /workspaces/TestNewGame/Client/Assets/Mob/Pectinodon.c
+CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building C object CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.o -c /workspaces/TestNewGame/Client/Assets/Mob/Pectinodon.c
 
 CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.i"
@@ -492,11 +492,11 @@ CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Mob/Pectinodon.c -o CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.obj: /workspaces/TestNewGame/Client/Assets/Tile/Garden.c
-CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building C object CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.obj -c /workspaces/TestNewGame/Client/Assets/Tile/Garden.c
+CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.o: /workspaces/TestNewGame/Client/Assets/Tile/Garden.c
+CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building C object CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.o -c /workspaces/TestNewGame/Client/Assets/Tile/Garden.c
 
 CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.i"
@@ -506,11 +506,11 @@ CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Tile/Garden.c -o CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.obj: /workspaces/TestNewGame/Client/Assets/Tile/HellCreek.c
-CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building C object CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.obj -c /workspaces/TestNewGame/Client/Assets/Tile/HellCreek.c
+CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.o: /workspaces/TestNewGame/Client/Assets/Tile/HellCreek.c
+CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building C object CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.o -c /workspaces/TestNewGame/Client/Assets/Tile/HellCreek.c
 
 CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.i"
@@ -520,11 +520,11 @@ CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Tile/HellCreek.c -o CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.obj: /workspaces/TestNewGame/Client/Assets/Tile/Ocean.c
-CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building C object CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.obj -c /workspaces/TestNewGame/Client/Assets/Tile/Ocean.c
+CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.o: /workspaces/TestNewGame/Client/Assets/Tile/Ocean.c
+CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building C object CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.o -c /workspaces/TestNewGame/Client/Assets/Tile/Ocean.c
 
 CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.i"
@@ -534,11 +534,11 @@ CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Tile/Ocean.c -o CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.obj: /workspaces/TestNewGame/Client/Assets/Tile/CustomWall.c
-CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building C object CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.obj -c /workspaces/TestNewGame/Client/Assets/Tile/CustomWall.c
+CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.o: /workspaces/TestNewGame/Client/Assets/Tile/CustomWall.c
+CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building C object CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.o -c /workspaces/TestNewGame/Client/Assets/Tile/CustomWall.c
 
 CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.i"
@@ -548,11 +548,11 @@ CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Tile/CustomWall.c -o CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/Init.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/Init.c.obj: /workspaces/TestNewGame/Client/Assets/Init.c
-CMakeFiles/rrolf-client.dir/Assets/Init.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building C object CMakeFiles/rrolf-client.dir/Assets/Init.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Init.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/Init.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/Init.c.obj -c /workspaces/TestNewGame/Client/Assets/Init.c
+CMakeFiles/rrolf-client.dir/Assets/Init.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/Init.c.o: /workspaces/TestNewGame/Client/Assets/Init.c
+CMakeFiles/rrolf-client.dir/Assets/Init.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building C object CMakeFiles/rrolf-client.dir/Assets/Init.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/Init.c.o -MF CMakeFiles/rrolf-client.dir/Assets/Init.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/Init.c.o -c /workspaces/TestNewGame/Client/Assets/Init.c
 
 CMakeFiles/rrolf-client.dir/Assets/Init.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/Init.c.i"
@@ -562,11 +562,11 @@ CMakeFiles/rrolf-client.dir/Assets/Init.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/Init.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/Init.c -o CMakeFiles/rrolf-client.dir/Assets/Init.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.obj: /workspaces/TestNewGame/Client/Assets/RenderMisc.c
-CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building C object CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.obj -c /workspaces/TestNewGame/Client/Assets/RenderMisc.c
+CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.o: /workspaces/TestNewGame/Client/Assets/RenderMisc.c
+CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building C object CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.o -MF CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.o -c /workspaces/TestNewGame/Client/Assets/RenderMisc.c
 
 CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.i"
@@ -576,11 +576,11 @@ CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/RenderMisc.c -o CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.obj: /workspaces/TestNewGame/Client/Assets/RenderMobs.c
-CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building C object CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.obj -c /workspaces/TestNewGame/Client/Assets/RenderMobs.c
+CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.o: /workspaces/TestNewGame/Client/Assets/RenderMobs.c
+CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building C object CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.o -MF CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.o -c /workspaces/TestNewGame/Client/Assets/RenderMobs.c
 
 CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.i"
@@ -590,11 +590,11 @@ CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/RenderMobs.c -o CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.obj: /workspaces/TestNewGame/Client/Assets/RenderPetals.c
-CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building C object CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.obj -c /workspaces/TestNewGame/Client/Assets/RenderPetals.c
+CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.o: /workspaces/TestNewGame/Client/Assets/RenderPetals.c
+CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building C object CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.o -MF CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.o -c /workspaces/TestNewGame/Client/Assets/RenderPetals.c
 
 CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.i"
@@ -604,11 +604,11 @@ CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/RenderPetals.c -o CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.obj: /workspaces/TestNewGame/Client/Assets/RenderRarityBackground.c
-CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building C object CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.obj -c /workspaces/TestNewGame/Client/Assets/RenderRarityBackground.c
+CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.o: /workspaces/TestNewGame/Client/Assets/RenderRarityBackground.c
+CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building C object CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.o -MF CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.o -c /workspaces/TestNewGame/Client/Assets/RenderRarityBackground.c
 
 CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.i"
@@ -618,11 +618,11 @@ CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/RenderRarityBackground.c -o CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.s
 
-CMakeFiles/rrolf-client.dir/Assets/RenderText.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Assets/RenderText.c.obj: /workspaces/TestNewGame/Client/Assets/RenderText.c
-CMakeFiles/rrolf-client.dir/Assets/RenderText.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building C object CMakeFiles/rrolf-client.dir/Assets/RenderText.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/RenderText.c.obj -MF CMakeFiles/rrolf-client.dir/Assets/RenderText.c.obj.d -o CMakeFiles/rrolf-client.dir/Assets/RenderText.c.obj -c /workspaces/TestNewGame/Client/Assets/RenderText.c
+CMakeFiles/rrolf-client.dir/Assets/RenderText.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Assets/RenderText.c.o: /workspaces/TestNewGame/Client/Assets/RenderText.c
+CMakeFiles/rrolf-client.dir/Assets/RenderText.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building C object CMakeFiles/rrolf-client.dir/Assets/RenderText.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Assets/RenderText.c.o -MF CMakeFiles/rrolf-client.dir/Assets/RenderText.c.o.d -o CMakeFiles/rrolf-client.dir/Assets/RenderText.c.o -c /workspaces/TestNewGame/Client/Assets/RenderText.c
 
 CMakeFiles/rrolf-client.dir/Assets/RenderText.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Assets/RenderText.c.i"
@@ -632,11 +632,11 @@ CMakeFiles/rrolf-client.dir/Assets/RenderText.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Assets/RenderText.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Assets/RenderText.c -o CMakeFiles/rrolf-client.dir/Assets/RenderText.c.s
 
-CMakeFiles/rrolf-client.dir/DOM.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/DOM.c.obj: /workspaces/TestNewGame/Client/DOM.c
-CMakeFiles/rrolf-client.dir/DOM.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building C object CMakeFiles/rrolf-client.dir/DOM.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/DOM.c.obj -MF CMakeFiles/rrolf-client.dir/DOM.c.obj.d -o CMakeFiles/rrolf-client.dir/DOM.c.obj -c /workspaces/TestNewGame/Client/DOM.c
+CMakeFiles/rrolf-client.dir/DOM.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/DOM.c.o: /workspaces/TestNewGame/Client/DOM.c
+CMakeFiles/rrolf-client.dir/DOM.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building C object CMakeFiles/rrolf-client.dir/DOM.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/DOM.c.o -MF CMakeFiles/rrolf-client.dir/DOM.c.o.d -o CMakeFiles/rrolf-client.dir/DOM.c.o -c /workspaces/TestNewGame/Client/DOM.c
 
 CMakeFiles/rrolf-client.dir/DOM.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/DOM.c.i"
@@ -646,11 +646,11 @@ CMakeFiles/rrolf-client.dir/DOM.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/DOM.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/DOM.c -o CMakeFiles/rrolf-client.dir/DOM.c.s
 
-CMakeFiles/rrolf-client.dir/Particle.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Particle.c.obj: /workspaces/TestNewGame/Client/Particle.c
-CMakeFiles/rrolf-client.dir/Particle.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building C object CMakeFiles/rrolf-client.dir/Particle.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Particle.c.obj -MF CMakeFiles/rrolf-client.dir/Particle.c.obj.d -o CMakeFiles/rrolf-client.dir/Particle.c.obj -c /workspaces/TestNewGame/Client/Particle.c
+CMakeFiles/rrolf-client.dir/Particle.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Particle.c.o: /workspaces/TestNewGame/Client/Particle.c
+CMakeFiles/rrolf-client.dir/Particle.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building C object CMakeFiles/rrolf-client.dir/Particle.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Particle.c.o -MF CMakeFiles/rrolf-client.dir/Particle.c.o.d -o CMakeFiles/rrolf-client.dir/Particle.c.o -c /workspaces/TestNewGame/Client/Particle.c
 
 CMakeFiles/rrolf-client.dir/Particle.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Particle.c.i"
@@ -660,11 +660,11 @@ CMakeFiles/rrolf-client.dir/Particle.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Particle.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Particle.c -o CMakeFiles/rrolf-client.dir/Particle.c.s
 
-CMakeFiles/rrolf-client.dir/Renderer/Common.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Renderer/Common.c.obj: /workspaces/TestNewGame/Client/Renderer/Common.c
-CMakeFiles/rrolf-client.dir/Renderer/Common.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building C object CMakeFiles/rrolf-client.dir/Renderer/Common.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/Common.c.obj -MF CMakeFiles/rrolf-client.dir/Renderer/Common.c.obj.d -o CMakeFiles/rrolf-client.dir/Renderer/Common.c.obj -c /workspaces/TestNewGame/Client/Renderer/Common.c
+CMakeFiles/rrolf-client.dir/Renderer/Common.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Renderer/Common.c.o: /workspaces/TestNewGame/Client/Renderer/Common.c
+CMakeFiles/rrolf-client.dir/Renderer/Common.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building C object CMakeFiles/rrolf-client.dir/Renderer/Common.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/Common.c.o -MF CMakeFiles/rrolf-client.dir/Renderer/Common.c.o.d -o CMakeFiles/rrolf-client.dir/Renderer/Common.c.o -c /workspaces/TestNewGame/Client/Renderer/Common.c
 
 CMakeFiles/rrolf-client.dir/Renderer/Common.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Renderer/Common.c.i"
@@ -674,11 +674,11 @@ CMakeFiles/rrolf-client.dir/Renderer/Common.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Renderer/Common.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Renderer/Common.c -o CMakeFiles/rrolf-client.dir/Renderer/Common.c.s
 
-CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.obj: /workspaces/TestNewGame/Client/Renderer/RenderArena.c
-CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.obj -MF CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.obj.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.obj -c /workspaces/TestNewGame/Client/Renderer/RenderArena.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.o: /workspaces/TestNewGame/Client/Renderer/RenderArena.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.o -MF CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.o.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.o -c /workspaces/TestNewGame/Client/Renderer/RenderArena.c
 
 CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.i"
@@ -688,11 +688,11 @@ CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Renderer/RenderArena.c -o CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.s
 
-CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.obj: /workspaces/TestNewGame/Client/Renderer/RenderDrop.c
-CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.obj -MF CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.obj.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.obj -c /workspaces/TestNewGame/Client/Renderer/RenderDrop.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.o: /workspaces/TestNewGame/Client/Renderer/RenderDrop.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.o -MF CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.o.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.o -c /workspaces/TestNewGame/Client/Renderer/RenderDrop.c
 
 CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.i"
@@ -702,11 +702,11 @@ CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Renderer/RenderDrop.c -o CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.s
 
-CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.obj: /workspaces/TestNewGame/Client/Renderer/RenderFlower.c
-CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.obj -MF CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.obj.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.obj -c /workspaces/TestNewGame/Client/Renderer/RenderFlower.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.o: /workspaces/TestNewGame/Client/Renderer/RenderFlower.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.o -MF CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.o.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.o -c /workspaces/TestNewGame/Client/Renderer/RenderFlower.c
 
 CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.i"
@@ -716,11 +716,11 @@ CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Renderer/RenderFlower.c -o CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.s
 
-CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.obj: /workspaces/TestNewGame/Client/Renderer/RenderHealth.c
-CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.obj -MF CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.obj.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.obj -c /workspaces/TestNewGame/Client/Renderer/RenderHealth.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.o: /workspaces/TestNewGame/Client/Renderer/RenderHealth.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.o -MF CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.o.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.o -c /workspaces/TestNewGame/Client/Renderer/RenderHealth.c
 
 CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.i"
@@ -730,11 +730,11 @@ CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Renderer/RenderHealth.c -o CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.s
 
-CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.obj: /workspaces/TestNewGame/Client/Renderer/RenderMob.c
-CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.obj -MF CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.obj.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.obj -c /workspaces/TestNewGame/Client/Renderer/RenderMob.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.o: /workspaces/TestNewGame/Client/Renderer/RenderMob.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.o -MF CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.o.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.o -c /workspaces/TestNewGame/Client/Renderer/RenderMob.c
 
 CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.i"
@@ -744,11 +744,11 @@ CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Renderer/RenderMob.c -o CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.s
 
-CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.obj: /workspaces/TestNewGame/Client/Renderer/RenderNest.c
-CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.obj -MF CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.obj.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.obj -c /workspaces/TestNewGame/Client/Renderer/RenderNest.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.o: /workspaces/TestNewGame/Client/Renderer/RenderNest.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.o -MF CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.o.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.o -c /workspaces/TestNewGame/Client/Renderer/RenderNest.c
 
 CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.i"
@@ -758,11 +758,11 @@ CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Renderer/RenderNest.c -o CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.s
 
-CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.obj: /workspaces/TestNewGame/Client/Renderer/RenderPetal.c
-CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.obj -MF CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.obj.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.obj -c /workspaces/TestNewGame/Client/Renderer/RenderPetal.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.o: /workspaces/TestNewGame/Client/Renderer/RenderPetal.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.o -MF CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.o.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.o -c /workspaces/TestNewGame/Client/Renderer/RenderPetal.c
 
 CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.i"
@@ -772,11 +772,11 @@ CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Renderer/RenderPetal.c -o CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.s
 
-CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.obj: /workspaces/TestNewGame/Client/Renderer/RenderWeb.c
-CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.obj -MF CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.obj.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.obj -c /workspaces/TestNewGame/Client/Renderer/RenderWeb.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.o: /workspaces/TestNewGame/Client/Renderer/RenderWeb.c
+CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building C object CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.o -MF CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.o.d -o CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.o -c /workspaces/TestNewGame/Client/Renderer/RenderWeb.c
 
 CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.i"
@@ -786,11 +786,11 @@ CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Renderer/RenderWeb.c -o CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.s
 
-CMakeFiles/rrolf-client.dir/Storage.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Storage.c.obj: /workspaces/TestNewGame/Client/Storage.c
-CMakeFiles/rrolf-client.dir/Storage.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building C object CMakeFiles/rrolf-client.dir/Storage.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Storage.c.obj -MF CMakeFiles/rrolf-client.dir/Storage.c.obj.d -o CMakeFiles/rrolf-client.dir/Storage.c.obj -c /workspaces/TestNewGame/Client/Storage.c
+CMakeFiles/rrolf-client.dir/Storage.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Storage.c.o: /workspaces/TestNewGame/Client/Storage.c
+CMakeFiles/rrolf-client.dir/Storage.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building C object CMakeFiles/rrolf-client.dir/Storage.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Storage.c.o -MF CMakeFiles/rrolf-client.dir/Storage.c.o.d -o CMakeFiles/rrolf-client.dir/Storage.c.o -c /workspaces/TestNewGame/Client/Storage.c
 
 CMakeFiles/rrolf-client.dir/Storage.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Storage.c.i"
@@ -800,11 +800,11 @@ CMakeFiles/rrolf-client.dir/Storage.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Storage.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Storage.c -o CMakeFiles/rrolf-client.dir/Storage.c.s
 
-CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.obj: /workspaces/TestNewGame/Client/System/DeletionAnimation.c
-CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building C object CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.obj -MF CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.obj.d -o CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.obj -c /workspaces/TestNewGame/Client/System/DeletionAnimation.c
+CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.o: /workspaces/TestNewGame/Client/System/DeletionAnimation.c
+CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building C object CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.o -MF CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.o.d -o CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.o -c /workspaces/TestNewGame/Client/System/DeletionAnimation.c
 
 CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.i"
@@ -814,11 +814,11 @@ CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/System/DeletionAnimation.c -o CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.s
 
-CMakeFiles/rrolf-client.dir/System/Interpolation.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/System/Interpolation.c.obj: /workspaces/TestNewGame/Client/System/Interpolation.c
-CMakeFiles/rrolf-client.dir/System/Interpolation.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building C object CMakeFiles/rrolf-client.dir/System/Interpolation.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/System/Interpolation.c.obj -MF CMakeFiles/rrolf-client.dir/System/Interpolation.c.obj.d -o CMakeFiles/rrolf-client.dir/System/Interpolation.c.obj -c /workspaces/TestNewGame/Client/System/Interpolation.c
+CMakeFiles/rrolf-client.dir/System/Interpolation.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/System/Interpolation.c.o: /workspaces/TestNewGame/Client/System/Interpolation.c
+CMakeFiles/rrolf-client.dir/System/Interpolation.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building C object CMakeFiles/rrolf-client.dir/System/Interpolation.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/System/Interpolation.c.o -MF CMakeFiles/rrolf-client.dir/System/Interpolation.c.o.d -o CMakeFiles/rrolf-client.dir/System/Interpolation.c.o -c /workspaces/TestNewGame/Client/System/Interpolation.c
 
 CMakeFiles/rrolf-client.dir/System/Interpolation.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/System/Interpolation.c.i"
@@ -828,11 +828,11 @@ CMakeFiles/rrolf-client.dir/System/Interpolation.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/System/Interpolation.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/System/Interpolation.c -o CMakeFiles/rrolf-client.dir/System/Interpolation.c.s
 
-CMakeFiles/rrolf-client.dir/System/ParticleRender.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/System/ParticleRender.c.obj: /workspaces/TestNewGame/Client/System/ParticleRender.c
-CMakeFiles/rrolf-client.dir/System/ParticleRender.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building C object CMakeFiles/rrolf-client.dir/System/ParticleRender.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/System/ParticleRender.c.obj -MF CMakeFiles/rrolf-client.dir/System/ParticleRender.c.obj.d -o CMakeFiles/rrolf-client.dir/System/ParticleRender.c.obj -c /workspaces/TestNewGame/Client/System/ParticleRender.c
+CMakeFiles/rrolf-client.dir/System/ParticleRender.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/System/ParticleRender.c.o: /workspaces/TestNewGame/Client/System/ParticleRender.c
+CMakeFiles/rrolf-client.dir/System/ParticleRender.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building C object CMakeFiles/rrolf-client.dir/System/ParticleRender.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/System/ParticleRender.c.o -MF CMakeFiles/rrolf-client.dir/System/ParticleRender.c.o.d -o CMakeFiles/rrolf-client.dir/System/ParticleRender.c.o -c /workspaces/TestNewGame/Client/System/ParticleRender.c
 
 CMakeFiles/rrolf-client.dir/System/ParticleRender.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/System/ParticleRender.c.i"
@@ -842,11 +842,11 @@ CMakeFiles/rrolf-client.dir/System/ParticleRender.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/System/ParticleRender.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/System/ParticleRender.c -o CMakeFiles/rrolf-client.dir/System/ParticleRender.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/Button.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/Button.c.obj: /workspaces/TestNewGame/Client/Ui/Button.c
-CMakeFiles/rrolf-client.dir/Ui/Button.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building C object CMakeFiles/rrolf-client.dir/Ui/Button.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Button.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/Button.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/Button.c.obj -c /workspaces/TestNewGame/Client/Ui/Button.c
+CMakeFiles/rrolf-client.dir/Ui/Button.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/Button.c.o: /workspaces/TestNewGame/Client/Ui/Button.c
+CMakeFiles/rrolf-client.dir/Ui/Button.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building C object CMakeFiles/rrolf-client.dir/Ui/Button.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Button.c.o -MF CMakeFiles/rrolf-client.dir/Ui/Button.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/Button.c.o -c /workspaces/TestNewGame/Client/Ui/Button.c
 
 CMakeFiles/rrolf-client.dir/Ui/Button.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/Button.c.i"
@@ -856,11 +856,11 @@ CMakeFiles/rrolf-client.dir/Ui/Button.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/Button.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/Button.c -o CMakeFiles/rrolf-client.dir/Ui/Button.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.obj: /workspaces/TestNewGame/Client/Ui/ChooseElement.c
-CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building C object CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.obj -c /workspaces/TestNewGame/Client/Ui/ChooseElement.c
+CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.o: /workspaces/TestNewGame/Client/Ui/ChooseElement.c
+CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building C object CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.o -MF CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.o -c /workspaces/TestNewGame/Client/Ui/ChooseElement.c
 
 CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.i"
@@ -870,11 +870,11 @@ CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/ChooseElement.c -o CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.obj: /workspaces/TestNewGame/Client/Ui/CloseButton.c
-CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building C object CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.obj -c /workspaces/TestNewGame/Client/Ui/CloseButton.c
+CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.o: /workspaces/TestNewGame/Client/Ui/CloseButton.c
+CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building C object CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.o -MF CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.o -c /workspaces/TestNewGame/Client/Ui/CloseButton.c
 
 CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.i"
@@ -884,11 +884,11 @@ CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/CloseButton.c -o CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/Container.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/Container.c.obj: /workspaces/TestNewGame/Client/Ui/Container.c
-CMakeFiles/rrolf-client.dir/Ui/Container.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building C object CMakeFiles/rrolf-client.dir/Ui/Container.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Container.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/Container.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/Container.c.obj -c /workspaces/TestNewGame/Client/Ui/Container.c
+CMakeFiles/rrolf-client.dir/Ui/Container.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/Container.c.o: /workspaces/TestNewGame/Client/Ui/Container.c
+CMakeFiles/rrolf-client.dir/Ui/Container.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building C object CMakeFiles/rrolf-client.dir/Ui/Container.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Container.c.o -MF CMakeFiles/rrolf-client.dir/Ui/Container.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/Container.c.o -c /workspaces/TestNewGame/Client/Ui/Container.c
 
 CMakeFiles/rrolf-client.dir/Ui/Container.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/Container.c.i"
@@ -898,11 +898,11 @@ CMakeFiles/rrolf-client.dir/Ui/Container.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/Container.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/Container.c -o CMakeFiles/rrolf-client.dir/Ui/Container.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/Element.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/Element.c.obj: /workspaces/TestNewGame/Client/Ui/Element.c
-CMakeFiles/rrolf-client.dir/Ui/Element.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building C object CMakeFiles/rrolf-client.dir/Ui/Element.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Element.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/Element.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/Element.c.obj -c /workspaces/TestNewGame/Client/Ui/Element.c
+CMakeFiles/rrolf-client.dir/Ui/Element.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/Element.c.o: /workspaces/TestNewGame/Client/Ui/Element.c
+CMakeFiles/rrolf-client.dir/Ui/Element.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building C object CMakeFiles/rrolf-client.dir/Ui/Element.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Element.c.o -MF CMakeFiles/rrolf-client.dir/Ui/Element.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/Element.c.o -c /workspaces/TestNewGame/Client/Ui/Element.c
 
 CMakeFiles/rrolf-client.dir/Ui/Element.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/Element.c.i"
@@ -912,11 +912,11 @@ CMakeFiles/rrolf-client.dir/Ui/Element.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/Element.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/Element.c -o CMakeFiles/rrolf-client.dir/Ui/Element.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/Engine.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/Engine.c.obj: /workspaces/TestNewGame/Client/Ui/Engine.c
-CMakeFiles/rrolf-client.dir/Ui/Engine.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Building C object CMakeFiles/rrolf-client.dir/Ui/Engine.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Engine.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/Engine.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/Engine.c.obj -c /workspaces/TestNewGame/Client/Ui/Engine.c
+CMakeFiles/rrolf-client.dir/Ui/Engine.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/Engine.c.o: /workspaces/TestNewGame/Client/Ui/Engine.c
+CMakeFiles/rrolf-client.dir/Ui/Engine.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Building C object CMakeFiles/rrolf-client.dir/Ui/Engine.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Engine.c.o -MF CMakeFiles/rrolf-client.dir/Ui/Engine.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/Engine.c.o -c /workspaces/TestNewGame/Client/Ui/Engine.c
 
 CMakeFiles/rrolf-client.dir/Ui/Engine.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/Engine.c.i"
@@ -926,11 +926,11 @@ CMakeFiles/rrolf-client.dir/Ui/Engine.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/Engine.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/Engine.c -o CMakeFiles/rrolf-client.dir/Ui/Engine.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.obj: /workspaces/TestNewGame/Client/Ui/InGame/AntiAfk.c
-CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_62) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.obj -c /workspaces/TestNewGame/Client/Ui/InGame/AntiAfk.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.o: /workspaces/TestNewGame/Client/Ui/InGame/AntiAfk.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_62) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.o -MF CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.o -c /workspaces/TestNewGame/Client/Ui/InGame/AntiAfk.c
 
 CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.i"
@@ -940,11 +940,11 @@ CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/InGame/AntiAfk.c -o CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.obj: /workspaces/TestNewGame/Client/Ui/InGame/Chat.c
-CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_63) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.obj -c /workspaces/TestNewGame/Client/Ui/InGame/Chat.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.o: /workspaces/TestNewGame/Client/Ui/InGame/Chat.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_63) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.o -MF CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.o -c /workspaces/TestNewGame/Client/Ui/InGame/Chat.c
 
 CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.i"
@@ -954,11 +954,11 @@ CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/InGame/Chat.c -o CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.obj: /workspaces/TestNewGame/Client/Ui/InGame/Deathscreen.c
-CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_64) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.obj -c /workspaces/TestNewGame/Client/Ui/InGame/Deathscreen.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.o: /workspaces/TestNewGame/Client/Ui/InGame/Deathscreen.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_64) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.o -MF CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.o -c /workspaces/TestNewGame/Client/Ui/InGame/Deathscreen.c
 
 CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.i"
@@ -968,11 +968,11 @@ CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/InGame/Deathscreen.c -o CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.obj: /workspaces/TestNewGame/Client/Ui/InGame/Loadout.c
-CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_65) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.obj -c /workspaces/TestNewGame/Client/Ui/InGame/Loadout.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.o: /workspaces/TestNewGame/Client/Ui/InGame/Loadout.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_65) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.o -MF CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.o -c /workspaces/TestNewGame/Client/Ui/InGame/Loadout.c
 
 CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.i"
@@ -982,11 +982,11 @@ CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/InGame/Loadout.c -o CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.obj: /workspaces/TestNewGame/Client/Ui/InGame/LoadoutDrag.c
-CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_66) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.obj -c /workspaces/TestNewGame/Client/Ui/InGame/LoadoutDrag.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.o: /workspaces/TestNewGame/Client/Ui/InGame/LoadoutDrag.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_66) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.o -MF CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.o -c /workspaces/TestNewGame/Client/Ui/InGame/LoadoutDrag.c
 
 CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.i"
@@ -996,11 +996,11 @@ CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/InGame/LoadoutDrag.c -o CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.obj: /workspaces/TestNewGame/Client/Ui/InGame/Minimap.c
-CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_67) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.obj -c /workspaces/TestNewGame/Client/Ui/InGame/Minimap.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.o: /workspaces/TestNewGame/Client/Ui/InGame/Minimap.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_67) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.o -MF CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.o -c /workspaces/TestNewGame/Client/Ui/InGame/Minimap.c
 
 CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.i"
@@ -1010,11 +1010,11 @@ CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/InGame/Minimap.c -o CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.obj: /workspaces/TestNewGame/Client/Ui/InGame/PetalsCollected.c
-CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_68) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.obj -c /workspaces/TestNewGame/Client/Ui/InGame/PetalsCollected.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.o: /workspaces/TestNewGame/Client/Ui/InGame/PetalsCollected.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_68) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.o -MF CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.o -c /workspaces/TestNewGame/Client/Ui/InGame/PetalsCollected.c
 
 CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.i"
@@ -1024,11 +1024,11 @@ CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/InGame/PetalsCollected.c -o CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.obj: /workspaces/TestNewGame/Client/Ui/InGame/SpongeDisplay.c
-CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_69) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.obj -c /workspaces/TestNewGame/Client/Ui/InGame/SpongeDisplay.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.o: /workspaces/TestNewGame/Client/Ui/InGame/SpongeDisplay.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_69) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.o -MF CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.o -c /workspaces/TestNewGame/Client/Ui/InGame/SpongeDisplay.c
 
 CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.i"
@@ -1038,11 +1038,11 @@ CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/InGame/SpongeDisplay.c -o CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.obj: /workspaces/TestNewGame/Client/Ui/InGame/Squad.c
-CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_70) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.obj -c /workspaces/TestNewGame/Client/Ui/InGame/Squad.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.o: /workspaces/TestNewGame/Client/Ui/InGame/Squad.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_70) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.o -MF CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.o -c /workspaces/TestNewGame/Client/Ui/InGame/Squad.c
 
 CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.i"
@@ -1052,11 +1052,11 @@ CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/InGame/Squad.c -o CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.obj: /workspaces/TestNewGame/Client/Ui/InGame/WaveTimer.c
-CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_71) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.obj -c /workspaces/TestNewGame/Client/Ui/InGame/WaveTimer.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.o: /workspaces/TestNewGame/Client/Ui/InGame/WaveTimer.c
+CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_71) "Building C object CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.o -MF CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.o -c /workspaces/TestNewGame/Client/Ui/InGame/WaveTimer.c
 
 CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.i"
@@ -1066,11 +1066,11 @@ CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/InGame/WaveTimer.c -o CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.obj: /workspaces/TestNewGame/Client/Ui/ScrollContainer.c
-CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_72) "Building C object CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.obj -c /workspaces/TestNewGame/Client/Ui/ScrollContainer.c
+CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.o: /workspaces/TestNewGame/Client/Ui/ScrollContainer.c
+CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_72) "Building C object CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.o -MF CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.o -c /workspaces/TestNewGame/Client/Ui/ScrollContainer.c
 
 CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.i"
@@ -1080,11 +1080,11 @@ CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/ScrollContainer.c -o CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.obj: /workspaces/TestNewGame/Client/Ui/TitleScreen/Account.c
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_73) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.obj -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Account.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.o: /workspaces/TestNewGame/Client/Ui/TitleScreen/Account.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_73) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.o -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.o -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Account.c
 
 CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.i"
@@ -1094,11 +1094,11 @@ CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/TitleScreen/Account.c -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.obj: /workspaces/TestNewGame/Client/Ui/TitleScreen/BiomeButton.c
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_74) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.obj -c /workspaces/TestNewGame/Client/Ui/TitleScreen/BiomeButton.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.o: /workspaces/TestNewGame/Client/Ui/TitleScreen/BiomeButton.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_74) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.o -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.o -c /workspaces/TestNewGame/Client/Ui/TitleScreen/BiomeButton.c
 
 CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.i"
@@ -1108,11 +1108,11 @@ CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/TitleScreen/BiomeButton.c -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.obj: /workspaces/TestNewGame/Client/Ui/TitleScreen/Crafting.c
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_75) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.obj -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Crafting.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.o: /workspaces/TestNewGame/Client/Ui/TitleScreen/Crafting.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_75) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.o -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.o -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Crafting.c
 
 CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.i"
@@ -1122,11 +1122,11 @@ CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/TitleScreen/Crafting.c -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.obj: /workspaces/TestNewGame/Client/Ui/TitleScreen/DevSquadPanel.c
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_76) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.obj -c /workspaces/TestNewGame/Client/Ui/TitleScreen/DevSquadPanel.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.o: /workspaces/TestNewGame/Client/Ui/TitleScreen/DevSquadPanel.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_76) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.o -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.o -c /workspaces/TestNewGame/Client/Ui/TitleScreen/DevSquadPanel.c
 
 CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.i"
@@ -1136,11 +1136,11 @@ CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/TitleScreen/DevSquadPanel.c -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.obj: /workspaces/TestNewGame/Client/Ui/TitleScreen/Discord.c
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_77) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.obj -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Discord.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.o: /workspaces/TestNewGame/Client/Ui/TitleScreen/Discord.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_77) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.o -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.o -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Discord.c
 
 CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.i"
@@ -1150,11 +1150,11 @@ CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/TitleScreen/Discord.c -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.obj: /workspaces/TestNewGame/Client/Ui/TitleScreen/Fullscreen.c
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_78) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.obj -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Fullscreen.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.o: /workspaces/TestNewGame/Client/Ui/TitleScreen/Fullscreen.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_78) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.o -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.o -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Fullscreen.c
 
 CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.i"
@@ -1164,11 +1164,11 @@ CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/TitleScreen/Fullscreen.c -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.obj: /workspaces/TestNewGame/Client/Ui/TitleScreen/Gardn.c
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_79) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.obj -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Gardn.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.o: /workspaces/TestNewGame/Client/Ui/TitleScreen/Gardn.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_79) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.o -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.o -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Gardn.c
 
 CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.i"
@@ -1178,11 +1178,11 @@ CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/TitleScreen/Gardn.c -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.obj: /workspaces/TestNewGame/Client/Ui/TitleScreen/Github.c
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_80) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.obj -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Github.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.o: /workspaces/TestNewGame/Client/Ui/TitleScreen/Github.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_80) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.o -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.o -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Github.c
 
 CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.i"
@@ -1192,11 +1192,11 @@ CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/TitleScreen/Github.c -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.obj: /workspaces/TestNewGame/Client/Ui/TitleScreen/Inventory.c
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_81) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.obj -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Inventory.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.o: /workspaces/TestNewGame/Client/Ui/TitleScreen/Inventory.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_81) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.o -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.o -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Inventory.c
 
 CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.i"
@@ -1206,11 +1206,11 @@ CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/TitleScreen/Inventory.c -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.obj: /workspaces/TestNewGame/Client/Ui/TitleScreen/LevelBar.c
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_82) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.obj -c /workspaces/TestNewGame/Client/Ui/TitleScreen/LevelBar.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.o: /workspaces/TestNewGame/Client/Ui/TitleScreen/LevelBar.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_82) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.o -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.o -c /workspaces/TestNewGame/Client/Ui/TitleScreen/LevelBar.c
 
 CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.i"
@@ -1220,11 +1220,11 @@ CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/TitleScreen/LevelBar.c -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.obj: /workspaces/TestNewGame/Client/Ui/TitleScreen/MobGallery.c
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_83) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.obj -c /workspaces/TestNewGame/Client/Ui/TitleScreen/MobGallery.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.o: /workspaces/TestNewGame/Client/Ui/TitleScreen/MobGallery.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_83) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.o -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.o -c /workspaces/TestNewGame/Client/Ui/TitleScreen/MobGallery.c
 
 CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.i"
@@ -1234,11 +1234,11 @@ CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/TitleScreen/MobGallery.c -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.obj: /workspaces/TestNewGame/Client/Ui/TitleScreen/Settings.c
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_84) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.obj -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Settings.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.o: /workspaces/TestNewGame/Client/Ui/TitleScreen/Settings.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_84) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.o -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.o -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Settings.c
 
 CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.i"
@@ -1248,11 +1248,11 @@ CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/TitleScreen/Settings.c -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.obj: /workspaces/TestNewGame/Client/Ui/TitleScreen/Squad.c
-CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_85) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.obj -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Squad.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.o: /workspaces/TestNewGame/Client/Ui/TitleScreen/Squad.c
+CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_85) "Building C object CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.o -MF CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.o -c /workspaces/TestNewGame/Client/Ui/TitleScreen/Squad.c
 
 CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.i"
@@ -1262,11 +1262,11 @@ CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/TitleScreen/Squad.c -o CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/Slider.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/Slider.c.obj: /workspaces/TestNewGame/Client/Ui/Slider.c
-CMakeFiles/rrolf-client.dir/Ui/Slider.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_86) "Building C object CMakeFiles/rrolf-client.dir/Ui/Slider.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Slider.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/Slider.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/Slider.c.obj -c /workspaces/TestNewGame/Client/Ui/Slider.c
+CMakeFiles/rrolf-client.dir/Ui/Slider.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/Slider.c.o: /workspaces/TestNewGame/Client/Ui/Slider.c
+CMakeFiles/rrolf-client.dir/Ui/Slider.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_86) "Building C object CMakeFiles/rrolf-client.dir/Ui/Slider.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Slider.c.o -MF CMakeFiles/rrolf-client.dir/Ui/Slider.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/Slider.c.o -c /workspaces/TestNewGame/Client/Ui/Slider.c
 
 CMakeFiles/rrolf-client.dir/Ui/Slider.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/Slider.c.i"
@@ -1276,11 +1276,11 @@ CMakeFiles/rrolf-client.dir/Ui/Slider.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/Slider.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/Slider.c -o CMakeFiles/rrolf-client.dir/Ui/Slider.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/Text.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/Text.c.obj: /workspaces/TestNewGame/Client/Ui/Text.c
-CMakeFiles/rrolf-client.dir/Ui/Text.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_87) "Building C object CMakeFiles/rrolf-client.dir/Ui/Text.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Text.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/Text.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/Text.c.obj -c /workspaces/TestNewGame/Client/Ui/Text.c
+CMakeFiles/rrolf-client.dir/Ui/Text.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/Text.c.o: /workspaces/TestNewGame/Client/Ui/Text.c
+CMakeFiles/rrolf-client.dir/Ui/Text.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_87) "Building C object CMakeFiles/rrolf-client.dir/Ui/Text.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Text.c.o -MF CMakeFiles/rrolf-client.dir/Ui/Text.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/Text.c.o -c /workspaces/TestNewGame/Client/Ui/Text.c
 
 CMakeFiles/rrolf-client.dir/Ui/Text.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/Text.c.i"
@@ -1290,11 +1290,11 @@ CMakeFiles/rrolf-client.dir/Ui/Text.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/Text.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/Text.c -o CMakeFiles/rrolf-client.dir/Ui/Text.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/TextInput.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/TextInput.c.obj: /workspaces/TestNewGame/Client/Ui/TextInput.c
-CMakeFiles/rrolf-client.dir/Ui/TextInput.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_88) "Building C object CMakeFiles/rrolf-client.dir/Ui/TextInput.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TextInput.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/TextInput.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/TextInput.c.obj -c /workspaces/TestNewGame/Client/Ui/TextInput.c
+CMakeFiles/rrolf-client.dir/Ui/TextInput.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/TextInput.c.o: /workspaces/TestNewGame/Client/Ui/TextInput.c
+CMakeFiles/rrolf-client.dir/Ui/TextInput.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_88) "Building C object CMakeFiles/rrolf-client.dir/Ui/TextInput.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/TextInput.c.o -MF CMakeFiles/rrolf-client.dir/Ui/TextInput.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/TextInput.c.o -c /workspaces/TestNewGame/Client/Ui/TextInput.c
 
 CMakeFiles/rrolf-client.dir/Ui/TextInput.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/TextInput.c.i"
@@ -1304,11 +1304,11 @@ CMakeFiles/rrolf-client.dir/Ui/TextInput.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/TextInput.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/TextInput.c -o CMakeFiles/rrolf-client.dir/Ui/TextInput.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.obj: /workspaces/TestNewGame/Client/Ui/ToggleBox.c
-CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_89) "Building C object CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.obj -c /workspaces/TestNewGame/Client/Ui/ToggleBox.c
+CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.o: /workspaces/TestNewGame/Client/Ui/ToggleBox.c
+CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_89) "Building C object CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.o -MF CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.o -c /workspaces/TestNewGame/Client/Ui/ToggleBox.c
 
 CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.i"
@@ -1318,11 +1318,11 @@ CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/ToggleBox.c -o CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.obj: /workspaces/TestNewGame/Client/Ui/Tooltip/Petal.c
-CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_90) "Building C object CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.obj -c /workspaces/TestNewGame/Client/Ui/Tooltip/Petal.c
+CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.o: /workspaces/TestNewGame/Client/Ui/Tooltip/Petal.c
+CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_90) "Building C object CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.o -MF CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.o -c /workspaces/TestNewGame/Client/Ui/Tooltip/Petal.c
 
 CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.i"
@@ -1332,11 +1332,11 @@ CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/Tooltip/Petal.c -o CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.obj: /workspaces/TestNewGame/Client/Ui/Tooltip/Mob.c
-CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_91) "Building C object CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.obj -c /workspaces/TestNewGame/Client/Ui/Tooltip/Mob.c
+CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.o: /workspaces/TestNewGame/Client/Ui/Tooltip/Mob.c
+CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_91) "Building C object CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.o -MF CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.o -c /workspaces/TestNewGame/Client/Ui/Tooltip/Mob.c
 
 CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.i"
@@ -1346,11 +1346,11 @@ CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/Tooltip/Mob.c -o CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.s
 
-CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.obj: /workspaces/TestNewGame/Client/Ui/Tooltip/Squad.c
-CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_92) "Building C object CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.obj -MF CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.obj.d -o CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.obj -c /workspaces/TestNewGame/Client/Ui/Tooltip/Squad.c
+CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.o: /workspaces/TestNewGame/Client/Ui/Tooltip/Squad.c
+CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_92) "Building C object CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.o -MF CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.o.d -o CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.o -c /workspaces/TestNewGame/Client/Ui/Tooltip/Squad.c
 
 CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.i"
@@ -1360,11 +1360,11 @@ CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Ui/Tooltip/Squad.c -o CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.s
 
-CMakeFiles/rrolf-client.dir/Game.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Game.c.obj: /workspaces/TestNewGame/Client/Game.c
-CMakeFiles/rrolf-client.dir/Game.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_93) "Building C object CMakeFiles/rrolf-client.dir/Game.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Game.c.obj -MF CMakeFiles/rrolf-client.dir/Game.c.obj.d -o CMakeFiles/rrolf-client.dir/Game.c.obj -c /workspaces/TestNewGame/Client/Game.c
+CMakeFiles/rrolf-client.dir/Game.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Game.c.o: /workspaces/TestNewGame/Client/Game.c
+CMakeFiles/rrolf-client.dir/Game.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_93) "Building C object CMakeFiles/rrolf-client.dir/Game.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Game.c.o -MF CMakeFiles/rrolf-client.dir/Game.c.o.d -o CMakeFiles/rrolf-client.dir/Game.c.o -c /workspaces/TestNewGame/Client/Game.c
 
 CMakeFiles/rrolf-client.dir/Game.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Game.c.i"
@@ -1374,11 +1374,11 @@ CMakeFiles/rrolf-client.dir/Game.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Game.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Game.c -o CMakeFiles/rrolf-client.dir/Game.c.s
 
-CMakeFiles/rrolf-client.dir/InputData.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/InputData.c.obj: /workspaces/TestNewGame/Client/InputData.c
-CMakeFiles/rrolf-client.dir/InputData.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_94) "Building C object CMakeFiles/rrolf-client.dir/InputData.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/InputData.c.obj -MF CMakeFiles/rrolf-client.dir/InputData.c.obj.d -o CMakeFiles/rrolf-client.dir/InputData.c.obj -c /workspaces/TestNewGame/Client/InputData.c
+CMakeFiles/rrolf-client.dir/InputData.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/InputData.c.o: /workspaces/TestNewGame/Client/InputData.c
+CMakeFiles/rrolf-client.dir/InputData.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_94) "Building C object CMakeFiles/rrolf-client.dir/InputData.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/InputData.c.o -MF CMakeFiles/rrolf-client.dir/InputData.c.o.d -o CMakeFiles/rrolf-client.dir/InputData.c.o -c /workspaces/TestNewGame/Client/InputData.c
 
 CMakeFiles/rrolf-client.dir/InputData.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/InputData.c.i"
@@ -1388,11 +1388,11 @@ CMakeFiles/rrolf-client.dir/InputData.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/InputData.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/InputData.c -o CMakeFiles/rrolf-client.dir/InputData.c.s
 
-CMakeFiles/rrolf-client.dir/Main.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Main.c.obj: /workspaces/TestNewGame/Client/Main.c
-CMakeFiles/rrolf-client.dir/Main.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_95) "Building C object CMakeFiles/rrolf-client.dir/Main.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Main.c.obj -MF CMakeFiles/rrolf-client.dir/Main.c.obj.d -o CMakeFiles/rrolf-client.dir/Main.c.obj -c /workspaces/TestNewGame/Client/Main.c
+CMakeFiles/rrolf-client.dir/Main.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Main.c.o: /workspaces/TestNewGame/Client/Main.c
+CMakeFiles/rrolf-client.dir/Main.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_95) "Building C object CMakeFiles/rrolf-client.dir/Main.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Main.c.o -MF CMakeFiles/rrolf-client.dir/Main.c.o.d -o CMakeFiles/rrolf-client.dir/Main.c.o -c /workspaces/TestNewGame/Client/Main.c
 
 CMakeFiles/rrolf-client.dir/Main.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Main.c.i"
@@ -1402,11 +1402,11 @@ CMakeFiles/rrolf-client.dir/Main.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Main.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Main.c -o CMakeFiles/rrolf-client.dir/Main.c.s
 
-CMakeFiles/rrolf-client.dir/Mobile.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Mobile.c.obj: /workspaces/TestNewGame/Client/Mobile.c
-CMakeFiles/rrolf-client.dir/Mobile.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_96) "Building C object CMakeFiles/rrolf-client.dir/Mobile.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Mobile.c.obj -MF CMakeFiles/rrolf-client.dir/Mobile.c.obj.d -o CMakeFiles/rrolf-client.dir/Mobile.c.obj -c /workspaces/TestNewGame/Client/Mobile.c
+CMakeFiles/rrolf-client.dir/Mobile.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Mobile.c.o: /workspaces/TestNewGame/Client/Mobile.c
+CMakeFiles/rrolf-client.dir/Mobile.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_96) "Building C object CMakeFiles/rrolf-client.dir/Mobile.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Mobile.c.o -MF CMakeFiles/rrolf-client.dir/Mobile.c.o.d -o CMakeFiles/rrolf-client.dir/Mobile.c.o -c /workspaces/TestNewGame/Client/Mobile.c
 
 CMakeFiles/rrolf-client.dir/Mobile.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Mobile.c.i"
@@ -1416,11 +1416,11 @@ CMakeFiles/rrolf-client.dir/Mobile.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Mobile.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Mobile.c -o CMakeFiles/rrolf-client.dir/Mobile.c.s
 
-CMakeFiles/rrolf-client.dir/Oauth2.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Oauth2.c.obj: /workspaces/TestNewGame/Client/Oauth2.c
-CMakeFiles/rrolf-client.dir/Oauth2.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_97) "Building C object CMakeFiles/rrolf-client.dir/Oauth2.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Oauth2.c.obj -MF CMakeFiles/rrolf-client.dir/Oauth2.c.obj.d -o CMakeFiles/rrolf-client.dir/Oauth2.c.obj -c /workspaces/TestNewGame/Client/Oauth2.c
+CMakeFiles/rrolf-client.dir/Oauth2.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Oauth2.c.o: /workspaces/TestNewGame/Client/Oauth2.c
+CMakeFiles/rrolf-client.dir/Oauth2.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_97) "Building C object CMakeFiles/rrolf-client.dir/Oauth2.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Oauth2.c.o -MF CMakeFiles/rrolf-client.dir/Oauth2.c.o.d -o CMakeFiles/rrolf-client.dir/Oauth2.c.o -c /workspaces/TestNewGame/Client/Oauth2.c
 
 CMakeFiles/rrolf-client.dir/Oauth2.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Oauth2.c.i"
@@ -1430,11 +1430,11 @@ CMakeFiles/rrolf-client.dir/Oauth2.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Oauth2.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Oauth2.c -o CMakeFiles/rrolf-client.dir/Oauth2.c.s
 
-CMakeFiles/rrolf-client.dir/Simulation.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Simulation.c.obj: /workspaces/TestNewGame/Client/Simulation.c
-CMakeFiles/rrolf-client.dir/Simulation.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_98) "Building C object CMakeFiles/rrolf-client.dir/Simulation.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Simulation.c.obj -MF CMakeFiles/rrolf-client.dir/Simulation.c.obj.d -o CMakeFiles/rrolf-client.dir/Simulation.c.obj -c /workspaces/TestNewGame/Client/Simulation.c
+CMakeFiles/rrolf-client.dir/Simulation.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Simulation.c.o: /workspaces/TestNewGame/Client/Simulation.c
+CMakeFiles/rrolf-client.dir/Simulation.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_98) "Building C object CMakeFiles/rrolf-client.dir/Simulation.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Simulation.c.o -MF CMakeFiles/rrolf-client.dir/Simulation.c.o.d -o CMakeFiles/rrolf-client.dir/Simulation.c.o -c /workspaces/TestNewGame/Client/Simulation.c
 
 CMakeFiles/rrolf-client.dir/Simulation.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Simulation.c.i"
@@ -1444,11 +1444,11 @@ CMakeFiles/rrolf-client.dir/Simulation.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Simulation.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Simulation.c -o CMakeFiles/rrolf-client.dir/Simulation.c.s
 
-CMakeFiles/rrolf-client.dir/Socket.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Socket.c.obj: /workspaces/TestNewGame/Client/Socket.c
-CMakeFiles/rrolf-client.dir/Socket.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_99) "Building C object CMakeFiles/rrolf-client.dir/Socket.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Socket.c.obj -MF CMakeFiles/rrolf-client.dir/Socket.c.obj.d -o CMakeFiles/rrolf-client.dir/Socket.c.obj -c /workspaces/TestNewGame/Client/Socket.c
+CMakeFiles/rrolf-client.dir/Socket.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Socket.c.o: /workspaces/TestNewGame/Client/Socket.c
+CMakeFiles/rrolf-client.dir/Socket.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_99) "Building C object CMakeFiles/rrolf-client.dir/Socket.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Socket.c.o -MF CMakeFiles/rrolf-client.dir/Socket.c.o.d -o CMakeFiles/rrolf-client.dir/Socket.c.o -c /workspaces/TestNewGame/Client/Socket.c
 
 CMakeFiles/rrolf-client.dir/Socket.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Socket.c.i"
@@ -1458,11 +1458,11 @@ CMakeFiles/rrolf-client.dir/Socket.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/Socket.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Client/Socket.c -o CMakeFiles/rrolf-client.dir/Socket.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.obj: /workspaces/TestNewGame/Shared/Api.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_100) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.obj -c /workspaces/TestNewGame/Shared/Api.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.o: /workspaces/TestNewGame/Shared/Api.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_100) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.o -c /workspaces/TestNewGame/Shared/Api.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.i"
@@ -1472,11 +1472,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Api.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.obj: /workspaces/TestNewGame/Shared/Binary.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_101) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.obj -c /workspaces/TestNewGame/Shared/Binary.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.o: /workspaces/TestNewGame/Shared/Binary.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_101) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.o -c /workspaces/TestNewGame/Shared/Binary.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.i"
@@ -1486,11 +1486,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.s: cmake_forc
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Binary.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.obj: /workspaces/TestNewGame/Shared/Component/Ai.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_102) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.obj -c /workspaces/TestNewGame/Shared/Component/Ai.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.o: /workspaces/TestNewGame/Shared/Component/Ai.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_102) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.o -c /workspaces/TestNewGame/Shared/Component/Ai.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.i"
@@ -1500,11 +1500,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.s: cmak
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Component/Ai.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.obj: /workspaces/TestNewGame/Shared/Component/Arena.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_103) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.obj -c /workspaces/TestNewGame/Shared/Component/Arena.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.o: /workspaces/TestNewGame/Shared/Component/Arena.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_103) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.o -c /workspaces/TestNewGame/Shared/Component/Arena.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.i"
@@ -1514,11 +1514,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.s: c
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Component/Arena.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.obj: /workspaces/TestNewGame/Shared/Component/Centipede.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_104) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.obj -c /workspaces/TestNewGame/Shared/Component/Centipede.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.o: /workspaces/TestNewGame/Shared/Component/Centipede.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_104) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.o -c /workspaces/TestNewGame/Shared/Component/Centipede.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.i"
@@ -1528,11 +1528,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Component/Centipede.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.obj: /workspaces/TestNewGame/Shared/Component/Drop.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_105) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.obj -c /workspaces/TestNewGame/Shared/Component/Drop.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.o: /workspaces/TestNewGame/Shared/Component/Drop.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_105) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.o -c /workspaces/TestNewGame/Shared/Component/Drop.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.i"
@@ -1542,11 +1542,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.s: cm
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Component/Drop.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.obj: /workspaces/TestNewGame/Shared/Component/Flower.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_106) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.obj -c /workspaces/TestNewGame/Shared/Component/Flower.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.o: /workspaces/TestNewGame/Shared/Component/Flower.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_106) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.o -c /workspaces/TestNewGame/Shared/Component/Flower.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.i"
@@ -1556,11 +1556,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.s: 
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Component/Flower.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.obj: /workspaces/TestNewGame/Shared/Component/Health.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_107) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.obj -c /workspaces/TestNewGame/Shared/Component/Health.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.o: /workspaces/TestNewGame/Shared/Component/Health.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_107) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.o -c /workspaces/TestNewGame/Shared/Component/Health.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.i"
@@ -1570,11 +1570,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.s: 
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Component/Health.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.obj: /workspaces/TestNewGame/Shared/Component/Mob.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_108) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.obj -c /workspaces/TestNewGame/Shared/Component/Mob.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.o: /workspaces/TestNewGame/Shared/Component/Mob.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_108) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.o -c /workspaces/TestNewGame/Shared/Component/Mob.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.i"
@@ -1584,11 +1584,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.s: cma
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Component/Mob.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.obj: /workspaces/TestNewGame/Shared/Component/Nest.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_109) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.obj -c /workspaces/TestNewGame/Shared/Component/Nest.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.o: /workspaces/TestNewGame/Shared/Component/Nest.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_109) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.o -c /workspaces/TestNewGame/Shared/Component/Nest.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.i"
@@ -1598,11 +1598,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.s: cm
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Component/Nest.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.obj: /workspaces/TestNewGame/Shared/Component/Petal.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_110) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.obj -c /workspaces/TestNewGame/Shared/Component/Petal.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.o: /workspaces/TestNewGame/Shared/Component/Petal.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_110) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.o -c /workspaces/TestNewGame/Shared/Component/Petal.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.i"
@@ -1612,11 +1612,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.s: c
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Component/Petal.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.obj: /workspaces/TestNewGame/Shared/Component/Physical.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_111) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.obj -c /workspaces/TestNewGame/Shared/Component/Physical.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.o: /workspaces/TestNewGame/Shared/Component/Physical.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_111) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.o -c /workspaces/TestNewGame/Shared/Component/Physical.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.i"
@@ -1626,11 +1626,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.s
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Component/Physical.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.obj: /workspaces/TestNewGame/Shared/Component/PlayerInfo.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_112) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.obj -c /workspaces/TestNewGame/Shared/Component/PlayerInfo.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.o: /workspaces/TestNewGame/Shared/Component/PlayerInfo.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_112) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.o -c /workspaces/TestNewGame/Shared/Component/PlayerInfo.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.i"
@@ -1640,11 +1640,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Component/PlayerInfo.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.obj: /workspaces/TestNewGame/Shared/Component/Relations.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_113) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.obj -c /workspaces/TestNewGame/Shared/Component/Relations.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.o: /workspaces/TestNewGame/Shared/Component/Relations.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_113) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.o -c /workspaces/TestNewGame/Shared/Component/Relations.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.i"
@@ -1654,11 +1654,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Component/Relations.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.obj: /workspaces/TestNewGame/Shared/Component/Web.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_114) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.obj -c /workspaces/TestNewGame/Shared/Component/Web.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.o: /workspaces/TestNewGame/Shared/Component/Web.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_114) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.o -c /workspaces/TestNewGame/Shared/Component/Web.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.i"
@@ -1668,11 +1668,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.s: cma
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Component/Web.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.obj: /workspaces/TestNewGame/Shared/Bitset.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_115) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.obj -c /workspaces/TestNewGame/Shared/Bitset.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.o: /workspaces/TestNewGame/Shared/Bitset.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_115) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.o -c /workspaces/TestNewGame/Shared/Bitset.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.i"
@@ -1682,11 +1682,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.s: cmake_forc
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Bitset.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.obj: /workspaces/TestNewGame/Shared/Crypto.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_116) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.obj -c /workspaces/TestNewGame/Shared/Crypto.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.o: /workspaces/TestNewGame/Shared/Crypto.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_116) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.o -c /workspaces/TestNewGame/Shared/Crypto.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.i"
@@ -1696,11 +1696,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.s: cmake_forc
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Crypto.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.obj: /workspaces/TestNewGame/Shared/pb.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_117) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.obj -c /workspaces/TestNewGame/Shared/pb.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.o: /workspaces/TestNewGame/Shared/pb.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_117) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.o -c /workspaces/TestNewGame/Shared/pb.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.i"
@@ -1710,11 +1710,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/pb.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.obj: /workspaces/TestNewGame/Shared/SimulationCommon.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_118) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.obj -c /workspaces/TestNewGame/Shared/SimulationCommon.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.o: /workspaces/TestNewGame/Shared/SimulationCommon.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_118) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.o -c /workspaces/TestNewGame/Shared/SimulationCommon.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.i"
@@ -1724,11 +1724,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.s: 
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/SimulationCommon.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.obj: /workspaces/TestNewGame/Shared/StaticData.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_119) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.obj -c /workspaces/TestNewGame/Shared/StaticData.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.o: /workspaces/TestNewGame/Shared/StaticData.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_119) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.o -c /workspaces/TestNewGame/Shared/StaticData.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.i"
@@ -1738,11 +1738,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.s: cmake_
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/StaticData.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.obj: /workspaces/TestNewGame/Shared/Utilities.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_120) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.obj -c /workspaces/TestNewGame/Shared/Utilities.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.o: /workspaces/TestNewGame/Shared/Utilities.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_120) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.o -c /workspaces/TestNewGame/Shared/Utilities.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.i"
@@ -1752,11 +1752,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.s: cmake_f
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Utilities.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.s
 
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.obj: /workspaces/TestNewGame/Shared/Vector.c
-CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_121) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.obj -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.obj.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.obj -c /workspaces/TestNewGame/Shared/Vector.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.o: /workspaces/TestNewGame/Shared/Vector.c
+CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_121) "Building C object CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.o -MF CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.o.d -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.o -c /workspaces/TestNewGame/Shared/Vector.c
 
 CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.i"
@@ -1766,11 +1766,11 @@ CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.s: cmake_forc
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.s"
 	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /workspaces/TestNewGame/Shared/Vector.c -o CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.s
 
-CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.obj: CMakeFiles/rrolf-client.dir/flags.make
-CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.obj: /workspaces/TestNewGame/Client/Renderer/Wasm.c
-CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.obj: CMakeFiles/rrolf-client.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_122) "Building C object CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.obj"
-	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.obj -MF CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.obj.d -o CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.obj -c /workspaces/TestNewGame/Client/Renderer/Wasm.c
+CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.o: CMakeFiles/rrolf-client.dir/flags.make
+CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.o: /workspaces/TestNewGame/Client/Renderer/Wasm.c
+CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.o: CMakeFiles/rrolf-client.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_122) "Building C object CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.o"
+	emcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.o -MF CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.o.d -o CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.o -c /workspaces/TestNewGame/Client/Renderer/Wasm.c
 
 CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.i"
@@ -1782,254 +1782,254 @@ CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.s: cmake_force
 
 # Object files for target rrolf-client
 rrolf__client_OBJECTS = \
-"CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/Init.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.obj" \
-"CMakeFiles/rrolf-client.dir/Assets/RenderText.c.obj" \
-"CMakeFiles/rrolf-client.dir/DOM.c.obj" \
-"CMakeFiles/rrolf-client.dir/Particle.c.obj" \
-"CMakeFiles/rrolf-client.dir/Renderer/Common.c.obj" \
-"CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.obj" \
-"CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.obj" \
-"CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.obj" \
-"CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.obj" \
-"CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.obj" \
-"CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.obj" \
-"CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.obj" \
-"CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.obj" \
-"CMakeFiles/rrolf-client.dir/Storage.c.obj" \
-"CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.obj" \
-"CMakeFiles/rrolf-client.dir/System/Interpolation.c.obj" \
-"CMakeFiles/rrolf-client.dir/System/ParticleRender.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/Button.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/Container.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/Element.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/Engine.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/Slider.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/Text.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/TextInput.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.obj" \
-"CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.obj" \
-"CMakeFiles/rrolf-client.dir/Game.c.obj" \
-"CMakeFiles/rrolf-client.dir/InputData.c.obj" \
-"CMakeFiles/rrolf-client.dir/Main.c.obj" \
-"CMakeFiles/rrolf-client.dir/Mobile.c.obj" \
-"CMakeFiles/rrolf-client.dir/Oauth2.c.obj" \
-"CMakeFiles/rrolf-client.dir/Simulation.c.obj" \
-"CMakeFiles/rrolf-client.dir/Socket.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.obj" \
-"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.obj" \
-"CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.obj"
+"CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/Init.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.o" \
+"CMakeFiles/rrolf-client.dir/Assets/RenderText.c.o" \
+"CMakeFiles/rrolf-client.dir/DOM.c.o" \
+"CMakeFiles/rrolf-client.dir/Particle.c.o" \
+"CMakeFiles/rrolf-client.dir/Renderer/Common.c.o" \
+"CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.o" \
+"CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.o" \
+"CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.o" \
+"CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.o" \
+"CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.o" \
+"CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.o" \
+"CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.o" \
+"CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.o" \
+"CMakeFiles/rrolf-client.dir/Storage.c.o" \
+"CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.o" \
+"CMakeFiles/rrolf-client.dir/System/Interpolation.c.o" \
+"CMakeFiles/rrolf-client.dir/System/ParticleRender.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/Button.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/Container.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/Element.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/Engine.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/Slider.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/Text.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/TextInput.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.o" \
+"CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.o" \
+"CMakeFiles/rrolf-client.dir/Game.c.o" \
+"CMakeFiles/rrolf-client.dir/InputData.c.o" \
+"CMakeFiles/rrolf-client.dir/Main.c.o" \
+"CMakeFiles/rrolf-client.dir/Mobile.c.o" \
+"CMakeFiles/rrolf-client.dir/Oauth2.c.o" \
+"CMakeFiles/rrolf-client.dir/Simulation.c.o" \
+"CMakeFiles/rrolf-client.dir/Socket.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.o" \
+"CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.o" \
+"CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.o"
 
 # External object files for target rrolf-client
 rrolf__client_EXTERNAL_OBJECTS =
 
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Init.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/RenderText.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/DOM.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Particle.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/Common.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Storage.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/System/Interpolation.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/System/ParticleRender.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Button.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Container.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Element.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Engine.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Slider.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Text.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TextInput.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Game.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/InputData.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Main.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Mobile.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Oauth2.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Simulation.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Socket.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.obj
-rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.obj
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/Init.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Assets/RenderText.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/DOM.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Particle.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/Common.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Storage.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/System/Interpolation.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/System/ParticleRender.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Button.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Container.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Element.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Engine.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Slider.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Text.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/TextInput.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Game.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/InputData.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Main.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Mobile.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Oauth2.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Simulation.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Socket.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.o
+rrolf-client.js: CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.o
 rrolf-client.js: CMakeFiles/rrolf-client.dir/build.make
 rrolf-client.js: CMakeFiles/rrolf-client.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/workspaces/TestNewGame/Client/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_123) "Linking C executable rrolf-client.js"

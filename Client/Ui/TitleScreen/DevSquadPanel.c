@@ -598,8 +598,8 @@ static int parse_id_or_name(const char *s, uint8_t max_id,
     }
     for (i = 0; i < max_id; i++)
         if (str_ieq(names[i], s)) return i;
-    if (max_id == rr_rarity_id_max && str_ieq(s, "ae"))
-        return rr_rarity_id_absolute_eternity;
+    if (max_id == rr_rarity_id_max && str_ieq(s, "sv"))
+        return rr_rarity_id_supernova;
     return -1;
 }
 
@@ -987,7 +987,7 @@ static void dev_command_input_animate(struct rr_ui_element *this,
                 snprintf(label, 16, "%d", i);
                 if (plen == 0 || strncmp(label, partial, plen) == 0 ||
                     str_nicmp(RR_RARITY_NAMES[i], partial, plen) == 0 ||
-                    (i == rr_rarity_id_absolute_eternity && (str_nicmp("ae", partial, plen) == 0)))
+                    (i == rr_rarity_id_supernova && (str_nicmp("sv", partial, plen) == 0)))
                 {
                     uint8_t idx = cmd_state.suggestion_count;
                     snprintf(cmd_state.suggestions[idx], 64, "%d (%s)", i, RR_RARITY_NAMES[i]);
@@ -1045,7 +1045,7 @@ static void dev_command_input_animate(struct rr_ui_element *this,
                 snprintf(label, 16, "%d", i);
                 if (plen == 0 || strncmp(label, partial, plen) == 0 ||
                     str_nicmp(RR_RARITY_NAMES[i], partial, plen) == 0 ||
-                    (i == rr_rarity_id_absolute_eternity && (str_nicmp("ae", partial, plen) == 0)))
+                    (i == rr_rarity_id_supernova && (str_nicmp("sv", partial, plen) == 0)))
                 {
                     uint8_t idx = cmd_state.suggestion_count;
                     snprintf(cmd_state.suggestions[idx], 64, "%d (%s)", i, RR_RARITY_NAMES[i]);

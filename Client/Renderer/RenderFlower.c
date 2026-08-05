@@ -32,9 +32,12 @@ void rr_component_flower_render(EntityIdx entity, struct rr_game *game,
     struct rr_component_flower *flower =
         rr_simulation_get_flower(simulation, entity);
     struct rr_renderer_context_state state;
-    rr_renderer_add_color_filter(
-        renderer, 0xffff0000,
-        0.5 * rr_simulation_get_health(simulation, entity)->damage_animation);
+    if (!game->cache.hide_damage)
+    {
+        rr_renderer_add_color_filter(
+            renderer, 0xffff0000,
+            0.5 * rr_simulation_get_health(simulation, entity)->damage_animation);
+    }
     rr_renderer_set_global_alpha(renderer, (1 - physical->deletion_animation) *
                                                renderer->state.global_alpha);
     rr_renderer_scale(renderer, 1 + physical->deletion_animation * 0.5);

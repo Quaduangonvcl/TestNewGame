@@ -30,23 +30,6 @@ void rr_component_drop_render(EntityIdx entity, struct rr_game *game,
     struct rr_component_physical *physical =
         rr_simulation_get_physical(simulation, entity);
     struct rr_component_drop *drop = rr_simulation_get_drop(simulation, entity);
-    if (game->cache.low_performance_mode)
-    {
-        uint8_t min_rarity = game->significant_rarity >= 2 ?
-                                 game->significant_rarity - 2 : 0;
-        if (drop->id == rr_petal_id_bone || drop->id == rr_petal_id_lightning ||
-            drop->id == rr_petal_id_third_eye || drop->id == rr_petal_id_nest ||
-            drop->id == rr_petal_id_meat)
-            min_rarity = game->significant_rarity >= 3 ?
-                             game->significant_rarity - 3 : 0;
-        if (drop->id == rr_petal_id_seed || drop->id == rr_petal_id_peas ||
-            drop->id == rr_petal_id_magnet || drop->id == rr_petal_id_uranium ||
-            drop->id == rr_petal_id_fireball || drop->id == rr_petal_id_basic ||
-            drop->id == rr_petal_id_meteor)
-            min_rarity = 0;
-        if (drop->rarity < min_rarity)
-            return;
-    }
     if (physical->deletion_type == 2)
     {
         struct rr_component_player_info *player_info = game->player_info;

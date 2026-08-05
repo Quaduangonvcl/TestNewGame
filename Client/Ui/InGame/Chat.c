@@ -66,10 +66,10 @@ static void compute_chat_suggestions(struct rr_game *game, int cursor_pos)
     game->chat.selected_suggestion = 0;
     memset(game->chat.suggestion_has_id, 0, CHAT_MAX_SUGGESTIONS);
     char *text = game->chat.sending;
-    if (text[0] != '/' || strlen(text) < 2) return;
+    if (text[0] != '/') return;
 
     int text_len = strlen(text);
-    if (cursor_pos < 0 || cursor_pos > text_len)
+    if (cursor_pos < 1 || cursor_pos > text_len)
         cursor_pos = text_len;
 
     char *active_end = text + cursor_pos;
@@ -81,6 +81,7 @@ static void compute_chat_suggestions(struct rr_game *game, int cursor_pos)
     if (spaces == 0)
     {
         int len = active_end - (text + 1);
+        if (len < 0) len = 0;
         if (len > 31) len = 31;
         strncpy(cmd, text + 1, len);
         cmd[len] = 0;
@@ -92,6 +93,7 @@ static void compute_chat_suggestions(struct rr_game *game, int cursor_pos)
         if (space == NULL || space >= active_end)
         {
             len = active_end - (text + 1);
+            if (len < 0) len = 0;
         }
         else
         {
@@ -159,10 +161,15 @@ static void compute_chat_suggestions(struct rr_game *game, int cursor_pos)
                 snprintf(label, 16, "%d", i);
                 if (plen == 0 || strncmp(label, partial, plen) == 0 ||
                     str_nicmp(RR_RARITY_NAMES[i], partial, plen) == 0 ||
-                    (i == rr_rarity_id_absolute_eternity && str_nicmp("ae", partial, plen) == 0))
+                    (i == rr_rarity_id_supernova && str_nicmp("sv", partial, plen) == 0))
                 {
                     uint8_t idx = game->chat.suggestion_count;
-                    snprintf(game->chat.suggestions[idx], 64, "%d (%s)", i, RR_RARITY_NAMES[i]);
+                    // FIX: doi "%d (%s)" (id truoc) thanh "%s (%d)" (ten
+                    // truoc), dong bo voi petal/mob ben tren. insert_chat_suggestion
+                    // luon lay phan chu TRUOC dau '(' de chen vao chat, nen
+                    // doi thu tu nay se khien click gui ten rarity (vd
+                    // "Legendary") thay vi so id (vd "3").
+                    snprintf(game->chat.suggestions[idx], 64, "%s (%d)", RR_RARITY_NAMES[i], i);
                     game->chat.suggestion_has_id[idx] = 1;
                     game->chat.suggestion_ids[idx] = i;
                     game->chat.suggestion_count++;
@@ -210,10 +217,12 @@ static void compute_chat_suggestions(struct rr_game *game, int cursor_pos)
                 snprintf(label, 16, "%d", i);
                 if (plen == 0 || strncmp(label, partial, plen) == 0 ||
                     str_nicmp(RR_RARITY_NAMES[i], partial, plen) == 0 ||
-                    (i == rr_rarity_id_absolute_eternity && str_nicmp("ae", partial, plen) == 0))
+                    (i == rr_rarity_id_supernova && str_nicmp("sv", partial, plen) == 0))
                 {
                     uint8_t idx = game->chat.suggestion_count;
-                    snprintf(game->chat.suggestions[idx], 64, "%d (%s)", i, RR_RARITY_NAMES[i]);
+                    // FIX: giong /give, doi sang "%s (%d)" de click chen
+                    // ten rarity thay vi so id.
+                    snprintf(game->chat.suggestions[idx], 64, "%s (%d)", RR_RARITY_NAMES[i], i);
                     game->chat.suggestion_has_id[idx] = 1;
                     game->chat.suggestion_ids[idx] = i;
                     game->chat.suggestion_count++;
@@ -405,6 +414,13 @@ static void insert_chat_suggestion(struct rr_game *game)
     else
         strncpy(insert_val, sug, 63);
 
+    // FIX: mot so goi y (vd dong ghi chu "(lists all commands)" cua /help)
+    // bat dau ngay bang dau '(' -> len o tren = 0 -> insert_val rong ->
+    // chen chuoi rong se xoa mat lenh dang go cua nguoi choi. Truong hop
+    // nay fallback ve dung nguyen ca chuoi goi y.
+    if (insert_val[0] == 0)
+        strncpy(insert_val, sug, 63);
+
     char new_text[128] = {0};
     char *text = game->chat.sending;
     char *space = strrchr(text, ' ');
@@ -422,9 +438,18 @@ static void insert_chat_suggestion(struct rr_game *game)
         strcat(new_text, insert_val);
         strcat(new_text, " ");
     }
-    strcpy(game->chat.sending, new_text);
-    rr_dom_set_text("_0x4523", new_text);
-    uint32_t new_cursor = strlen(new_text);
+    // FIX: game->chat.sending gioi han thuc su la 64 ky tu (xem
+    // rr_ui_text_input_init(200, 18, game->chat.sending, 64, ...) va
+    // proto_bug_write_string(&encoder, game->chat.sending, 64, "chat")
+    // khi gui len server), trong khi new_text la buffer 128 byte. strcpy
+    // khong kiem tra do dai -> neu chuoi ghep ra dai hon 63 ky tu se tran
+    // bo dem, de ghi de len cac field ke tiep trong struct game->chat
+    // (suggestions, history...) hoac lam crash client. Gioi han do dai
+    // truoc khi copy vao sending.
+    strncpy(game->chat.sending, new_text, 63);
+    game->chat.sending[63] = 0;
+    rr_dom_set_text("_0x4523", game->chat.sending);
+    uint32_t new_cursor = strlen(game->chat.sending);
     rr_dom_set_selection_start("_0x4523", new_cursor);
     rr_dom_focus("_0x4523");
 }
@@ -458,9 +483,33 @@ static void chat_bar_render(struct rr_ui_element *this, struct rr_game *game)
     float sx = this->abs_x - this->abs_width / 2;
     float sy = this->abs_y - this->abs_height / 2 - total_h - pad;
 
+    // Tinh vi tri chuot 1 lan truoc vong lap (dung chung cho highlight va
+    // click), thay vi tinh lai trong than vong lap nhu ban cu.
+    // FIX: ham nay ve truc tiep bang this->abs_x/abs_y/abs_width/abs_height
+    // ma KHONG goi rr_renderer_scale(renderer, renderer->scale) truoc do
+    // (khac chat_line_on_render co goi) -> chung to abs_x/abs_y da la toa
+    // do pixel TUYET DOI cuoi cung tren canvas roi. Ban cu lai chia them
+    // mouse_x/mouse_y cho renderer->scale truoc khi so sanh, dua chuot ve
+    // MOT HE DON VI KHAC voi abs_x/abs_y -> sai lech tang dan theo khoang
+    // cach toi goc toa do, dung nhu trieu chung "tro vao 1 o, no sang o
+    // khac ben duoi". Bo phep chia nay, dung thang toa do chuot goc.
+    float mx = game->input_data->mouse_x;
+    float my = game->input_data->mouse_y;
+
     for (uint8_t i = 0; i < game->chat.suggestion_count; i++)
     {
         float box_y = sy + i * row_h;
+        uint8_t hovered = mx >= sx && mx <= sx + this->abs_width &&
+                          my >= box_y && my <= box_y + row_h;
+
+        // FIX: ban cu chi doi mau theo selected_suggestion (dieu khien boi
+        // phim Tab/mui ten), ren-hover chuot khong lam gi ca nen di chuot
+        // qua khong thay doi mau. Gio hover toi dong nao thi cap nhat
+        // selected_suggestion NGAY truoc khi ve mau, nen dong dang hover se
+        // doi mau tuc thi, dung y ban muon.
+        if (hovered)
+            game->chat.selected_suggestion = i;
+
         uint32_t bg = (i == game->chat.selected_suggestion) ? 0x404040ff : 0xb3232323;
 
         rr_renderer_set_fill(renderer, bg);
@@ -476,16 +525,17 @@ static void chat_bar_render(struct rr_ui_element *this, struct rr_game *game)
         rr_renderer_fill_text(renderer, game->chat.suggestions[i],
             -this->abs_width / 2 + 4, -this->abs_height / 2 - total_h - pad + i * row_h + row_h / 2);
 
-        float mx = game->input_data->mouse_x / renderer->scale;
-        float my = game->input_data->mouse_y / renderer->scale;
-        if (mx >= sx && mx <= sx + this->abs_width &&
-            my >= box_y && my <= box_y + row_h)
+        if (hovered)
         {
             game->cursor = rr_game_cursor_pointer;
             if (game->input_data->mouse_buttons_up_this_tick & 1)
             {
-                game->chat.selected_suggestion = i;
                 insert_chat_suggestion(game);
+                // Reset + thoat ngay sau khi chen, tranh vong lap xu ly
+                // them cac dong con lai voi danh sach goi y da cu (giong
+                // nhanh phim Tab da lam).
+                game->chat.suggestion_count = 0;
+                return;
             }
         }
     }

@@ -112,13 +112,8 @@ enum rr_rarity_id
     rr_rarity_id_ancient,           // was rr_rarity_id_ultimate
     rr_rarity_id_eternal,
     rr_rarity_id_unique,
-    rr_rarity_id_hyper,
-    rr_rarity_id_galaxium,
     rr_rarity_id_celestial,
-    rr_rarity_id_void,
-    rr_rarity_id_singularity,
     rr_rarity_id_supernova,
-    rr_rarity_id_absolute_eternity,
     rr_rarity_id_max
 };
 
@@ -342,7 +337,7 @@ extern struct rr_maze_declaration RR_WAVE_MAZES[3];
 
 extern uint8_t RR_GLOBAL_BIOME;
 
-extern double RR_BASE_CRAFT_CHANCES[rr_rarity_id_max - 1];
+extern double RR_BASE_CRAFT_CHANCES[rr_rarity_id_eternal + 1];
 extern double RR_CRAFT_CHANCES[rr_rarity_id_max - 1];
 
 void rr_static_data_init();

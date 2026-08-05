@@ -129,13 +129,13 @@ rrolf-client/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/build
 .PHONY : rrolf-client/fast
 
-Assets/Init.obj: Assets/Init.c.obj
-.PHONY : Assets/Init.obj
+Assets/Init.o: Assets/Init.c.o
+.PHONY : Assets/Init.o
 
 # target to build an object file
-Assets/Init.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Init.c.obj
-.PHONY : Assets/Init.c.obj
+Assets/Init.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Init.c.o
+.PHONY : Assets/Init.c.o
 
 Assets/Init.i: Assets/Init.c.i
 .PHONY : Assets/Init.i
@@ -153,13 +153,13 @@ Assets/Init.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Init.c.s
 .PHONY : Assets/Init.c.s
 
-Assets/MapFeature/BeechTree.obj: Assets/MapFeature/BeechTree.c.obj
-.PHONY : Assets/MapFeature/BeechTree.obj
+Assets/MapFeature/BeechTree.o: Assets/MapFeature/BeechTree.c.o
+.PHONY : Assets/MapFeature/BeechTree.o
 
 # target to build an object file
-Assets/MapFeature/BeechTree.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.obj
-.PHONY : Assets/MapFeature/BeechTree.c.obj
+Assets/MapFeature/BeechTree.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.o
+.PHONY : Assets/MapFeature/BeechTree.c.o
 
 Assets/MapFeature/BeechTree.i: Assets/MapFeature/BeechTree.c.i
 .PHONY : Assets/MapFeature/BeechTree.i
@@ -177,13 +177,13 @@ Assets/MapFeature/BeechTree.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/BeechTree.c.s
 .PHONY : Assets/MapFeature/BeechTree.c.s
 
-Assets/MapFeature/Fern3.obj: Assets/MapFeature/Fern3.c.obj
-.PHONY : Assets/MapFeature/Fern3.obj
+Assets/MapFeature/Fern3.o: Assets/MapFeature/Fern3.c.o
+.PHONY : Assets/MapFeature/Fern3.o
 
 # target to build an object file
-Assets/MapFeature/Fern3.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.obj
-.PHONY : Assets/MapFeature/Fern3.c.obj
+Assets/MapFeature/Fern3.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.o
+.PHONY : Assets/MapFeature/Fern3.c.o
 
 Assets/MapFeature/Fern3.i: Assets/MapFeature/Fern3.c.i
 .PHONY : Assets/MapFeature/Fern3.i
@@ -201,13 +201,13 @@ Assets/MapFeature/Fern3.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/Fern3.c.s
 .PHONY : Assets/MapFeature/Fern3.c.s
 
-Assets/MapFeature/Moss.obj: Assets/MapFeature/Moss.c.obj
-.PHONY : Assets/MapFeature/Moss.obj
+Assets/MapFeature/Moss.o: Assets/MapFeature/Moss.c.o
+.PHONY : Assets/MapFeature/Moss.o
 
 # target to build an object file
-Assets/MapFeature/Moss.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.obj
-.PHONY : Assets/MapFeature/Moss.c.obj
+Assets/MapFeature/Moss.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.o
+.PHONY : Assets/MapFeature/Moss.c.o
 
 Assets/MapFeature/Moss.i: Assets/MapFeature/Moss.c.i
 .PHONY : Assets/MapFeature/Moss.i
@@ -225,13 +225,13 @@ Assets/MapFeature/Moss.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/Moss.c.s
 .PHONY : Assets/MapFeature/Moss.c.s
 
-Assets/MapFeature/PalmTree.obj: Assets/MapFeature/PalmTree.c.obj
-.PHONY : Assets/MapFeature/PalmTree.obj
+Assets/MapFeature/PalmTree.o: Assets/MapFeature/PalmTree.c.o
+.PHONY : Assets/MapFeature/PalmTree.o
 
 # target to build an object file
-Assets/MapFeature/PalmTree.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.obj
-.PHONY : Assets/MapFeature/PalmTree.c.obj
+Assets/MapFeature/PalmTree.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.o
+.PHONY : Assets/MapFeature/PalmTree.c.o
 
 Assets/MapFeature/PalmTree.i: Assets/MapFeature/PalmTree.c.i
 .PHONY : Assets/MapFeature/PalmTree.i
@@ -249,13 +249,13 @@ Assets/MapFeature/PalmTree.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/PalmTree.c.s
 .PHONY : Assets/MapFeature/PalmTree.c.s
 
-Assets/MapFeature/WaterLettuce.obj: Assets/MapFeature/WaterLettuce.c.obj
-.PHONY : Assets/MapFeature/WaterLettuce.obj
+Assets/MapFeature/WaterLettuce.o: Assets/MapFeature/WaterLettuce.c.o
+.PHONY : Assets/MapFeature/WaterLettuce.o
 
 # target to build an object file
-Assets/MapFeature/WaterLettuce.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.obj
-.PHONY : Assets/MapFeature/WaterLettuce.c.obj
+Assets/MapFeature/WaterLettuce.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.o
+.PHONY : Assets/MapFeature/WaterLettuce.c.o
 
 Assets/MapFeature/WaterLettuce.i: Assets/MapFeature/WaterLettuce.c.i
 .PHONY : Assets/MapFeature/WaterLettuce.i
@@ -273,13 +273,13 @@ Assets/MapFeature/WaterLettuce.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/MapFeature/WaterLettuce.c.s
 .PHONY : Assets/MapFeature/WaterLettuce.c.s
 
-Assets/Mob/Ankylosaurus.obj: Assets/Mob/Ankylosaurus.c.obj
-.PHONY : Assets/Mob/Ankylosaurus.obj
+Assets/Mob/Ankylosaurus.o: Assets/Mob/Ankylosaurus.c.o
+.PHONY : Assets/Mob/Ankylosaurus.o
 
 # target to build an object file
-Assets/Mob/Ankylosaurus.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.obj
-.PHONY : Assets/Mob/Ankylosaurus.c.obj
+Assets/Mob/Ankylosaurus.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.o
+.PHONY : Assets/Mob/Ankylosaurus.c.o
 
 Assets/Mob/Ankylosaurus.i: Assets/Mob/Ankylosaurus.c.i
 .PHONY : Assets/Mob/Ankylosaurus.i
@@ -297,13 +297,13 @@ Assets/Mob/Ankylosaurus.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Ankylosaurus.c.s
 .PHONY : Assets/Mob/Ankylosaurus.c.s
 
-Assets/Mob/Ant.obj: Assets/Mob/Ant.c.obj
-.PHONY : Assets/Mob/Ant.obj
+Assets/Mob/Ant.o: Assets/Mob/Ant.c.o
+.PHONY : Assets/Mob/Ant.o
 
 # target to build an object file
-Assets/Mob/Ant.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.obj
-.PHONY : Assets/Mob/Ant.c.obj
+Assets/Mob/Ant.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.o
+.PHONY : Assets/Mob/Ant.c.o
 
 Assets/Mob/Ant.i: Assets/Mob/Ant.c.i
 .PHONY : Assets/Mob/Ant.i
@@ -321,13 +321,13 @@ Assets/Mob/Ant.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Ant.c.s
 .PHONY : Assets/Mob/Ant.c.s
 
-Assets/Mob/Beehive.obj: Assets/Mob/Beehive.c.obj
-.PHONY : Assets/Mob/Beehive.obj
+Assets/Mob/Beehive.o: Assets/Mob/Beehive.c.o
+.PHONY : Assets/Mob/Beehive.o
 
 # target to build an object file
-Assets/Mob/Beehive.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.obj
-.PHONY : Assets/Mob/Beehive.c.obj
+Assets/Mob/Beehive.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.o
+.PHONY : Assets/Mob/Beehive.c.o
 
 Assets/Mob/Beehive.i: Assets/Mob/Beehive.c.i
 .PHONY : Assets/Mob/Beehive.i
@@ -345,13 +345,13 @@ Assets/Mob/Beehive.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Beehive.c.s
 .PHONY : Assets/Mob/Beehive.c.s
 
-Assets/Mob/Dakotaraptor.obj: Assets/Mob/Dakotaraptor.c.obj
-.PHONY : Assets/Mob/Dakotaraptor.obj
+Assets/Mob/Dakotaraptor.o: Assets/Mob/Dakotaraptor.c.o
+.PHONY : Assets/Mob/Dakotaraptor.o
 
 # target to build an object file
-Assets/Mob/Dakotaraptor.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.obj
-.PHONY : Assets/Mob/Dakotaraptor.c.obj
+Assets/Mob/Dakotaraptor.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.o
+.PHONY : Assets/Mob/Dakotaraptor.c.o
 
 Assets/Mob/Dakotaraptor.i: Assets/Mob/Dakotaraptor.c.i
 .PHONY : Assets/Mob/Dakotaraptor.i
@@ -369,13 +369,13 @@ Assets/Mob/Dakotaraptor.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Dakotaraptor.c.s
 .PHONY : Assets/Mob/Dakotaraptor.c.s
 
-Assets/Mob/Dragonfly.obj: Assets/Mob/Dragonfly.c.obj
-.PHONY : Assets/Mob/Dragonfly.obj
+Assets/Mob/Dragonfly.o: Assets/Mob/Dragonfly.c.o
+.PHONY : Assets/Mob/Dragonfly.o
 
 # target to build an object file
-Assets/Mob/Dragonfly.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.obj
-.PHONY : Assets/Mob/Dragonfly.c.obj
+Assets/Mob/Dragonfly.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.o
+.PHONY : Assets/Mob/Dragonfly.c.o
 
 Assets/Mob/Dragonfly.i: Assets/Mob/Dragonfly.c.i
 .PHONY : Assets/Mob/Dragonfly.i
@@ -393,13 +393,13 @@ Assets/Mob/Dragonfly.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Dragonfly.c.s
 .PHONY : Assets/Mob/Dragonfly.c.s
 
-Assets/Mob/Edmontosaurus.obj: Assets/Mob/Edmontosaurus.c.obj
-.PHONY : Assets/Mob/Edmontosaurus.obj
+Assets/Mob/Edmontosaurus.o: Assets/Mob/Edmontosaurus.c.o
+.PHONY : Assets/Mob/Edmontosaurus.o
 
 # target to build an object file
-Assets/Mob/Edmontosaurus.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.obj
-.PHONY : Assets/Mob/Edmontosaurus.c.obj
+Assets/Mob/Edmontosaurus.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.o
+.PHONY : Assets/Mob/Edmontosaurus.c.o
 
 Assets/Mob/Edmontosaurus.i: Assets/Mob/Edmontosaurus.c.i
 .PHONY : Assets/Mob/Edmontosaurus.i
@@ -417,13 +417,13 @@ Assets/Mob/Edmontosaurus.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Edmontosaurus.c.s
 .PHONY : Assets/Mob/Edmontosaurus.c.s
 
-Assets/Mob/Fern.obj: Assets/Mob/Fern.c.obj
-.PHONY : Assets/Mob/Fern.obj
+Assets/Mob/Fern.o: Assets/Mob/Fern.c.o
+.PHONY : Assets/Mob/Fern.o
 
 # target to build an object file
-Assets/Mob/Fern.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.obj
-.PHONY : Assets/Mob/Fern.c.obj
+Assets/Mob/Fern.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.o
+.PHONY : Assets/Mob/Fern.c.o
 
 Assets/Mob/Fern.i: Assets/Mob/Fern.c.i
 .PHONY : Assets/Mob/Fern.i
@@ -441,13 +441,13 @@ Assets/Mob/Fern.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Fern.c.s
 .PHONY : Assets/Mob/Fern.c.s
 
-Assets/Mob/Honeybee.obj: Assets/Mob/Honeybee.c.obj
-.PHONY : Assets/Mob/Honeybee.obj
+Assets/Mob/Honeybee.o: Assets/Mob/Honeybee.c.o
+.PHONY : Assets/Mob/Honeybee.o
 
 # target to build an object file
-Assets/Mob/Honeybee.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.obj
-.PHONY : Assets/Mob/Honeybee.c.obj
+Assets/Mob/Honeybee.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.o
+.PHONY : Assets/Mob/Honeybee.c.o
 
 Assets/Mob/Honeybee.i: Assets/Mob/Honeybee.c.i
 .PHONY : Assets/Mob/Honeybee.i
@@ -465,13 +465,13 @@ Assets/Mob/Honeybee.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Honeybee.c.s
 .PHONY : Assets/Mob/Honeybee.c.s
 
-Assets/Mob/Hornet.obj: Assets/Mob/Hornet.c.obj
-.PHONY : Assets/Mob/Hornet.obj
+Assets/Mob/Hornet.o: Assets/Mob/Hornet.c.o
+.PHONY : Assets/Mob/Hornet.o
 
 # target to build an object file
-Assets/Mob/Hornet.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.obj
-.PHONY : Assets/Mob/Hornet.c.obj
+Assets/Mob/Hornet.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.o
+.PHONY : Assets/Mob/Hornet.c.o
 
 Assets/Mob/Hornet.i: Assets/Mob/Hornet.c.i
 .PHONY : Assets/Mob/Hornet.i
@@ -489,13 +489,13 @@ Assets/Mob/Hornet.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Hornet.c.s
 .PHONY : Assets/Mob/Hornet.c.s
 
-Assets/Mob/HouseCentipede.obj: Assets/Mob/HouseCentipede.c.obj
-.PHONY : Assets/Mob/HouseCentipede.obj
+Assets/Mob/HouseCentipede.o: Assets/Mob/HouseCentipede.c.o
+.PHONY : Assets/Mob/HouseCentipede.o
 
 # target to build an object file
-Assets/Mob/HouseCentipede.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.obj
-.PHONY : Assets/Mob/HouseCentipede.c.obj
+Assets/Mob/HouseCentipede.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.o
+.PHONY : Assets/Mob/HouseCentipede.c.o
 
 Assets/Mob/HouseCentipede.i: Assets/Mob/HouseCentipede.c.i
 .PHONY : Assets/Mob/HouseCentipede.i
@@ -513,13 +513,13 @@ Assets/Mob/HouseCentipede.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/HouseCentipede.c.s
 .PHONY : Assets/Mob/HouseCentipede.c.s
 
-Assets/Mob/Kelp.obj: Assets/Mob/Kelp.c.obj
-.PHONY : Assets/Mob/Kelp.obj
+Assets/Mob/Kelp.o: Assets/Mob/Kelp.c.o
+.PHONY : Assets/Mob/Kelp.o
 
 # target to build an object file
-Assets/Mob/Kelp.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.obj
-.PHONY : Assets/Mob/Kelp.c.obj
+Assets/Mob/Kelp.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.o
+.PHONY : Assets/Mob/Kelp.c.o
 
 Assets/Mob/Kelp.i: Assets/Mob/Kelp.c.i
 .PHONY : Assets/Mob/Kelp.i
@@ -537,13 +537,13 @@ Assets/Mob/Kelp.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Kelp.c.s
 .PHONY : Assets/Mob/Kelp.c.s
 
-Assets/Mob/KingMackarel.obj: Assets/Mob/KingMackarel.c.obj
-.PHONY : Assets/Mob/KingMackarel.obj
+Assets/Mob/KingMackarel.o: Assets/Mob/KingMackarel.c.o
+.PHONY : Assets/Mob/KingMackarel.o
 
 # target to build an object file
-Assets/Mob/KingMackarel.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.obj
-.PHONY : Assets/Mob/KingMackarel.c.obj
+Assets/Mob/KingMackarel.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.o
+.PHONY : Assets/Mob/KingMackarel.c.o
 
 Assets/Mob/KingMackarel.i: Assets/Mob/KingMackarel.c.i
 .PHONY : Assets/Mob/KingMackarel.i
@@ -561,13 +561,13 @@ Assets/Mob/KingMackarel.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/KingMackarel.c.s
 .PHONY : Assets/Mob/KingMackarel.c.s
 
-Assets/Mob/Lanternfly.obj: Assets/Mob/Lanternfly.c.obj
-.PHONY : Assets/Mob/Lanternfly.obj
+Assets/Mob/Lanternfly.o: Assets/Mob/Lanternfly.c.o
+.PHONY : Assets/Mob/Lanternfly.o
 
 # target to build an object file
-Assets/Mob/Lanternfly.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.obj
-.PHONY : Assets/Mob/Lanternfly.c.obj
+Assets/Mob/Lanternfly.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.o
+.PHONY : Assets/Mob/Lanternfly.c.o
 
 Assets/Mob/Lanternfly.i: Assets/Mob/Lanternfly.c.i
 .PHONY : Assets/Mob/Lanternfly.i
@@ -585,13 +585,13 @@ Assets/Mob/Lanternfly.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Lanternfly.c.s
 .PHONY : Assets/Mob/Lanternfly.c.s
 
-Assets/Mob/Meteor.obj: Assets/Mob/Meteor.c.obj
-.PHONY : Assets/Mob/Meteor.obj
+Assets/Mob/Meteor.o: Assets/Mob/Meteor.c.o
+.PHONY : Assets/Mob/Meteor.o
 
 # target to build an object file
-Assets/Mob/Meteor.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.obj
-.PHONY : Assets/Mob/Meteor.c.obj
+Assets/Mob/Meteor.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.o
+.PHONY : Assets/Mob/Meteor.c.o
 
 Assets/Mob/Meteor.i: Assets/Mob/Meteor.c.i
 .PHONY : Assets/Mob/Meteor.i
@@ -609,13 +609,13 @@ Assets/Mob/Meteor.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Meteor.c.s
 .PHONY : Assets/Mob/Meteor.c.s
 
-Assets/Mob/Ornithomimus.obj: Assets/Mob/Ornithomimus.c.obj
-.PHONY : Assets/Mob/Ornithomimus.obj
+Assets/Mob/Ornithomimus.o: Assets/Mob/Ornithomimus.c.o
+.PHONY : Assets/Mob/Ornithomimus.o
 
 # target to build an object file
-Assets/Mob/Ornithomimus.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.obj
-.PHONY : Assets/Mob/Ornithomimus.c.obj
+Assets/Mob/Ornithomimus.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.o
+.PHONY : Assets/Mob/Ornithomimus.c.o
 
 Assets/Mob/Ornithomimus.i: Assets/Mob/Ornithomimus.c.i
 .PHONY : Assets/Mob/Ornithomimus.i
@@ -633,13 +633,13 @@ Assets/Mob/Ornithomimus.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Ornithomimus.c.s
 .PHONY : Assets/Mob/Ornithomimus.c.s
 
-Assets/Mob/Pachycephalosaurus.obj: Assets/Mob/Pachycephalosaurus.c.obj
-.PHONY : Assets/Mob/Pachycephalosaurus.obj
+Assets/Mob/Pachycephalosaurus.o: Assets/Mob/Pachycephalosaurus.c.o
+.PHONY : Assets/Mob/Pachycephalosaurus.o
 
 # target to build an object file
-Assets/Mob/Pachycephalosaurus.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.obj
-.PHONY : Assets/Mob/Pachycephalosaurus.c.obj
+Assets/Mob/Pachycephalosaurus.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.o
+.PHONY : Assets/Mob/Pachycephalosaurus.c.o
 
 Assets/Mob/Pachycephalosaurus.i: Assets/Mob/Pachycephalosaurus.c.i
 .PHONY : Assets/Mob/Pachycephalosaurus.i
@@ -657,13 +657,13 @@ Assets/Mob/Pachycephalosaurus.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Pachycephalosaurus.c.s
 .PHONY : Assets/Mob/Pachycephalosaurus.c.s
 
-Assets/Mob/Pectinodon.obj: Assets/Mob/Pectinodon.c.obj
-.PHONY : Assets/Mob/Pectinodon.obj
+Assets/Mob/Pectinodon.o: Assets/Mob/Pectinodon.c.o
+.PHONY : Assets/Mob/Pectinodon.o
 
 # target to build an object file
-Assets/Mob/Pectinodon.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.obj
-.PHONY : Assets/Mob/Pectinodon.c.obj
+Assets/Mob/Pectinodon.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.o
+.PHONY : Assets/Mob/Pectinodon.c.o
 
 Assets/Mob/Pectinodon.i: Assets/Mob/Pectinodon.c.i
 .PHONY : Assets/Mob/Pectinodon.i
@@ -681,13 +681,13 @@ Assets/Mob/Pectinodon.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Pectinodon.c.s
 .PHONY : Assets/Mob/Pectinodon.c.s
 
-Assets/Mob/Pteranodon.obj: Assets/Mob/Pteranodon.c.obj
-.PHONY : Assets/Mob/Pteranodon.obj
+Assets/Mob/Pteranodon.o: Assets/Mob/Pteranodon.c.o
+.PHONY : Assets/Mob/Pteranodon.o
 
 # target to build an object file
-Assets/Mob/Pteranodon.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.obj
-.PHONY : Assets/Mob/Pteranodon.c.obj
+Assets/Mob/Pteranodon.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.o
+.PHONY : Assets/Mob/Pteranodon.c.o
 
 Assets/Mob/Pteranodon.i: Assets/Mob/Pteranodon.c.i
 .PHONY : Assets/Mob/Pteranodon.i
@@ -705,13 +705,13 @@ Assets/Mob/Pteranodon.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Pteranodon.c.s
 .PHONY : Assets/Mob/Pteranodon.c.s
 
-Assets/Mob/Quetzalcoatlus.obj: Assets/Mob/Quetzalcoatlus.c.obj
-.PHONY : Assets/Mob/Quetzalcoatlus.obj
+Assets/Mob/Quetzalcoatlus.o: Assets/Mob/Quetzalcoatlus.c.o
+.PHONY : Assets/Mob/Quetzalcoatlus.o
 
 # target to build an object file
-Assets/Mob/Quetzalcoatlus.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.obj
-.PHONY : Assets/Mob/Quetzalcoatlus.c.obj
+Assets/Mob/Quetzalcoatlus.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.o
+.PHONY : Assets/Mob/Quetzalcoatlus.c.o
 
 Assets/Mob/Quetzalcoatlus.i: Assets/Mob/Quetzalcoatlus.c.i
 .PHONY : Assets/Mob/Quetzalcoatlus.i
@@ -729,13 +729,13 @@ Assets/Mob/Quetzalcoatlus.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Quetzalcoatlus.c.s
 .PHONY : Assets/Mob/Quetzalcoatlus.c.s
 
-Assets/Mob/Rex.obj: Assets/Mob/Rex.c.obj
-.PHONY : Assets/Mob/Rex.obj
+Assets/Mob/Rex.o: Assets/Mob/Rex.c.o
+.PHONY : Assets/Mob/Rex.o
 
 # target to build an object file
-Assets/Mob/Rex.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.obj
-.PHONY : Assets/Mob/Rex.c.obj
+Assets/Mob/Rex.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.o
+.PHONY : Assets/Mob/Rex.c.o
 
 Assets/Mob/Rex.i: Assets/Mob/Rex.c.i
 .PHONY : Assets/Mob/Rex.i
@@ -753,13 +753,13 @@ Assets/Mob/Rex.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Rex.c.s
 .PHONY : Assets/Mob/Rex.c.s
 
-Assets/Mob/SeaSnail.obj: Assets/Mob/SeaSnail.c.obj
-.PHONY : Assets/Mob/SeaSnail.obj
+Assets/Mob/SeaSnail.o: Assets/Mob/SeaSnail.c.o
+.PHONY : Assets/Mob/SeaSnail.o
 
 # target to build an object file
-Assets/Mob/SeaSnail.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.obj
-.PHONY : Assets/Mob/SeaSnail.c.obj
+Assets/Mob/SeaSnail.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.o
+.PHONY : Assets/Mob/SeaSnail.c.o
 
 Assets/Mob/SeaSnail.i: Assets/Mob/SeaSnail.c.i
 .PHONY : Assets/Mob/SeaSnail.i
@@ -777,13 +777,13 @@ Assets/Mob/SeaSnail.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/SeaSnail.c.s
 .PHONY : Assets/Mob/SeaSnail.c.s
 
-Assets/Mob/Seagull.obj: Assets/Mob/Seagull.c.obj
-.PHONY : Assets/Mob/Seagull.obj
+Assets/Mob/Seagull.o: Assets/Mob/Seagull.c.o
+.PHONY : Assets/Mob/Seagull.o
 
 # target to build an object file
-Assets/Mob/Seagull.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.obj
-.PHONY : Assets/Mob/Seagull.c.obj
+Assets/Mob/Seagull.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.o
+.PHONY : Assets/Mob/Seagull.c.o
 
 Assets/Mob/Seagull.i: Assets/Mob/Seagull.c.i
 .PHONY : Assets/Mob/Seagull.i
@@ -801,13 +801,13 @@ Assets/Mob/Seagull.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Seagull.c.s
 .PHONY : Assets/Mob/Seagull.c.s
 
-Assets/Mob/Spider.obj: Assets/Mob/Spider.c.obj
-.PHONY : Assets/Mob/Spider.obj
+Assets/Mob/Spider.o: Assets/Mob/Spider.c.o
+.PHONY : Assets/Mob/Spider.o
 
 # target to build an object file
-Assets/Mob/Spider.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.obj
-.PHONY : Assets/Mob/Spider.c.obj
+Assets/Mob/Spider.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.o
+.PHONY : Assets/Mob/Spider.c.o
 
 Assets/Mob/Spider.i: Assets/Mob/Spider.c.i
 .PHONY : Assets/Mob/Spider.i
@@ -825,13 +825,13 @@ Assets/Mob/Spider.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Spider.c.s
 .PHONY : Assets/Mob/Spider.c.s
 
-Assets/Mob/Tree.obj: Assets/Mob/Tree.c.obj
-.PHONY : Assets/Mob/Tree.obj
+Assets/Mob/Tree.o: Assets/Mob/Tree.c.o
+.PHONY : Assets/Mob/Tree.o
 
 # target to build an object file
-Assets/Mob/Tree.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.obj
-.PHONY : Assets/Mob/Tree.c.obj
+Assets/Mob/Tree.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.o
+.PHONY : Assets/Mob/Tree.c.o
 
 Assets/Mob/Tree.i: Assets/Mob/Tree.c.i
 .PHONY : Assets/Mob/Tree.i
@@ -849,13 +849,13 @@ Assets/Mob/Tree.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Tree.c.s
 .PHONY : Assets/Mob/Tree.c.s
 
-Assets/Mob/Triceratops.obj: Assets/Mob/Triceratops.c.obj
-.PHONY : Assets/Mob/Triceratops.obj
+Assets/Mob/Triceratops.o: Assets/Mob/Triceratops.c.o
+.PHONY : Assets/Mob/Triceratops.o
 
 # target to build an object file
-Assets/Mob/Triceratops.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.obj
-.PHONY : Assets/Mob/Triceratops.c.obj
+Assets/Mob/Triceratops.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.o
+.PHONY : Assets/Mob/Triceratops.c.o
 
 Assets/Mob/Triceratops.i: Assets/Mob/Triceratops.c.i
 .PHONY : Assets/Mob/Triceratops.i
@@ -873,13 +873,13 @@ Assets/Mob/Triceratops.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Mob/Triceratops.c.s
 .PHONY : Assets/Mob/Triceratops.c.s
 
-Assets/RenderMisc.obj: Assets/RenderMisc.c.obj
-.PHONY : Assets/RenderMisc.obj
+Assets/RenderMisc.o: Assets/RenderMisc.c.o
+.PHONY : Assets/RenderMisc.o
 
 # target to build an object file
-Assets/RenderMisc.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.obj
-.PHONY : Assets/RenderMisc.c.obj
+Assets/RenderMisc.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.o
+.PHONY : Assets/RenderMisc.c.o
 
 Assets/RenderMisc.i: Assets/RenderMisc.c.i
 .PHONY : Assets/RenderMisc.i
@@ -897,13 +897,13 @@ Assets/RenderMisc.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderMisc.c.s
 .PHONY : Assets/RenderMisc.c.s
 
-Assets/RenderMobs.obj: Assets/RenderMobs.c.obj
-.PHONY : Assets/RenderMobs.obj
+Assets/RenderMobs.o: Assets/RenderMobs.c.o
+.PHONY : Assets/RenderMobs.o
 
 # target to build an object file
-Assets/RenderMobs.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.obj
-.PHONY : Assets/RenderMobs.c.obj
+Assets/RenderMobs.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.o
+.PHONY : Assets/RenderMobs.c.o
 
 Assets/RenderMobs.i: Assets/RenderMobs.c.i
 .PHONY : Assets/RenderMobs.i
@@ -921,13 +921,13 @@ Assets/RenderMobs.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderMobs.c.s
 .PHONY : Assets/RenderMobs.c.s
 
-Assets/RenderPetals.obj: Assets/RenderPetals.c.obj
-.PHONY : Assets/RenderPetals.obj
+Assets/RenderPetals.o: Assets/RenderPetals.c.o
+.PHONY : Assets/RenderPetals.o
 
 # target to build an object file
-Assets/RenderPetals.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.obj
-.PHONY : Assets/RenderPetals.c.obj
+Assets/RenderPetals.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.o
+.PHONY : Assets/RenderPetals.c.o
 
 Assets/RenderPetals.i: Assets/RenderPetals.c.i
 .PHONY : Assets/RenderPetals.i
@@ -945,13 +945,13 @@ Assets/RenderPetals.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderPetals.c.s
 .PHONY : Assets/RenderPetals.c.s
 
-Assets/RenderRarityBackground.obj: Assets/RenderRarityBackground.c.obj
-.PHONY : Assets/RenderRarityBackground.obj
+Assets/RenderRarityBackground.o: Assets/RenderRarityBackground.c.o
+.PHONY : Assets/RenderRarityBackground.o
 
 # target to build an object file
-Assets/RenderRarityBackground.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.obj
-.PHONY : Assets/RenderRarityBackground.c.obj
+Assets/RenderRarityBackground.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.o
+.PHONY : Assets/RenderRarityBackground.c.o
 
 Assets/RenderRarityBackground.i: Assets/RenderRarityBackground.c.i
 .PHONY : Assets/RenderRarityBackground.i
@@ -969,13 +969,13 @@ Assets/RenderRarityBackground.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderRarityBackground.c.s
 .PHONY : Assets/RenderRarityBackground.c.s
 
-Assets/RenderText.obj: Assets/RenderText.c.obj
-.PHONY : Assets/RenderText.obj
+Assets/RenderText.o: Assets/RenderText.c.o
+.PHONY : Assets/RenderText.o
 
 # target to build an object file
-Assets/RenderText.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderText.c.obj
-.PHONY : Assets/RenderText.c.obj
+Assets/RenderText.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderText.c.o
+.PHONY : Assets/RenderText.c.o
 
 Assets/RenderText.i: Assets/RenderText.c.i
 .PHONY : Assets/RenderText.i
@@ -993,13 +993,13 @@ Assets/RenderText.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/RenderText.c.s
 .PHONY : Assets/RenderText.c.s
 
-Assets/Tile/CustomWall.obj: Assets/Tile/CustomWall.c.obj
-.PHONY : Assets/Tile/CustomWall.obj
+Assets/Tile/CustomWall.o: Assets/Tile/CustomWall.c.o
+.PHONY : Assets/Tile/CustomWall.o
 
 # target to build an object file
-Assets/Tile/CustomWall.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.obj
-.PHONY : Assets/Tile/CustomWall.c.obj
+Assets/Tile/CustomWall.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.o
+.PHONY : Assets/Tile/CustomWall.c.o
 
 Assets/Tile/CustomWall.i: Assets/Tile/CustomWall.c.i
 .PHONY : Assets/Tile/CustomWall.i
@@ -1017,13 +1017,13 @@ Assets/Tile/CustomWall.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Tile/CustomWall.c.s
 .PHONY : Assets/Tile/CustomWall.c.s
 
-Assets/Tile/Garden.obj: Assets/Tile/Garden.c.obj
-.PHONY : Assets/Tile/Garden.obj
+Assets/Tile/Garden.o: Assets/Tile/Garden.c.o
+.PHONY : Assets/Tile/Garden.o
 
 # target to build an object file
-Assets/Tile/Garden.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.obj
-.PHONY : Assets/Tile/Garden.c.obj
+Assets/Tile/Garden.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.o
+.PHONY : Assets/Tile/Garden.c.o
 
 Assets/Tile/Garden.i: Assets/Tile/Garden.c.i
 .PHONY : Assets/Tile/Garden.i
@@ -1041,13 +1041,13 @@ Assets/Tile/Garden.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Tile/Garden.c.s
 .PHONY : Assets/Tile/Garden.c.s
 
-Assets/Tile/HellCreek.obj: Assets/Tile/HellCreek.c.obj
-.PHONY : Assets/Tile/HellCreek.obj
+Assets/Tile/HellCreek.o: Assets/Tile/HellCreek.c.o
+.PHONY : Assets/Tile/HellCreek.o
 
 # target to build an object file
-Assets/Tile/HellCreek.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.obj
-.PHONY : Assets/Tile/HellCreek.c.obj
+Assets/Tile/HellCreek.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.o
+.PHONY : Assets/Tile/HellCreek.c.o
 
 Assets/Tile/HellCreek.i: Assets/Tile/HellCreek.c.i
 .PHONY : Assets/Tile/HellCreek.i
@@ -1065,13 +1065,13 @@ Assets/Tile/HellCreek.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Tile/HellCreek.c.s
 .PHONY : Assets/Tile/HellCreek.c.s
 
-Assets/Tile/Ocean.obj: Assets/Tile/Ocean.c.obj
-.PHONY : Assets/Tile/Ocean.obj
+Assets/Tile/Ocean.o: Assets/Tile/Ocean.c.o
+.PHONY : Assets/Tile/Ocean.o
 
 # target to build an object file
-Assets/Tile/Ocean.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.obj
-.PHONY : Assets/Tile/Ocean.c.obj
+Assets/Tile/Ocean.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.o
+.PHONY : Assets/Tile/Ocean.c.o
 
 Assets/Tile/Ocean.i: Assets/Tile/Ocean.c.i
 .PHONY : Assets/Tile/Ocean.i
@@ -1089,13 +1089,13 @@ Assets/Tile/Ocean.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Assets/Tile/Ocean.c.s
 .PHONY : Assets/Tile/Ocean.c.s
 
-DOM.obj: DOM.c.obj
-.PHONY : DOM.obj
+DOM.o: DOM.c.o
+.PHONY : DOM.o
 
 # target to build an object file
-DOM.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/DOM.c.obj
-.PHONY : DOM.c.obj
+DOM.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/DOM.c.o
+.PHONY : DOM.c.o
 
 DOM.i: DOM.c.i
 .PHONY : DOM.i
@@ -1113,13 +1113,13 @@ DOM.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/DOM.c.s
 .PHONY : DOM.c.s
 
-Game.obj: Game.c.obj
-.PHONY : Game.obj
+Game.o: Game.c.o
+.PHONY : Game.o
 
 # target to build an object file
-Game.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Game.c.obj
-.PHONY : Game.c.obj
+Game.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Game.c.o
+.PHONY : Game.c.o
 
 Game.i: Game.c.i
 .PHONY : Game.i
@@ -1137,13 +1137,13 @@ Game.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Game.c.s
 .PHONY : Game.c.s
 
-InputData.obj: InputData.c.obj
-.PHONY : InputData.obj
+InputData.o: InputData.c.o
+.PHONY : InputData.o
 
 # target to build an object file
-InputData.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/InputData.c.obj
-.PHONY : InputData.c.obj
+InputData.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/InputData.c.o
+.PHONY : InputData.c.o
 
 InputData.i: InputData.c.i
 .PHONY : InputData.i
@@ -1161,13 +1161,13 @@ InputData.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/InputData.c.s
 .PHONY : InputData.c.s
 
-Main.obj: Main.c.obj
-.PHONY : Main.obj
+Main.o: Main.c.o
+.PHONY : Main.o
 
 # target to build an object file
-Main.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Main.c.obj
-.PHONY : Main.c.obj
+Main.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Main.c.o
+.PHONY : Main.c.o
 
 Main.i: Main.c.i
 .PHONY : Main.i
@@ -1185,13 +1185,13 @@ Main.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Main.c.s
 .PHONY : Main.c.s
 
-Mobile.obj: Mobile.c.obj
-.PHONY : Mobile.obj
+Mobile.o: Mobile.c.o
+.PHONY : Mobile.o
 
 # target to build an object file
-Mobile.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Mobile.c.obj
-.PHONY : Mobile.c.obj
+Mobile.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Mobile.c.o
+.PHONY : Mobile.c.o
 
 Mobile.i: Mobile.c.i
 .PHONY : Mobile.i
@@ -1209,13 +1209,13 @@ Mobile.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Mobile.c.s
 .PHONY : Mobile.c.s
 
-Oauth2.obj: Oauth2.c.obj
-.PHONY : Oauth2.obj
+Oauth2.o: Oauth2.c.o
+.PHONY : Oauth2.o
 
 # target to build an object file
-Oauth2.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Oauth2.c.obj
-.PHONY : Oauth2.c.obj
+Oauth2.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Oauth2.c.o
+.PHONY : Oauth2.c.o
 
 Oauth2.i: Oauth2.c.i
 .PHONY : Oauth2.i
@@ -1233,13 +1233,13 @@ Oauth2.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Oauth2.c.s
 .PHONY : Oauth2.c.s
 
-Particle.obj: Particle.c.obj
-.PHONY : Particle.obj
+Particle.o: Particle.c.o
+.PHONY : Particle.o
 
 # target to build an object file
-Particle.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Particle.c.obj
-.PHONY : Particle.c.obj
+Particle.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Particle.c.o
+.PHONY : Particle.c.o
 
 Particle.i: Particle.c.i
 .PHONY : Particle.i
@@ -1257,13 +1257,13 @@ Particle.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Particle.c.s
 .PHONY : Particle.c.s
 
-Renderer/Common.obj: Renderer/Common.c.obj
-.PHONY : Renderer/Common.obj
+Renderer/Common.o: Renderer/Common.c.o
+.PHONY : Renderer/Common.o
 
 # target to build an object file
-Renderer/Common.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/Common.c.obj
-.PHONY : Renderer/Common.c.obj
+Renderer/Common.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/Common.c.o
+.PHONY : Renderer/Common.c.o
 
 Renderer/Common.i: Renderer/Common.c.i
 .PHONY : Renderer/Common.i
@@ -1281,13 +1281,13 @@ Renderer/Common.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/Common.c.s
 .PHONY : Renderer/Common.c.s
 
-Renderer/RenderArena.obj: Renderer/RenderArena.c.obj
-.PHONY : Renderer/RenderArena.obj
+Renderer/RenderArena.o: Renderer/RenderArena.c.o
+.PHONY : Renderer/RenderArena.o
 
 # target to build an object file
-Renderer/RenderArena.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.obj
-.PHONY : Renderer/RenderArena.c.obj
+Renderer/RenderArena.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.o
+.PHONY : Renderer/RenderArena.c.o
 
 Renderer/RenderArena.i: Renderer/RenderArena.c.i
 .PHONY : Renderer/RenderArena.i
@@ -1305,13 +1305,13 @@ Renderer/RenderArena.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderArena.c.s
 .PHONY : Renderer/RenderArena.c.s
 
-Renderer/RenderDrop.obj: Renderer/RenderDrop.c.obj
-.PHONY : Renderer/RenderDrop.obj
+Renderer/RenderDrop.o: Renderer/RenderDrop.c.o
+.PHONY : Renderer/RenderDrop.o
 
 # target to build an object file
-Renderer/RenderDrop.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.obj
-.PHONY : Renderer/RenderDrop.c.obj
+Renderer/RenderDrop.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.o
+.PHONY : Renderer/RenderDrop.c.o
 
 Renderer/RenderDrop.i: Renderer/RenderDrop.c.i
 .PHONY : Renderer/RenderDrop.i
@@ -1329,13 +1329,13 @@ Renderer/RenderDrop.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderDrop.c.s
 .PHONY : Renderer/RenderDrop.c.s
 
-Renderer/RenderFlower.obj: Renderer/RenderFlower.c.obj
-.PHONY : Renderer/RenderFlower.obj
+Renderer/RenderFlower.o: Renderer/RenderFlower.c.o
+.PHONY : Renderer/RenderFlower.o
 
 # target to build an object file
-Renderer/RenderFlower.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.obj
-.PHONY : Renderer/RenderFlower.c.obj
+Renderer/RenderFlower.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.o
+.PHONY : Renderer/RenderFlower.c.o
 
 Renderer/RenderFlower.i: Renderer/RenderFlower.c.i
 .PHONY : Renderer/RenderFlower.i
@@ -1353,13 +1353,13 @@ Renderer/RenderFlower.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderFlower.c.s
 .PHONY : Renderer/RenderFlower.c.s
 
-Renderer/RenderHealth.obj: Renderer/RenderHealth.c.obj
-.PHONY : Renderer/RenderHealth.obj
+Renderer/RenderHealth.o: Renderer/RenderHealth.c.o
+.PHONY : Renderer/RenderHealth.o
 
 # target to build an object file
-Renderer/RenderHealth.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.obj
-.PHONY : Renderer/RenderHealth.c.obj
+Renderer/RenderHealth.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.o
+.PHONY : Renderer/RenderHealth.c.o
 
 Renderer/RenderHealth.i: Renderer/RenderHealth.c.i
 .PHONY : Renderer/RenderHealth.i
@@ -1377,13 +1377,13 @@ Renderer/RenderHealth.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderHealth.c.s
 .PHONY : Renderer/RenderHealth.c.s
 
-Renderer/RenderMob.obj: Renderer/RenderMob.c.obj
-.PHONY : Renderer/RenderMob.obj
+Renderer/RenderMob.o: Renderer/RenderMob.c.o
+.PHONY : Renderer/RenderMob.o
 
 # target to build an object file
-Renderer/RenderMob.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.obj
-.PHONY : Renderer/RenderMob.c.obj
+Renderer/RenderMob.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.o
+.PHONY : Renderer/RenderMob.c.o
 
 Renderer/RenderMob.i: Renderer/RenderMob.c.i
 .PHONY : Renderer/RenderMob.i
@@ -1401,13 +1401,13 @@ Renderer/RenderMob.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderMob.c.s
 .PHONY : Renderer/RenderMob.c.s
 
-Renderer/RenderNest.obj: Renderer/RenderNest.c.obj
-.PHONY : Renderer/RenderNest.obj
+Renderer/RenderNest.o: Renderer/RenderNest.c.o
+.PHONY : Renderer/RenderNest.o
 
 # target to build an object file
-Renderer/RenderNest.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.obj
-.PHONY : Renderer/RenderNest.c.obj
+Renderer/RenderNest.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.o
+.PHONY : Renderer/RenderNest.c.o
 
 Renderer/RenderNest.i: Renderer/RenderNest.c.i
 .PHONY : Renderer/RenderNest.i
@@ -1425,13 +1425,13 @@ Renderer/RenderNest.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderNest.c.s
 .PHONY : Renderer/RenderNest.c.s
 
-Renderer/RenderPetal.obj: Renderer/RenderPetal.c.obj
-.PHONY : Renderer/RenderPetal.obj
+Renderer/RenderPetal.o: Renderer/RenderPetal.c.o
+.PHONY : Renderer/RenderPetal.o
 
 # target to build an object file
-Renderer/RenderPetal.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.obj
-.PHONY : Renderer/RenderPetal.c.obj
+Renderer/RenderPetal.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.o
+.PHONY : Renderer/RenderPetal.c.o
 
 Renderer/RenderPetal.i: Renderer/RenderPetal.c.i
 .PHONY : Renderer/RenderPetal.i
@@ -1449,13 +1449,13 @@ Renderer/RenderPetal.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderPetal.c.s
 .PHONY : Renderer/RenderPetal.c.s
 
-Renderer/RenderWeb.obj: Renderer/RenderWeb.c.obj
-.PHONY : Renderer/RenderWeb.obj
+Renderer/RenderWeb.o: Renderer/RenderWeb.c.o
+.PHONY : Renderer/RenderWeb.o
 
 # target to build an object file
-Renderer/RenderWeb.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.obj
-.PHONY : Renderer/RenderWeb.c.obj
+Renderer/RenderWeb.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.o
+.PHONY : Renderer/RenderWeb.c.o
 
 Renderer/RenderWeb.i: Renderer/RenderWeb.c.i
 .PHONY : Renderer/RenderWeb.i
@@ -1473,13 +1473,13 @@ Renderer/RenderWeb.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/RenderWeb.c.s
 .PHONY : Renderer/RenderWeb.c.s
 
-Renderer/Wasm.obj: Renderer/Wasm.c.obj
-.PHONY : Renderer/Wasm.obj
+Renderer/Wasm.o: Renderer/Wasm.c.o
+.PHONY : Renderer/Wasm.o
 
 # target to build an object file
-Renderer/Wasm.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.obj
-.PHONY : Renderer/Wasm.c.obj
+Renderer/Wasm.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.o
+.PHONY : Renderer/Wasm.c.o
 
 Renderer/Wasm.i: Renderer/Wasm.c.i
 .PHONY : Renderer/Wasm.i
@@ -1497,13 +1497,13 @@ Renderer/Wasm.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Renderer/Wasm.c.s
 .PHONY : Renderer/Wasm.c.s
 
-Simulation.obj: Simulation.c.obj
-.PHONY : Simulation.obj
+Simulation.o: Simulation.c.o
+.PHONY : Simulation.o
 
 # target to build an object file
-Simulation.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Simulation.c.obj
-.PHONY : Simulation.c.obj
+Simulation.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Simulation.c.o
+.PHONY : Simulation.c.o
 
 Simulation.i: Simulation.c.i
 .PHONY : Simulation.i
@@ -1521,13 +1521,13 @@ Simulation.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Simulation.c.s
 .PHONY : Simulation.c.s
 
-Socket.obj: Socket.c.obj
-.PHONY : Socket.obj
+Socket.o: Socket.c.o
+.PHONY : Socket.o
 
 # target to build an object file
-Socket.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Socket.c.obj
-.PHONY : Socket.c.obj
+Socket.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Socket.c.o
+.PHONY : Socket.c.o
 
 Socket.i: Socket.c.i
 .PHONY : Socket.i
@@ -1545,13 +1545,13 @@ Socket.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Socket.c.s
 .PHONY : Socket.c.s
 
-Storage.obj: Storage.c.obj
-.PHONY : Storage.obj
+Storage.o: Storage.c.o
+.PHONY : Storage.o
 
 # target to build an object file
-Storage.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Storage.c.obj
-.PHONY : Storage.c.obj
+Storage.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Storage.c.o
+.PHONY : Storage.c.o
 
 Storage.i: Storage.c.i
 .PHONY : Storage.i
@@ -1569,13 +1569,13 @@ Storage.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Storage.c.s
 .PHONY : Storage.c.s
 
-System/DeletionAnimation.obj: System/DeletionAnimation.c.obj
-.PHONY : System/DeletionAnimation.obj
+System/DeletionAnimation.o: System/DeletionAnimation.c.o
+.PHONY : System/DeletionAnimation.o
 
 # target to build an object file
-System/DeletionAnimation.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.obj
-.PHONY : System/DeletionAnimation.c.obj
+System/DeletionAnimation.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.o
+.PHONY : System/DeletionAnimation.c.o
 
 System/DeletionAnimation.i: System/DeletionAnimation.c.i
 .PHONY : System/DeletionAnimation.i
@@ -1593,13 +1593,13 @@ System/DeletionAnimation.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/System/DeletionAnimation.c.s
 .PHONY : System/DeletionAnimation.c.s
 
-System/Interpolation.obj: System/Interpolation.c.obj
-.PHONY : System/Interpolation.obj
+System/Interpolation.o: System/Interpolation.c.o
+.PHONY : System/Interpolation.o
 
 # target to build an object file
-System/Interpolation.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/System/Interpolation.c.obj
-.PHONY : System/Interpolation.c.obj
+System/Interpolation.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/System/Interpolation.c.o
+.PHONY : System/Interpolation.c.o
 
 System/Interpolation.i: System/Interpolation.c.i
 .PHONY : System/Interpolation.i
@@ -1617,13 +1617,13 @@ System/Interpolation.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/System/Interpolation.c.s
 .PHONY : System/Interpolation.c.s
 
-System/ParticleRender.obj: System/ParticleRender.c.obj
-.PHONY : System/ParticleRender.obj
+System/ParticleRender.o: System/ParticleRender.c.o
+.PHONY : System/ParticleRender.o
 
 # target to build an object file
-System/ParticleRender.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/System/ParticleRender.c.obj
-.PHONY : System/ParticleRender.c.obj
+System/ParticleRender.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/System/ParticleRender.c.o
+.PHONY : System/ParticleRender.c.o
 
 System/ParticleRender.i: System/ParticleRender.c.i
 .PHONY : System/ParticleRender.i
@@ -1641,13 +1641,13 @@ System/ParticleRender.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/System/ParticleRender.c.s
 .PHONY : System/ParticleRender.c.s
 
-Ui/Button.obj: Ui/Button.c.obj
-.PHONY : Ui/Button.obj
+Ui/Button.o: Ui/Button.c.o
+.PHONY : Ui/Button.o
 
 # target to build an object file
-Ui/Button.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Button.c.obj
-.PHONY : Ui/Button.c.obj
+Ui/Button.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Button.c.o
+.PHONY : Ui/Button.c.o
 
 Ui/Button.i: Ui/Button.c.i
 .PHONY : Ui/Button.i
@@ -1665,13 +1665,13 @@ Ui/Button.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Button.c.s
 .PHONY : Ui/Button.c.s
 
-Ui/ChooseElement.obj: Ui/ChooseElement.c.obj
-.PHONY : Ui/ChooseElement.obj
+Ui/ChooseElement.o: Ui/ChooseElement.c.o
+.PHONY : Ui/ChooseElement.o
 
 # target to build an object file
-Ui/ChooseElement.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.obj
-.PHONY : Ui/ChooseElement.c.obj
+Ui/ChooseElement.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.o
+.PHONY : Ui/ChooseElement.c.o
 
 Ui/ChooseElement.i: Ui/ChooseElement.c.i
 .PHONY : Ui/ChooseElement.i
@@ -1689,13 +1689,13 @@ Ui/ChooseElement.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/ChooseElement.c.s
 .PHONY : Ui/ChooseElement.c.s
 
-Ui/CloseButton.obj: Ui/CloseButton.c.obj
-.PHONY : Ui/CloseButton.obj
+Ui/CloseButton.o: Ui/CloseButton.c.o
+.PHONY : Ui/CloseButton.o
 
 # target to build an object file
-Ui/CloseButton.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.obj
-.PHONY : Ui/CloseButton.c.obj
+Ui/CloseButton.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.o
+.PHONY : Ui/CloseButton.c.o
 
 Ui/CloseButton.i: Ui/CloseButton.c.i
 .PHONY : Ui/CloseButton.i
@@ -1713,13 +1713,13 @@ Ui/CloseButton.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/CloseButton.c.s
 .PHONY : Ui/CloseButton.c.s
 
-Ui/Container.obj: Ui/Container.c.obj
-.PHONY : Ui/Container.obj
+Ui/Container.o: Ui/Container.c.o
+.PHONY : Ui/Container.o
 
 # target to build an object file
-Ui/Container.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Container.c.obj
-.PHONY : Ui/Container.c.obj
+Ui/Container.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Container.c.o
+.PHONY : Ui/Container.c.o
 
 Ui/Container.i: Ui/Container.c.i
 .PHONY : Ui/Container.i
@@ -1737,13 +1737,13 @@ Ui/Container.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Container.c.s
 .PHONY : Ui/Container.c.s
 
-Ui/Element.obj: Ui/Element.c.obj
-.PHONY : Ui/Element.obj
+Ui/Element.o: Ui/Element.c.o
+.PHONY : Ui/Element.o
 
 # target to build an object file
-Ui/Element.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Element.c.obj
-.PHONY : Ui/Element.c.obj
+Ui/Element.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Element.c.o
+.PHONY : Ui/Element.c.o
 
 Ui/Element.i: Ui/Element.c.i
 .PHONY : Ui/Element.i
@@ -1761,13 +1761,13 @@ Ui/Element.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Element.c.s
 .PHONY : Ui/Element.c.s
 
-Ui/Engine.obj: Ui/Engine.c.obj
-.PHONY : Ui/Engine.obj
+Ui/Engine.o: Ui/Engine.c.o
+.PHONY : Ui/Engine.o
 
 # target to build an object file
-Ui/Engine.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Engine.c.obj
-.PHONY : Ui/Engine.c.obj
+Ui/Engine.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Engine.c.o
+.PHONY : Ui/Engine.c.o
 
 Ui/Engine.i: Ui/Engine.c.i
 .PHONY : Ui/Engine.i
@@ -1785,13 +1785,13 @@ Ui/Engine.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Engine.c.s
 .PHONY : Ui/Engine.c.s
 
-Ui/InGame/AntiAfk.obj: Ui/InGame/AntiAfk.c.obj
-.PHONY : Ui/InGame/AntiAfk.obj
+Ui/InGame/AntiAfk.o: Ui/InGame/AntiAfk.c.o
+.PHONY : Ui/InGame/AntiAfk.o
 
 # target to build an object file
-Ui/InGame/AntiAfk.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.obj
-.PHONY : Ui/InGame/AntiAfk.c.obj
+Ui/InGame/AntiAfk.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.o
+.PHONY : Ui/InGame/AntiAfk.c.o
 
 Ui/InGame/AntiAfk.i: Ui/InGame/AntiAfk.c.i
 .PHONY : Ui/InGame/AntiAfk.i
@@ -1809,13 +1809,13 @@ Ui/InGame/AntiAfk.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/AntiAfk.c.s
 .PHONY : Ui/InGame/AntiAfk.c.s
 
-Ui/InGame/Chat.obj: Ui/InGame/Chat.c.obj
-.PHONY : Ui/InGame/Chat.obj
+Ui/InGame/Chat.o: Ui/InGame/Chat.c.o
+.PHONY : Ui/InGame/Chat.o
 
 # target to build an object file
-Ui/InGame/Chat.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.obj
-.PHONY : Ui/InGame/Chat.c.obj
+Ui/InGame/Chat.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.o
+.PHONY : Ui/InGame/Chat.c.o
 
 Ui/InGame/Chat.i: Ui/InGame/Chat.c.i
 .PHONY : Ui/InGame/Chat.i
@@ -1833,13 +1833,13 @@ Ui/InGame/Chat.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Chat.c.s
 .PHONY : Ui/InGame/Chat.c.s
 
-Ui/InGame/Deathscreen.obj: Ui/InGame/Deathscreen.c.obj
-.PHONY : Ui/InGame/Deathscreen.obj
+Ui/InGame/Deathscreen.o: Ui/InGame/Deathscreen.c.o
+.PHONY : Ui/InGame/Deathscreen.o
 
 # target to build an object file
-Ui/InGame/Deathscreen.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.obj
-.PHONY : Ui/InGame/Deathscreen.c.obj
+Ui/InGame/Deathscreen.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.o
+.PHONY : Ui/InGame/Deathscreen.c.o
 
 Ui/InGame/Deathscreen.i: Ui/InGame/Deathscreen.c.i
 .PHONY : Ui/InGame/Deathscreen.i
@@ -1857,13 +1857,13 @@ Ui/InGame/Deathscreen.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Deathscreen.c.s
 .PHONY : Ui/InGame/Deathscreen.c.s
 
-Ui/InGame/Loadout.obj: Ui/InGame/Loadout.c.obj
-.PHONY : Ui/InGame/Loadout.obj
+Ui/InGame/Loadout.o: Ui/InGame/Loadout.c.o
+.PHONY : Ui/InGame/Loadout.o
 
 # target to build an object file
-Ui/InGame/Loadout.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.obj
-.PHONY : Ui/InGame/Loadout.c.obj
+Ui/InGame/Loadout.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.o
+.PHONY : Ui/InGame/Loadout.c.o
 
 Ui/InGame/Loadout.i: Ui/InGame/Loadout.c.i
 .PHONY : Ui/InGame/Loadout.i
@@ -1881,13 +1881,13 @@ Ui/InGame/Loadout.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Loadout.c.s
 .PHONY : Ui/InGame/Loadout.c.s
 
-Ui/InGame/LoadoutDrag.obj: Ui/InGame/LoadoutDrag.c.obj
-.PHONY : Ui/InGame/LoadoutDrag.obj
+Ui/InGame/LoadoutDrag.o: Ui/InGame/LoadoutDrag.c.o
+.PHONY : Ui/InGame/LoadoutDrag.o
 
 # target to build an object file
-Ui/InGame/LoadoutDrag.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.obj
-.PHONY : Ui/InGame/LoadoutDrag.c.obj
+Ui/InGame/LoadoutDrag.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.o
+.PHONY : Ui/InGame/LoadoutDrag.c.o
 
 Ui/InGame/LoadoutDrag.i: Ui/InGame/LoadoutDrag.c.i
 .PHONY : Ui/InGame/LoadoutDrag.i
@@ -1905,13 +1905,13 @@ Ui/InGame/LoadoutDrag.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/LoadoutDrag.c.s
 .PHONY : Ui/InGame/LoadoutDrag.c.s
 
-Ui/InGame/Minimap.obj: Ui/InGame/Minimap.c.obj
-.PHONY : Ui/InGame/Minimap.obj
+Ui/InGame/Minimap.o: Ui/InGame/Minimap.c.o
+.PHONY : Ui/InGame/Minimap.o
 
 # target to build an object file
-Ui/InGame/Minimap.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.obj
-.PHONY : Ui/InGame/Minimap.c.obj
+Ui/InGame/Minimap.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.o
+.PHONY : Ui/InGame/Minimap.c.o
 
 Ui/InGame/Minimap.i: Ui/InGame/Minimap.c.i
 .PHONY : Ui/InGame/Minimap.i
@@ -1929,13 +1929,13 @@ Ui/InGame/Minimap.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Minimap.c.s
 .PHONY : Ui/InGame/Minimap.c.s
 
-Ui/InGame/PetalsCollected.obj: Ui/InGame/PetalsCollected.c.obj
-.PHONY : Ui/InGame/PetalsCollected.obj
+Ui/InGame/PetalsCollected.o: Ui/InGame/PetalsCollected.c.o
+.PHONY : Ui/InGame/PetalsCollected.o
 
 # target to build an object file
-Ui/InGame/PetalsCollected.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.obj
-.PHONY : Ui/InGame/PetalsCollected.c.obj
+Ui/InGame/PetalsCollected.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.o
+.PHONY : Ui/InGame/PetalsCollected.c.o
 
 Ui/InGame/PetalsCollected.i: Ui/InGame/PetalsCollected.c.i
 .PHONY : Ui/InGame/PetalsCollected.i
@@ -1953,13 +1953,13 @@ Ui/InGame/PetalsCollected.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/PetalsCollected.c.s
 .PHONY : Ui/InGame/PetalsCollected.c.s
 
-Ui/InGame/SpongeDisplay.obj: Ui/InGame/SpongeDisplay.c.obj
-.PHONY : Ui/InGame/SpongeDisplay.obj
+Ui/InGame/SpongeDisplay.o: Ui/InGame/SpongeDisplay.c.o
+.PHONY : Ui/InGame/SpongeDisplay.o
 
 # target to build an object file
-Ui/InGame/SpongeDisplay.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.obj
-.PHONY : Ui/InGame/SpongeDisplay.c.obj
+Ui/InGame/SpongeDisplay.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.o
+.PHONY : Ui/InGame/SpongeDisplay.c.o
 
 Ui/InGame/SpongeDisplay.i: Ui/InGame/SpongeDisplay.c.i
 .PHONY : Ui/InGame/SpongeDisplay.i
@@ -1977,13 +1977,13 @@ Ui/InGame/SpongeDisplay.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/SpongeDisplay.c.s
 .PHONY : Ui/InGame/SpongeDisplay.c.s
 
-Ui/InGame/Squad.obj: Ui/InGame/Squad.c.obj
-.PHONY : Ui/InGame/Squad.obj
+Ui/InGame/Squad.o: Ui/InGame/Squad.c.o
+.PHONY : Ui/InGame/Squad.o
 
 # target to build an object file
-Ui/InGame/Squad.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.obj
-.PHONY : Ui/InGame/Squad.c.obj
+Ui/InGame/Squad.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.o
+.PHONY : Ui/InGame/Squad.c.o
 
 Ui/InGame/Squad.i: Ui/InGame/Squad.c.i
 .PHONY : Ui/InGame/Squad.i
@@ -2001,13 +2001,13 @@ Ui/InGame/Squad.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/Squad.c.s
 .PHONY : Ui/InGame/Squad.c.s
 
-Ui/InGame/WaveTimer.obj: Ui/InGame/WaveTimer.c.obj
-.PHONY : Ui/InGame/WaveTimer.obj
+Ui/InGame/WaveTimer.o: Ui/InGame/WaveTimer.c.o
+.PHONY : Ui/InGame/WaveTimer.o
 
 # target to build an object file
-Ui/InGame/WaveTimer.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.obj
-.PHONY : Ui/InGame/WaveTimer.c.obj
+Ui/InGame/WaveTimer.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.o
+.PHONY : Ui/InGame/WaveTimer.c.o
 
 Ui/InGame/WaveTimer.i: Ui/InGame/WaveTimer.c.i
 .PHONY : Ui/InGame/WaveTimer.i
@@ -2025,13 +2025,13 @@ Ui/InGame/WaveTimer.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/InGame/WaveTimer.c.s
 .PHONY : Ui/InGame/WaveTimer.c.s
 
-Ui/ScrollContainer.obj: Ui/ScrollContainer.c.obj
-.PHONY : Ui/ScrollContainer.obj
+Ui/ScrollContainer.o: Ui/ScrollContainer.c.o
+.PHONY : Ui/ScrollContainer.o
 
 # target to build an object file
-Ui/ScrollContainer.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.obj
-.PHONY : Ui/ScrollContainer.c.obj
+Ui/ScrollContainer.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.o
+.PHONY : Ui/ScrollContainer.c.o
 
 Ui/ScrollContainer.i: Ui/ScrollContainer.c.i
 .PHONY : Ui/ScrollContainer.i
@@ -2049,13 +2049,13 @@ Ui/ScrollContainer.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/ScrollContainer.c.s
 .PHONY : Ui/ScrollContainer.c.s
 
-Ui/Slider.obj: Ui/Slider.c.obj
-.PHONY : Ui/Slider.obj
+Ui/Slider.o: Ui/Slider.c.o
+.PHONY : Ui/Slider.o
 
 # target to build an object file
-Ui/Slider.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Slider.c.obj
-.PHONY : Ui/Slider.c.obj
+Ui/Slider.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Slider.c.o
+.PHONY : Ui/Slider.c.o
 
 Ui/Slider.i: Ui/Slider.c.i
 .PHONY : Ui/Slider.i
@@ -2073,13 +2073,13 @@ Ui/Slider.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Slider.c.s
 .PHONY : Ui/Slider.c.s
 
-Ui/Text.obj: Ui/Text.c.obj
-.PHONY : Ui/Text.obj
+Ui/Text.o: Ui/Text.c.o
+.PHONY : Ui/Text.o
 
 # target to build an object file
-Ui/Text.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Text.c.obj
-.PHONY : Ui/Text.c.obj
+Ui/Text.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Text.c.o
+.PHONY : Ui/Text.c.o
 
 Ui/Text.i: Ui/Text.c.i
 .PHONY : Ui/Text.i
@@ -2097,13 +2097,13 @@ Ui/Text.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Text.c.s
 .PHONY : Ui/Text.c.s
 
-Ui/TextInput.obj: Ui/TextInput.c.obj
-.PHONY : Ui/TextInput.obj
+Ui/TextInput.o: Ui/TextInput.c.o
+.PHONY : Ui/TextInput.o
 
 # target to build an object file
-Ui/TextInput.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TextInput.c.obj
-.PHONY : Ui/TextInput.c.obj
+Ui/TextInput.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TextInput.c.o
+.PHONY : Ui/TextInput.c.o
 
 Ui/TextInput.i: Ui/TextInput.c.i
 .PHONY : Ui/TextInput.i
@@ -2121,13 +2121,13 @@ Ui/TextInput.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TextInput.c.s
 .PHONY : Ui/TextInput.c.s
 
-Ui/TitleScreen/Account.obj: Ui/TitleScreen/Account.c.obj
-.PHONY : Ui/TitleScreen/Account.obj
+Ui/TitleScreen/Account.o: Ui/TitleScreen/Account.c.o
+.PHONY : Ui/TitleScreen/Account.o
 
 # target to build an object file
-Ui/TitleScreen/Account.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.obj
-.PHONY : Ui/TitleScreen/Account.c.obj
+Ui/TitleScreen/Account.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.o
+.PHONY : Ui/TitleScreen/Account.c.o
 
 Ui/TitleScreen/Account.i: Ui/TitleScreen/Account.c.i
 .PHONY : Ui/TitleScreen/Account.i
@@ -2145,13 +2145,13 @@ Ui/TitleScreen/Account.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Account.c.s
 .PHONY : Ui/TitleScreen/Account.c.s
 
-Ui/TitleScreen/BiomeButton.obj: Ui/TitleScreen/BiomeButton.c.obj
-.PHONY : Ui/TitleScreen/BiomeButton.obj
+Ui/TitleScreen/BiomeButton.o: Ui/TitleScreen/BiomeButton.c.o
+.PHONY : Ui/TitleScreen/BiomeButton.o
 
 # target to build an object file
-Ui/TitleScreen/BiomeButton.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.obj
-.PHONY : Ui/TitleScreen/BiomeButton.c.obj
+Ui/TitleScreen/BiomeButton.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.o
+.PHONY : Ui/TitleScreen/BiomeButton.c.o
 
 Ui/TitleScreen/BiomeButton.i: Ui/TitleScreen/BiomeButton.c.i
 .PHONY : Ui/TitleScreen/BiomeButton.i
@@ -2169,13 +2169,13 @@ Ui/TitleScreen/BiomeButton.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/BiomeButton.c.s
 .PHONY : Ui/TitleScreen/BiomeButton.c.s
 
-Ui/TitleScreen/Crafting.obj: Ui/TitleScreen/Crafting.c.obj
-.PHONY : Ui/TitleScreen/Crafting.obj
+Ui/TitleScreen/Crafting.o: Ui/TitleScreen/Crafting.c.o
+.PHONY : Ui/TitleScreen/Crafting.o
 
 # target to build an object file
-Ui/TitleScreen/Crafting.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.obj
-.PHONY : Ui/TitleScreen/Crafting.c.obj
+Ui/TitleScreen/Crafting.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.o
+.PHONY : Ui/TitleScreen/Crafting.c.o
 
 Ui/TitleScreen/Crafting.i: Ui/TitleScreen/Crafting.c.i
 .PHONY : Ui/TitleScreen/Crafting.i
@@ -2193,13 +2193,13 @@ Ui/TitleScreen/Crafting.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Crafting.c.s
 .PHONY : Ui/TitleScreen/Crafting.c.s
 
-Ui/TitleScreen/DevSquadPanel.obj: Ui/TitleScreen/DevSquadPanel.c.obj
-.PHONY : Ui/TitleScreen/DevSquadPanel.obj
+Ui/TitleScreen/DevSquadPanel.o: Ui/TitleScreen/DevSquadPanel.c.o
+.PHONY : Ui/TitleScreen/DevSquadPanel.o
 
 # target to build an object file
-Ui/TitleScreen/DevSquadPanel.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.obj
-.PHONY : Ui/TitleScreen/DevSquadPanel.c.obj
+Ui/TitleScreen/DevSquadPanel.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.o
+.PHONY : Ui/TitleScreen/DevSquadPanel.c.o
 
 Ui/TitleScreen/DevSquadPanel.i: Ui/TitleScreen/DevSquadPanel.c.i
 .PHONY : Ui/TitleScreen/DevSquadPanel.i
@@ -2217,13 +2217,13 @@ Ui/TitleScreen/DevSquadPanel.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/DevSquadPanel.c.s
 .PHONY : Ui/TitleScreen/DevSquadPanel.c.s
 
-Ui/TitleScreen/Discord.obj: Ui/TitleScreen/Discord.c.obj
-.PHONY : Ui/TitleScreen/Discord.obj
+Ui/TitleScreen/Discord.o: Ui/TitleScreen/Discord.c.o
+.PHONY : Ui/TitleScreen/Discord.o
 
 # target to build an object file
-Ui/TitleScreen/Discord.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.obj
-.PHONY : Ui/TitleScreen/Discord.c.obj
+Ui/TitleScreen/Discord.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.o
+.PHONY : Ui/TitleScreen/Discord.c.o
 
 Ui/TitleScreen/Discord.i: Ui/TitleScreen/Discord.c.i
 .PHONY : Ui/TitleScreen/Discord.i
@@ -2241,13 +2241,13 @@ Ui/TitleScreen/Discord.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Discord.c.s
 .PHONY : Ui/TitleScreen/Discord.c.s
 
-Ui/TitleScreen/Fullscreen.obj: Ui/TitleScreen/Fullscreen.c.obj
-.PHONY : Ui/TitleScreen/Fullscreen.obj
+Ui/TitleScreen/Fullscreen.o: Ui/TitleScreen/Fullscreen.c.o
+.PHONY : Ui/TitleScreen/Fullscreen.o
 
 # target to build an object file
-Ui/TitleScreen/Fullscreen.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.obj
-.PHONY : Ui/TitleScreen/Fullscreen.c.obj
+Ui/TitleScreen/Fullscreen.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.o
+.PHONY : Ui/TitleScreen/Fullscreen.c.o
 
 Ui/TitleScreen/Fullscreen.i: Ui/TitleScreen/Fullscreen.c.i
 .PHONY : Ui/TitleScreen/Fullscreen.i
@@ -2265,13 +2265,13 @@ Ui/TitleScreen/Fullscreen.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Fullscreen.c.s
 .PHONY : Ui/TitleScreen/Fullscreen.c.s
 
-Ui/TitleScreen/Gardn.obj: Ui/TitleScreen/Gardn.c.obj
-.PHONY : Ui/TitleScreen/Gardn.obj
+Ui/TitleScreen/Gardn.o: Ui/TitleScreen/Gardn.c.o
+.PHONY : Ui/TitleScreen/Gardn.o
 
 # target to build an object file
-Ui/TitleScreen/Gardn.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.obj
-.PHONY : Ui/TitleScreen/Gardn.c.obj
+Ui/TitleScreen/Gardn.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.o
+.PHONY : Ui/TitleScreen/Gardn.c.o
 
 Ui/TitleScreen/Gardn.i: Ui/TitleScreen/Gardn.c.i
 .PHONY : Ui/TitleScreen/Gardn.i
@@ -2289,13 +2289,13 @@ Ui/TitleScreen/Gardn.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Gardn.c.s
 .PHONY : Ui/TitleScreen/Gardn.c.s
 
-Ui/TitleScreen/Github.obj: Ui/TitleScreen/Github.c.obj
-.PHONY : Ui/TitleScreen/Github.obj
+Ui/TitleScreen/Github.o: Ui/TitleScreen/Github.c.o
+.PHONY : Ui/TitleScreen/Github.o
 
 # target to build an object file
-Ui/TitleScreen/Github.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.obj
-.PHONY : Ui/TitleScreen/Github.c.obj
+Ui/TitleScreen/Github.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.o
+.PHONY : Ui/TitleScreen/Github.c.o
 
 Ui/TitleScreen/Github.i: Ui/TitleScreen/Github.c.i
 .PHONY : Ui/TitleScreen/Github.i
@@ -2313,13 +2313,13 @@ Ui/TitleScreen/Github.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Github.c.s
 .PHONY : Ui/TitleScreen/Github.c.s
 
-Ui/TitleScreen/Inventory.obj: Ui/TitleScreen/Inventory.c.obj
-.PHONY : Ui/TitleScreen/Inventory.obj
+Ui/TitleScreen/Inventory.o: Ui/TitleScreen/Inventory.c.o
+.PHONY : Ui/TitleScreen/Inventory.o
 
 # target to build an object file
-Ui/TitleScreen/Inventory.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.obj
-.PHONY : Ui/TitleScreen/Inventory.c.obj
+Ui/TitleScreen/Inventory.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.o
+.PHONY : Ui/TitleScreen/Inventory.c.o
 
 Ui/TitleScreen/Inventory.i: Ui/TitleScreen/Inventory.c.i
 .PHONY : Ui/TitleScreen/Inventory.i
@@ -2337,13 +2337,13 @@ Ui/TitleScreen/Inventory.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Inventory.c.s
 .PHONY : Ui/TitleScreen/Inventory.c.s
 
-Ui/TitleScreen/LevelBar.obj: Ui/TitleScreen/LevelBar.c.obj
-.PHONY : Ui/TitleScreen/LevelBar.obj
+Ui/TitleScreen/LevelBar.o: Ui/TitleScreen/LevelBar.c.o
+.PHONY : Ui/TitleScreen/LevelBar.o
 
 # target to build an object file
-Ui/TitleScreen/LevelBar.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.obj
-.PHONY : Ui/TitleScreen/LevelBar.c.obj
+Ui/TitleScreen/LevelBar.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.o
+.PHONY : Ui/TitleScreen/LevelBar.c.o
 
 Ui/TitleScreen/LevelBar.i: Ui/TitleScreen/LevelBar.c.i
 .PHONY : Ui/TitleScreen/LevelBar.i
@@ -2361,13 +2361,13 @@ Ui/TitleScreen/LevelBar.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/LevelBar.c.s
 .PHONY : Ui/TitleScreen/LevelBar.c.s
 
-Ui/TitleScreen/MobGallery.obj: Ui/TitleScreen/MobGallery.c.obj
-.PHONY : Ui/TitleScreen/MobGallery.obj
+Ui/TitleScreen/MobGallery.o: Ui/TitleScreen/MobGallery.c.o
+.PHONY : Ui/TitleScreen/MobGallery.o
 
 # target to build an object file
-Ui/TitleScreen/MobGallery.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.obj
-.PHONY : Ui/TitleScreen/MobGallery.c.obj
+Ui/TitleScreen/MobGallery.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.o
+.PHONY : Ui/TitleScreen/MobGallery.c.o
 
 Ui/TitleScreen/MobGallery.i: Ui/TitleScreen/MobGallery.c.i
 .PHONY : Ui/TitleScreen/MobGallery.i
@@ -2385,13 +2385,13 @@ Ui/TitleScreen/MobGallery.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/MobGallery.c.s
 .PHONY : Ui/TitleScreen/MobGallery.c.s
 
-Ui/TitleScreen/Settings.obj: Ui/TitleScreen/Settings.c.obj
-.PHONY : Ui/TitleScreen/Settings.obj
+Ui/TitleScreen/Settings.o: Ui/TitleScreen/Settings.c.o
+.PHONY : Ui/TitleScreen/Settings.o
 
 # target to build an object file
-Ui/TitleScreen/Settings.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.obj
-.PHONY : Ui/TitleScreen/Settings.c.obj
+Ui/TitleScreen/Settings.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.o
+.PHONY : Ui/TitleScreen/Settings.c.o
 
 Ui/TitleScreen/Settings.i: Ui/TitleScreen/Settings.c.i
 .PHONY : Ui/TitleScreen/Settings.i
@@ -2409,13 +2409,13 @@ Ui/TitleScreen/Settings.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Settings.c.s
 .PHONY : Ui/TitleScreen/Settings.c.s
 
-Ui/TitleScreen/Squad.obj: Ui/TitleScreen/Squad.c.obj
-.PHONY : Ui/TitleScreen/Squad.obj
+Ui/TitleScreen/Squad.o: Ui/TitleScreen/Squad.c.o
+.PHONY : Ui/TitleScreen/Squad.o
 
 # target to build an object file
-Ui/TitleScreen/Squad.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.obj
-.PHONY : Ui/TitleScreen/Squad.c.obj
+Ui/TitleScreen/Squad.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.o
+.PHONY : Ui/TitleScreen/Squad.c.o
 
 Ui/TitleScreen/Squad.i: Ui/TitleScreen/Squad.c.i
 .PHONY : Ui/TitleScreen/Squad.i
@@ -2433,13 +2433,13 @@ Ui/TitleScreen/Squad.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/TitleScreen/Squad.c.s
 .PHONY : Ui/TitleScreen/Squad.c.s
 
-Ui/ToggleBox.obj: Ui/ToggleBox.c.obj
-.PHONY : Ui/ToggleBox.obj
+Ui/ToggleBox.o: Ui/ToggleBox.c.o
+.PHONY : Ui/ToggleBox.o
 
 # target to build an object file
-Ui/ToggleBox.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.obj
-.PHONY : Ui/ToggleBox.c.obj
+Ui/ToggleBox.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.o
+.PHONY : Ui/ToggleBox.c.o
 
 Ui/ToggleBox.i: Ui/ToggleBox.c.i
 .PHONY : Ui/ToggleBox.i
@@ -2457,13 +2457,13 @@ Ui/ToggleBox.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/ToggleBox.c.s
 .PHONY : Ui/ToggleBox.c.s
 
-Ui/Tooltip/Mob.obj: Ui/Tooltip/Mob.c.obj
-.PHONY : Ui/Tooltip/Mob.obj
+Ui/Tooltip/Mob.o: Ui/Tooltip/Mob.c.o
+.PHONY : Ui/Tooltip/Mob.o
 
 # target to build an object file
-Ui/Tooltip/Mob.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.obj
-.PHONY : Ui/Tooltip/Mob.c.obj
+Ui/Tooltip/Mob.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.o
+.PHONY : Ui/Tooltip/Mob.c.o
 
 Ui/Tooltip/Mob.i: Ui/Tooltip/Mob.c.i
 .PHONY : Ui/Tooltip/Mob.i
@@ -2481,13 +2481,13 @@ Ui/Tooltip/Mob.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Tooltip/Mob.c.s
 .PHONY : Ui/Tooltip/Mob.c.s
 
-Ui/Tooltip/Petal.obj: Ui/Tooltip/Petal.c.obj
-.PHONY : Ui/Tooltip/Petal.obj
+Ui/Tooltip/Petal.o: Ui/Tooltip/Petal.c.o
+.PHONY : Ui/Tooltip/Petal.o
 
 # target to build an object file
-Ui/Tooltip/Petal.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.obj
-.PHONY : Ui/Tooltip/Petal.c.obj
+Ui/Tooltip/Petal.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.o
+.PHONY : Ui/Tooltip/Petal.c.o
 
 Ui/Tooltip/Petal.i: Ui/Tooltip/Petal.c.i
 .PHONY : Ui/Tooltip/Petal.i
@@ -2505,13 +2505,13 @@ Ui/Tooltip/Petal.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Tooltip/Petal.c.s
 .PHONY : Ui/Tooltip/Petal.c.s
 
-Ui/Tooltip/Squad.obj: Ui/Tooltip/Squad.c.obj
-.PHONY : Ui/Tooltip/Squad.obj
+Ui/Tooltip/Squad.o: Ui/Tooltip/Squad.c.o
+.PHONY : Ui/Tooltip/Squad.o
 
 # target to build an object file
-Ui/Tooltip/Squad.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.obj
-.PHONY : Ui/Tooltip/Squad.c.obj
+Ui/Tooltip/Squad.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.o
+.PHONY : Ui/Tooltip/Squad.c.o
 
 Ui/Tooltip/Squad.i: Ui/Tooltip/Squad.c.i
 .PHONY : Ui/Tooltip/Squad.i
@@ -2529,13 +2529,13 @@ Ui/Tooltip/Squad.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/Ui/Tooltip/Squad.c.s
 .PHONY : Ui/Tooltip/Squad.c.s
 
-workspaces/TestNewGame/Shared/Api.obj: workspaces/TestNewGame/Shared/Api.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Api.obj
+workspaces/TestNewGame/Shared/Api.o: workspaces/TestNewGame/Shared/Api.c.o
+.PHONY : workspaces/TestNewGame/Shared/Api.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Api.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Api.c.obj
+workspaces/TestNewGame/Shared/Api.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.o
+.PHONY : workspaces/TestNewGame/Shared/Api.c.o
 
 workspaces/TestNewGame/Shared/Api.i: workspaces/TestNewGame/Shared/Api.c.i
 .PHONY : workspaces/TestNewGame/Shared/Api.i
@@ -2553,13 +2553,13 @@ workspaces/TestNewGame/Shared/Api.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Api.c.s
 .PHONY : workspaces/TestNewGame/Shared/Api.c.s
 
-workspaces/TestNewGame/Shared/Binary.obj: workspaces/TestNewGame/Shared/Binary.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Binary.obj
+workspaces/TestNewGame/Shared/Binary.o: workspaces/TestNewGame/Shared/Binary.c.o
+.PHONY : workspaces/TestNewGame/Shared/Binary.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Binary.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Binary.c.obj
+workspaces/TestNewGame/Shared/Binary.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.o
+.PHONY : workspaces/TestNewGame/Shared/Binary.c.o
 
 workspaces/TestNewGame/Shared/Binary.i: workspaces/TestNewGame/Shared/Binary.c.i
 .PHONY : workspaces/TestNewGame/Shared/Binary.i
@@ -2577,13 +2577,13 @@ workspaces/TestNewGame/Shared/Binary.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Binary.c.s
 .PHONY : workspaces/TestNewGame/Shared/Binary.c.s
 
-workspaces/TestNewGame/Shared/Bitset.obj: workspaces/TestNewGame/Shared/Bitset.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Bitset.obj
+workspaces/TestNewGame/Shared/Bitset.o: workspaces/TestNewGame/Shared/Bitset.c.o
+.PHONY : workspaces/TestNewGame/Shared/Bitset.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Bitset.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Bitset.c.obj
+workspaces/TestNewGame/Shared/Bitset.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.o
+.PHONY : workspaces/TestNewGame/Shared/Bitset.c.o
 
 workspaces/TestNewGame/Shared/Bitset.i: workspaces/TestNewGame/Shared/Bitset.c.i
 .PHONY : workspaces/TestNewGame/Shared/Bitset.i
@@ -2601,13 +2601,13 @@ workspaces/TestNewGame/Shared/Bitset.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Bitset.c.s
 .PHONY : workspaces/TestNewGame/Shared/Bitset.c.s
 
-workspaces/TestNewGame/Shared/Component/Ai.obj: workspaces/TestNewGame/Shared/Component/Ai.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Ai.obj
+workspaces/TestNewGame/Shared/Component/Ai.o: workspaces/TestNewGame/Shared/Component/Ai.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Ai.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Component/Ai.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Ai.c.obj
+workspaces/TestNewGame/Shared/Component/Ai.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Ai.c.o
 
 workspaces/TestNewGame/Shared/Component/Ai.i: workspaces/TestNewGame/Shared/Component/Ai.c.i
 .PHONY : workspaces/TestNewGame/Shared/Component/Ai.i
@@ -2625,13 +2625,13 @@ workspaces/TestNewGame/Shared/Component/Ai.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Ai.c.s
 .PHONY : workspaces/TestNewGame/Shared/Component/Ai.c.s
 
-workspaces/TestNewGame/Shared/Component/Arena.obj: workspaces/TestNewGame/Shared/Component/Arena.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Arena.obj
+workspaces/TestNewGame/Shared/Component/Arena.o: workspaces/TestNewGame/Shared/Component/Arena.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Arena.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Component/Arena.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Arena.c.obj
+workspaces/TestNewGame/Shared/Component/Arena.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Arena.c.o
 
 workspaces/TestNewGame/Shared/Component/Arena.i: workspaces/TestNewGame/Shared/Component/Arena.c.i
 .PHONY : workspaces/TestNewGame/Shared/Component/Arena.i
@@ -2649,13 +2649,13 @@ workspaces/TestNewGame/Shared/Component/Arena.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Arena.c.s
 .PHONY : workspaces/TestNewGame/Shared/Component/Arena.c.s
 
-workspaces/TestNewGame/Shared/Component/Centipede.obj: workspaces/TestNewGame/Shared/Component/Centipede.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Centipede.obj
+workspaces/TestNewGame/Shared/Component/Centipede.o: workspaces/TestNewGame/Shared/Component/Centipede.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Centipede.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Component/Centipede.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Centipede.c.obj
+workspaces/TestNewGame/Shared/Component/Centipede.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Centipede.c.o
 
 workspaces/TestNewGame/Shared/Component/Centipede.i: workspaces/TestNewGame/Shared/Component/Centipede.c.i
 .PHONY : workspaces/TestNewGame/Shared/Component/Centipede.i
@@ -2673,13 +2673,13 @@ workspaces/TestNewGame/Shared/Component/Centipede.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Centipede.c.s
 .PHONY : workspaces/TestNewGame/Shared/Component/Centipede.c.s
 
-workspaces/TestNewGame/Shared/Component/Drop.obj: workspaces/TestNewGame/Shared/Component/Drop.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Drop.obj
+workspaces/TestNewGame/Shared/Component/Drop.o: workspaces/TestNewGame/Shared/Component/Drop.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Drop.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Component/Drop.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Drop.c.obj
+workspaces/TestNewGame/Shared/Component/Drop.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Drop.c.o
 
 workspaces/TestNewGame/Shared/Component/Drop.i: workspaces/TestNewGame/Shared/Component/Drop.c.i
 .PHONY : workspaces/TestNewGame/Shared/Component/Drop.i
@@ -2697,13 +2697,13 @@ workspaces/TestNewGame/Shared/Component/Drop.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Drop.c.s
 .PHONY : workspaces/TestNewGame/Shared/Component/Drop.c.s
 
-workspaces/TestNewGame/Shared/Component/Flower.obj: workspaces/TestNewGame/Shared/Component/Flower.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Flower.obj
+workspaces/TestNewGame/Shared/Component/Flower.o: workspaces/TestNewGame/Shared/Component/Flower.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Flower.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Component/Flower.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Flower.c.obj
+workspaces/TestNewGame/Shared/Component/Flower.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Flower.c.o
 
 workspaces/TestNewGame/Shared/Component/Flower.i: workspaces/TestNewGame/Shared/Component/Flower.c.i
 .PHONY : workspaces/TestNewGame/Shared/Component/Flower.i
@@ -2721,13 +2721,13 @@ workspaces/TestNewGame/Shared/Component/Flower.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Flower.c.s
 .PHONY : workspaces/TestNewGame/Shared/Component/Flower.c.s
 
-workspaces/TestNewGame/Shared/Component/Health.obj: workspaces/TestNewGame/Shared/Component/Health.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Health.obj
+workspaces/TestNewGame/Shared/Component/Health.o: workspaces/TestNewGame/Shared/Component/Health.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Health.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Component/Health.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Health.c.obj
+workspaces/TestNewGame/Shared/Component/Health.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Health.c.o
 
 workspaces/TestNewGame/Shared/Component/Health.i: workspaces/TestNewGame/Shared/Component/Health.c.i
 .PHONY : workspaces/TestNewGame/Shared/Component/Health.i
@@ -2745,13 +2745,13 @@ workspaces/TestNewGame/Shared/Component/Health.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Health.c.s
 .PHONY : workspaces/TestNewGame/Shared/Component/Health.c.s
 
-workspaces/TestNewGame/Shared/Component/Mob.obj: workspaces/TestNewGame/Shared/Component/Mob.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Mob.obj
+workspaces/TestNewGame/Shared/Component/Mob.o: workspaces/TestNewGame/Shared/Component/Mob.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Mob.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Component/Mob.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Mob.c.obj
+workspaces/TestNewGame/Shared/Component/Mob.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Mob.c.o
 
 workspaces/TestNewGame/Shared/Component/Mob.i: workspaces/TestNewGame/Shared/Component/Mob.c.i
 .PHONY : workspaces/TestNewGame/Shared/Component/Mob.i
@@ -2769,13 +2769,13 @@ workspaces/TestNewGame/Shared/Component/Mob.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Mob.c.s
 .PHONY : workspaces/TestNewGame/Shared/Component/Mob.c.s
 
-workspaces/TestNewGame/Shared/Component/Nest.obj: workspaces/TestNewGame/Shared/Component/Nest.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Nest.obj
+workspaces/TestNewGame/Shared/Component/Nest.o: workspaces/TestNewGame/Shared/Component/Nest.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Nest.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Component/Nest.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Nest.c.obj
+workspaces/TestNewGame/Shared/Component/Nest.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Nest.c.o
 
 workspaces/TestNewGame/Shared/Component/Nest.i: workspaces/TestNewGame/Shared/Component/Nest.c.i
 .PHONY : workspaces/TestNewGame/Shared/Component/Nest.i
@@ -2793,13 +2793,13 @@ workspaces/TestNewGame/Shared/Component/Nest.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Nest.c.s
 .PHONY : workspaces/TestNewGame/Shared/Component/Nest.c.s
 
-workspaces/TestNewGame/Shared/Component/Petal.obj: workspaces/TestNewGame/Shared/Component/Petal.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Petal.obj
+workspaces/TestNewGame/Shared/Component/Petal.o: workspaces/TestNewGame/Shared/Component/Petal.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Petal.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Component/Petal.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Petal.c.obj
+workspaces/TestNewGame/Shared/Component/Petal.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Petal.c.o
 
 workspaces/TestNewGame/Shared/Component/Petal.i: workspaces/TestNewGame/Shared/Component/Petal.c.i
 .PHONY : workspaces/TestNewGame/Shared/Component/Petal.i
@@ -2817,13 +2817,13 @@ workspaces/TestNewGame/Shared/Component/Petal.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Petal.c.s
 .PHONY : workspaces/TestNewGame/Shared/Component/Petal.c.s
 
-workspaces/TestNewGame/Shared/Component/Physical.obj: workspaces/TestNewGame/Shared/Component/Physical.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Physical.obj
+workspaces/TestNewGame/Shared/Component/Physical.o: workspaces/TestNewGame/Shared/Component/Physical.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Physical.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Component/Physical.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Physical.c.obj
+workspaces/TestNewGame/Shared/Component/Physical.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Physical.c.o
 
 workspaces/TestNewGame/Shared/Component/Physical.i: workspaces/TestNewGame/Shared/Component/Physical.c.i
 .PHONY : workspaces/TestNewGame/Shared/Component/Physical.i
@@ -2841,13 +2841,13 @@ workspaces/TestNewGame/Shared/Component/Physical.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Physical.c.s
 .PHONY : workspaces/TestNewGame/Shared/Component/Physical.c.s
 
-workspaces/TestNewGame/Shared/Component/PlayerInfo.obj: workspaces/TestNewGame/Shared/Component/PlayerInfo.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/PlayerInfo.obj
+workspaces/TestNewGame/Shared/Component/PlayerInfo.o: workspaces/TestNewGame/Shared/Component/PlayerInfo.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/PlayerInfo.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Component/PlayerInfo.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/PlayerInfo.c.obj
+workspaces/TestNewGame/Shared/Component/PlayerInfo.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/PlayerInfo.c.o
 
 workspaces/TestNewGame/Shared/Component/PlayerInfo.i: workspaces/TestNewGame/Shared/Component/PlayerInfo.c.i
 .PHONY : workspaces/TestNewGame/Shared/Component/PlayerInfo.i
@@ -2865,13 +2865,13 @@ workspaces/TestNewGame/Shared/Component/PlayerInfo.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/PlayerInfo.c.s
 .PHONY : workspaces/TestNewGame/Shared/Component/PlayerInfo.c.s
 
-workspaces/TestNewGame/Shared/Component/Relations.obj: workspaces/TestNewGame/Shared/Component/Relations.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Relations.obj
+workspaces/TestNewGame/Shared/Component/Relations.o: workspaces/TestNewGame/Shared/Component/Relations.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Relations.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Component/Relations.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Relations.c.obj
+workspaces/TestNewGame/Shared/Component/Relations.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Relations.c.o
 
 workspaces/TestNewGame/Shared/Component/Relations.i: workspaces/TestNewGame/Shared/Component/Relations.c.i
 .PHONY : workspaces/TestNewGame/Shared/Component/Relations.i
@@ -2889,13 +2889,13 @@ workspaces/TestNewGame/Shared/Component/Relations.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Relations.c.s
 .PHONY : workspaces/TestNewGame/Shared/Component/Relations.c.s
 
-workspaces/TestNewGame/Shared/Component/Web.obj: workspaces/TestNewGame/Shared/Component/Web.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Web.obj
+workspaces/TestNewGame/Shared/Component/Web.o: workspaces/TestNewGame/Shared/Component/Web.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Web.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Component/Web.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Component/Web.c.obj
+workspaces/TestNewGame/Shared/Component/Web.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.o
+.PHONY : workspaces/TestNewGame/Shared/Component/Web.c.o
 
 workspaces/TestNewGame/Shared/Component/Web.i: workspaces/TestNewGame/Shared/Component/Web.c.i
 .PHONY : workspaces/TestNewGame/Shared/Component/Web.i
@@ -2913,13 +2913,13 @@ workspaces/TestNewGame/Shared/Component/Web.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Component/Web.c.s
 .PHONY : workspaces/TestNewGame/Shared/Component/Web.c.s
 
-workspaces/TestNewGame/Shared/Crypto.obj: workspaces/TestNewGame/Shared/Crypto.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Crypto.obj
+workspaces/TestNewGame/Shared/Crypto.o: workspaces/TestNewGame/Shared/Crypto.c.o
+.PHONY : workspaces/TestNewGame/Shared/Crypto.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Crypto.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Crypto.c.obj
+workspaces/TestNewGame/Shared/Crypto.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.o
+.PHONY : workspaces/TestNewGame/Shared/Crypto.c.o
 
 workspaces/TestNewGame/Shared/Crypto.i: workspaces/TestNewGame/Shared/Crypto.c.i
 .PHONY : workspaces/TestNewGame/Shared/Crypto.i
@@ -2937,13 +2937,13 @@ workspaces/TestNewGame/Shared/Crypto.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Crypto.c.s
 .PHONY : workspaces/TestNewGame/Shared/Crypto.c.s
 
-workspaces/TestNewGame/Shared/SimulationCommon.obj: workspaces/TestNewGame/Shared/SimulationCommon.c.obj
-.PHONY : workspaces/TestNewGame/Shared/SimulationCommon.obj
+workspaces/TestNewGame/Shared/SimulationCommon.o: workspaces/TestNewGame/Shared/SimulationCommon.c.o
+.PHONY : workspaces/TestNewGame/Shared/SimulationCommon.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/SimulationCommon.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.obj
-.PHONY : workspaces/TestNewGame/Shared/SimulationCommon.c.obj
+workspaces/TestNewGame/Shared/SimulationCommon.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.o
+.PHONY : workspaces/TestNewGame/Shared/SimulationCommon.c.o
 
 workspaces/TestNewGame/Shared/SimulationCommon.i: workspaces/TestNewGame/Shared/SimulationCommon.c.i
 .PHONY : workspaces/TestNewGame/Shared/SimulationCommon.i
@@ -2961,13 +2961,13 @@ workspaces/TestNewGame/Shared/SimulationCommon.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/SimulationCommon.c.s
 .PHONY : workspaces/TestNewGame/Shared/SimulationCommon.c.s
 
-workspaces/TestNewGame/Shared/StaticData.obj: workspaces/TestNewGame/Shared/StaticData.c.obj
-.PHONY : workspaces/TestNewGame/Shared/StaticData.obj
+workspaces/TestNewGame/Shared/StaticData.o: workspaces/TestNewGame/Shared/StaticData.c.o
+.PHONY : workspaces/TestNewGame/Shared/StaticData.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/StaticData.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.obj
-.PHONY : workspaces/TestNewGame/Shared/StaticData.c.obj
+workspaces/TestNewGame/Shared/StaticData.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.o
+.PHONY : workspaces/TestNewGame/Shared/StaticData.c.o
 
 workspaces/TestNewGame/Shared/StaticData.i: workspaces/TestNewGame/Shared/StaticData.c.i
 .PHONY : workspaces/TestNewGame/Shared/StaticData.i
@@ -2985,13 +2985,13 @@ workspaces/TestNewGame/Shared/StaticData.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/StaticData.c.s
 .PHONY : workspaces/TestNewGame/Shared/StaticData.c.s
 
-workspaces/TestNewGame/Shared/Utilities.obj: workspaces/TestNewGame/Shared/Utilities.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Utilities.obj
+workspaces/TestNewGame/Shared/Utilities.o: workspaces/TestNewGame/Shared/Utilities.c.o
+.PHONY : workspaces/TestNewGame/Shared/Utilities.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Utilities.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Utilities.c.obj
+workspaces/TestNewGame/Shared/Utilities.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.o
+.PHONY : workspaces/TestNewGame/Shared/Utilities.c.o
 
 workspaces/TestNewGame/Shared/Utilities.i: workspaces/TestNewGame/Shared/Utilities.c.i
 .PHONY : workspaces/TestNewGame/Shared/Utilities.i
@@ -3009,13 +3009,13 @@ workspaces/TestNewGame/Shared/Utilities.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Utilities.c.s
 .PHONY : workspaces/TestNewGame/Shared/Utilities.c.s
 
-workspaces/TestNewGame/Shared/Vector.obj: workspaces/TestNewGame/Shared/Vector.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Vector.obj
+workspaces/TestNewGame/Shared/Vector.o: workspaces/TestNewGame/Shared/Vector.c.o
+.PHONY : workspaces/TestNewGame/Shared/Vector.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/Vector.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.obj
-.PHONY : workspaces/TestNewGame/Shared/Vector.c.obj
+workspaces/TestNewGame/Shared/Vector.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.o
+.PHONY : workspaces/TestNewGame/Shared/Vector.c.o
 
 workspaces/TestNewGame/Shared/Vector.i: workspaces/TestNewGame/Shared/Vector.c.i
 .PHONY : workspaces/TestNewGame/Shared/Vector.i
@@ -3033,13 +3033,13 @@ workspaces/TestNewGame/Shared/Vector.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/Vector.c.s
 .PHONY : workspaces/TestNewGame/Shared/Vector.c.s
 
-workspaces/TestNewGame/Shared/pb.obj: workspaces/TestNewGame/Shared/pb.c.obj
-.PHONY : workspaces/TestNewGame/Shared/pb.obj
+workspaces/TestNewGame/Shared/pb.o: workspaces/TestNewGame/Shared/pb.c.o
+.PHONY : workspaces/TestNewGame/Shared/pb.o
 
 # target to build an object file
-workspaces/TestNewGame/Shared/pb.c.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.obj
-.PHONY : workspaces/TestNewGame/Shared/pb.c.obj
+workspaces/TestNewGame/Shared/pb.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rrolf-client.dir/build.make CMakeFiles/rrolf-client.dir/workspaces/TestNewGame/Shared/pb.c.o
+.PHONY : workspaces/TestNewGame/Shared/pb.c.o
 
 workspaces/TestNewGame/Shared/pb.i: workspaces/TestNewGame/Shared/pb.c.i
 .PHONY : workspaces/TestNewGame/Shared/pb.i
@@ -3066,370 +3066,370 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... rrolf-client"
-	@echo "... Assets/Init.obj"
+	@echo "... Assets/Init.o"
 	@echo "... Assets/Init.i"
 	@echo "... Assets/Init.s"
-	@echo "... Assets/MapFeature/BeechTree.obj"
+	@echo "... Assets/MapFeature/BeechTree.o"
 	@echo "... Assets/MapFeature/BeechTree.i"
 	@echo "... Assets/MapFeature/BeechTree.s"
-	@echo "... Assets/MapFeature/Fern3.obj"
+	@echo "... Assets/MapFeature/Fern3.o"
 	@echo "... Assets/MapFeature/Fern3.i"
 	@echo "... Assets/MapFeature/Fern3.s"
-	@echo "... Assets/MapFeature/Moss.obj"
+	@echo "... Assets/MapFeature/Moss.o"
 	@echo "... Assets/MapFeature/Moss.i"
 	@echo "... Assets/MapFeature/Moss.s"
-	@echo "... Assets/MapFeature/PalmTree.obj"
+	@echo "... Assets/MapFeature/PalmTree.o"
 	@echo "... Assets/MapFeature/PalmTree.i"
 	@echo "... Assets/MapFeature/PalmTree.s"
-	@echo "... Assets/MapFeature/WaterLettuce.obj"
+	@echo "... Assets/MapFeature/WaterLettuce.o"
 	@echo "... Assets/MapFeature/WaterLettuce.i"
 	@echo "... Assets/MapFeature/WaterLettuce.s"
-	@echo "... Assets/Mob/Ankylosaurus.obj"
+	@echo "... Assets/Mob/Ankylosaurus.o"
 	@echo "... Assets/Mob/Ankylosaurus.i"
 	@echo "... Assets/Mob/Ankylosaurus.s"
-	@echo "... Assets/Mob/Ant.obj"
+	@echo "... Assets/Mob/Ant.o"
 	@echo "... Assets/Mob/Ant.i"
 	@echo "... Assets/Mob/Ant.s"
-	@echo "... Assets/Mob/Beehive.obj"
+	@echo "... Assets/Mob/Beehive.o"
 	@echo "... Assets/Mob/Beehive.i"
 	@echo "... Assets/Mob/Beehive.s"
-	@echo "... Assets/Mob/Dakotaraptor.obj"
+	@echo "... Assets/Mob/Dakotaraptor.o"
 	@echo "... Assets/Mob/Dakotaraptor.i"
 	@echo "... Assets/Mob/Dakotaraptor.s"
-	@echo "... Assets/Mob/Dragonfly.obj"
+	@echo "... Assets/Mob/Dragonfly.o"
 	@echo "... Assets/Mob/Dragonfly.i"
 	@echo "... Assets/Mob/Dragonfly.s"
-	@echo "... Assets/Mob/Edmontosaurus.obj"
+	@echo "... Assets/Mob/Edmontosaurus.o"
 	@echo "... Assets/Mob/Edmontosaurus.i"
 	@echo "... Assets/Mob/Edmontosaurus.s"
-	@echo "... Assets/Mob/Fern.obj"
+	@echo "... Assets/Mob/Fern.o"
 	@echo "... Assets/Mob/Fern.i"
 	@echo "... Assets/Mob/Fern.s"
-	@echo "... Assets/Mob/Honeybee.obj"
+	@echo "... Assets/Mob/Honeybee.o"
 	@echo "... Assets/Mob/Honeybee.i"
 	@echo "... Assets/Mob/Honeybee.s"
-	@echo "... Assets/Mob/Hornet.obj"
+	@echo "... Assets/Mob/Hornet.o"
 	@echo "... Assets/Mob/Hornet.i"
 	@echo "... Assets/Mob/Hornet.s"
-	@echo "... Assets/Mob/HouseCentipede.obj"
+	@echo "... Assets/Mob/HouseCentipede.o"
 	@echo "... Assets/Mob/HouseCentipede.i"
 	@echo "... Assets/Mob/HouseCentipede.s"
-	@echo "... Assets/Mob/Kelp.obj"
+	@echo "... Assets/Mob/Kelp.o"
 	@echo "... Assets/Mob/Kelp.i"
 	@echo "... Assets/Mob/Kelp.s"
-	@echo "... Assets/Mob/KingMackarel.obj"
+	@echo "... Assets/Mob/KingMackarel.o"
 	@echo "... Assets/Mob/KingMackarel.i"
 	@echo "... Assets/Mob/KingMackarel.s"
-	@echo "... Assets/Mob/Lanternfly.obj"
+	@echo "... Assets/Mob/Lanternfly.o"
 	@echo "... Assets/Mob/Lanternfly.i"
 	@echo "... Assets/Mob/Lanternfly.s"
-	@echo "... Assets/Mob/Meteor.obj"
+	@echo "... Assets/Mob/Meteor.o"
 	@echo "... Assets/Mob/Meteor.i"
 	@echo "... Assets/Mob/Meteor.s"
-	@echo "... Assets/Mob/Ornithomimus.obj"
+	@echo "... Assets/Mob/Ornithomimus.o"
 	@echo "... Assets/Mob/Ornithomimus.i"
 	@echo "... Assets/Mob/Ornithomimus.s"
-	@echo "... Assets/Mob/Pachycephalosaurus.obj"
+	@echo "... Assets/Mob/Pachycephalosaurus.o"
 	@echo "... Assets/Mob/Pachycephalosaurus.i"
 	@echo "... Assets/Mob/Pachycephalosaurus.s"
-	@echo "... Assets/Mob/Pectinodon.obj"
+	@echo "... Assets/Mob/Pectinodon.o"
 	@echo "... Assets/Mob/Pectinodon.i"
 	@echo "... Assets/Mob/Pectinodon.s"
-	@echo "... Assets/Mob/Pteranodon.obj"
+	@echo "... Assets/Mob/Pteranodon.o"
 	@echo "... Assets/Mob/Pteranodon.i"
 	@echo "... Assets/Mob/Pteranodon.s"
-	@echo "... Assets/Mob/Quetzalcoatlus.obj"
+	@echo "... Assets/Mob/Quetzalcoatlus.o"
 	@echo "... Assets/Mob/Quetzalcoatlus.i"
 	@echo "... Assets/Mob/Quetzalcoatlus.s"
-	@echo "... Assets/Mob/Rex.obj"
+	@echo "... Assets/Mob/Rex.o"
 	@echo "... Assets/Mob/Rex.i"
 	@echo "... Assets/Mob/Rex.s"
-	@echo "... Assets/Mob/SeaSnail.obj"
+	@echo "... Assets/Mob/SeaSnail.o"
 	@echo "... Assets/Mob/SeaSnail.i"
 	@echo "... Assets/Mob/SeaSnail.s"
-	@echo "... Assets/Mob/Seagull.obj"
+	@echo "... Assets/Mob/Seagull.o"
 	@echo "... Assets/Mob/Seagull.i"
 	@echo "... Assets/Mob/Seagull.s"
-	@echo "... Assets/Mob/Spider.obj"
+	@echo "... Assets/Mob/Spider.o"
 	@echo "... Assets/Mob/Spider.i"
 	@echo "... Assets/Mob/Spider.s"
-	@echo "... Assets/Mob/Tree.obj"
+	@echo "... Assets/Mob/Tree.o"
 	@echo "... Assets/Mob/Tree.i"
 	@echo "... Assets/Mob/Tree.s"
-	@echo "... Assets/Mob/Triceratops.obj"
+	@echo "... Assets/Mob/Triceratops.o"
 	@echo "... Assets/Mob/Triceratops.i"
 	@echo "... Assets/Mob/Triceratops.s"
-	@echo "... Assets/RenderMisc.obj"
+	@echo "... Assets/RenderMisc.o"
 	@echo "... Assets/RenderMisc.i"
 	@echo "... Assets/RenderMisc.s"
-	@echo "... Assets/RenderMobs.obj"
+	@echo "... Assets/RenderMobs.o"
 	@echo "... Assets/RenderMobs.i"
 	@echo "... Assets/RenderMobs.s"
-	@echo "... Assets/RenderPetals.obj"
+	@echo "... Assets/RenderPetals.o"
 	@echo "... Assets/RenderPetals.i"
 	@echo "... Assets/RenderPetals.s"
-	@echo "... Assets/RenderRarityBackground.obj"
+	@echo "... Assets/RenderRarityBackground.o"
 	@echo "... Assets/RenderRarityBackground.i"
 	@echo "... Assets/RenderRarityBackground.s"
-	@echo "... Assets/RenderText.obj"
+	@echo "... Assets/RenderText.o"
 	@echo "... Assets/RenderText.i"
 	@echo "... Assets/RenderText.s"
-	@echo "... Assets/Tile/CustomWall.obj"
+	@echo "... Assets/Tile/CustomWall.o"
 	@echo "... Assets/Tile/CustomWall.i"
 	@echo "... Assets/Tile/CustomWall.s"
-	@echo "... Assets/Tile/Garden.obj"
+	@echo "... Assets/Tile/Garden.o"
 	@echo "... Assets/Tile/Garden.i"
 	@echo "... Assets/Tile/Garden.s"
-	@echo "... Assets/Tile/HellCreek.obj"
+	@echo "... Assets/Tile/HellCreek.o"
 	@echo "... Assets/Tile/HellCreek.i"
 	@echo "... Assets/Tile/HellCreek.s"
-	@echo "... Assets/Tile/Ocean.obj"
+	@echo "... Assets/Tile/Ocean.o"
 	@echo "... Assets/Tile/Ocean.i"
 	@echo "... Assets/Tile/Ocean.s"
-	@echo "... DOM.obj"
+	@echo "... DOM.o"
 	@echo "... DOM.i"
 	@echo "... DOM.s"
-	@echo "... Game.obj"
+	@echo "... Game.o"
 	@echo "... Game.i"
 	@echo "... Game.s"
-	@echo "... InputData.obj"
+	@echo "... InputData.o"
 	@echo "... InputData.i"
 	@echo "... InputData.s"
-	@echo "... Main.obj"
+	@echo "... Main.o"
 	@echo "... Main.i"
 	@echo "... Main.s"
-	@echo "... Mobile.obj"
+	@echo "... Mobile.o"
 	@echo "... Mobile.i"
 	@echo "... Mobile.s"
-	@echo "... Oauth2.obj"
+	@echo "... Oauth2.o"
 	@echo "... Oauth2.i"
 	@echo "... Oauth2.s"
-	@echo "... Particle.obj"
+	@echo "... Particle.o"
 	@echo "... Particle.i"
 	@echo "... Particle.s"
-	@echo "... Renderer/Common.obj"
+	@echo "... Renderer/Common.o"
 	@echo "... Renderer/Common.i"
 	@echo "... Renderer/Common.s"
-	@echo "... Renderer/RenderArena.obj"
+	@echo "... Renderer/RenderArena.o"
 	@echo "... Renderer/RenderArena.i"
 	@echo "... Renderer/RenderArena.s"
-	@echo "... Renderer/RenderDrop.obj"
+	@echo "... Renderer/RenderDrop.o"
 	@echo "... Renderer/RenderDrop.i"
 	@echo "... Renderer/RenderDrop.s"
-	@echo "... Renderer/RenderFlower.obj"
+	@echo "... Renderer/RenderFlower.o"
 	@echo "... Renderer/RenderFlower.i"
 	@echo "... Renderer/RenderFlower.s"
-	@echo "... Renderer/RenderHealth.obj"
+	@echo "... Renderer/RenderHealth.o"
 	@echo "... Renderer/RenderHealth.i"
 	@echo "... Renderer/RenderHealth.s"
-	@echo "... Renderer/RenderMob.obj"
+	@echo "... Renderer/RenderMob.o"
 	@echo "... Renderer/RenderMob.i"
 	@echo "... Renderer/RenderMob.s"
-	@echo "... Renderer/RenderNest.obj"
+	@echo "... Renderer/RenderNest.o"
 	@echo "... Renderer/RenderNest.i"
 	@echo "... Renderer/RenderNest.s"
-	@echo "... Renderer/RenderPetal.obj"
+	@echo "... Renderer/RenderPetal.o"
 	@echo "... Renderer/RenderPetal.i"
 	@echo "... Renderer/RenderPetal.s"
-	@echo "... Renderer/RenderWeb.obj"
+	@echo "... Renderer/RenderWeb.o"
 	@echo "... Renderer/RenderWeb.i"
 	@echo "... Renderer/RenderWeb.s"
-	@echo "... Renderer/Wasm.obj"
+	@echo "... Renderer/Wasm.o"
 	@echo "... Renderer/Wasm.i"
 	@echo "... Renderer/Wasm.s"
-	@echo "... Simulation.obj"
+	@echo "... Simulation.o"
 	@echo "... Simulation.i"
 	@echo "... Simulation.s"
-	@echo "... Socket.obj"
+	@echo "... Socket.o"
 	@echo "... Socket.i"
 	@echo "... Socket.s"
-	@echo "... Storage.obj"
+	@echo "... Storage.o"
 	@echo "... Storage.i"
 	@echo "... Storage.s"
-	@echo "... System/DeletionAnimation.obj"
+	@echo "... System/DeletionAnimation.o"
 	@echo "... System/DeletionAnimation.i"
 	@echo "... System/DeletionAnimation.s"
-	@echo "... System/Interpolation.obj"
+	@echo "... System/Interpolation.o"
 	@echo "... System/Interpolation.i"
 	@echo "... System/Interpolation.s"
-	@echo "... System/ParticleRender.obj"
+	@echo "... System/ParticleRender.o"
 	@echo "... System/ParticleRender.i"
 	@echo "... System/ParticleRender.s"
-	@echo "... Ui/Button.obj"
+	@echo "... Ui/Button.o"
 	@echo "... Ui/Button.i"
 	@echo "... Ui/Button.s"
-	@echo "... Ui/ChooseElement.obj"
+	@echo "... Ui/ChooseElement.o"
 	@echo "... Ui/ChooseElement.i"
 	@echo "... Ui/ChooseElement.s"
-	@echo "... Ui/CloseButton.obj"
+	@echo "... Ui/CloseButton.o"
 	@echo "... Ui/CloseButton.i"
 	@echo "... Ui/CloseButton.s"
-	@echo "... Ui/Container.obj"
+	@echo "... Ui/Container.o"
 	@echo "... Ui/Container.i"
 	@echo "... Ui/Container.s"
-	@echo "... Ui/Element.obj"
+	@echo "... Ui/Element.o"
 	@echo "... Ui/Element.i"
 	@echo "... Ui/Element.s"
-	@echo "... Ui/Engine.obj"
+	@echo "... Ui/Engine.o"
 	@echo "... Ui/Engine.i"
 	@echo "... Ui/Engine.s"
-	@echo "... Ui/InGame/AntiAfk.obj"
+	@echo "... Ui/InGame/AntiAfk.o"
 	@echo "... Ui/InGame/AntiAfk.i"
 	@echo "... Ui/InGame/AntiAfk.s"
-	@echo "... Ui/InGame/Chat.obj"
+	@echo "... Ui/InGame/Chat.o"
 	@echo "... Ui/InGame/Chat.i"
 	@echo "... Ui/InGame/Chat.s"
-	@echo "... Ui/InGame/Deathscreen.obj"
+	@echo "... Ui/InGame/Deathscreen.o"
 	@echo "... Ui/InGame/Deathscreen.i"
 	@echo "... Ui/InGame/Deathscreen.s"
-	@echo "... Ui/InGame/Loadout.obj"
+	@echo "... Ui/InGame/Loadout.o"
 	@echo "... Ui/InGame/Loadout.i"
 	@echo "... Ui/InGame/Loadout.s"
-	@echo "... Ui/InGame/LoadoutDrag.obj"
+	@echo "... Ui/InGame/LoadoutDrag.o"
 	@echo "... Ui/InGame/LoadoutDrag.i"
 	@echo "... Ui/InGame/LoadoutDrag.s"
-	@echo "... Ui/InGame/Minimap.obj"
+	@echo "... Ui/InGame/Minimap.o"
 	@echo "... Ui/InGame/Minimap.i"
 	@echo "... Ui/InGame/Minimap.s"
-	@echo "... Ui/InGame/PetalsCollected.obj"
+	@echo "... Ui/InGame/PetalsCollected.o"
 	@echo "... Ui/InGame/PetalsCollected.i"
 	@echo "... Ui/InGame/PetalsCollected.s"
-	@echo "... Ui/InGame/SpongeDisplay.obj"
+	@echo "... Ui/InGame/SpongeDisplay.o"
 	@echo "... Ui/InGame/SpongeDisplay.i"
 	@echo "... Ui/InGame/SpongeDisplay.s"
-	@echo "... Ui/InGame/Squad.obj"
+	@echo "... Ui/InGame/Squad.o"
 	@echo "... Ui/InGame/Squad.i"
 	@echo "... Ui/InGame/Squad.s"
-	@echo "... Ui/InGame/WaveTimer.obj"
+	@echo "... Ui/InGame/WaveTimer.o"
 	@echo "... Ui/InGame/WaveTimer.i"
 	@echo "... Ui/InGame/WaveTimer.s"
-	@echo "... Ui/ScrollContainer.obj"
+	@echo "... Ui/ScrollContainer.o"
 	@echo "... Ui/ScrollContainer.i"
 	@echo "... Ui/ScrollContainer.s"
-	@echo "... Ui/Slider.obj"
+	@echo "... Ui/Slider.o"
 	@echo "... Ui/Slider.i"
 	@echo "... Ui/Slider.s"
-	@echo "... Ui/Text.obj"
+	@echo "... Ui/Text.o"
 	@echo "... Ui/Text.i"
 	@echo "... Ui/Text.s"
-	@echo "... Ui/TextInput.obj"
+	@echo "... Ui/TextInput.o"
 	@echo "... Ui/TextInput.i"
 	@echo "... Ui/TextInput.s"
-	@echo "... Ui/TitleScreen/Account.obj"
+	@echo "... Ui/TitleScreen/Account.o"
 	@echo "... Ui/TitleScreen/Account.i"
 	@echo "... Ui/TitleScreen/Account.s"
-	@echo "... Ui/TitleScreen/BiomeButton.obj"
+	@echo "... Ui/TitleScreen/BiomeButton.o"
 	@echo "... Ui/TitleScreen/BiomeButton.i"
 	@echo "... Ui/TitleScreen/BiomeButton.s"
-	@echo "... Ui/TitleScreen/Crafting.obj"
+	@echo "... Ui/TitleScreen/Crafting.o"
 	@echo "... Ui/TitleScreen/Crafting.i"
 	@echo "... Ui/TitleScreen/Crafting.s"
-	@echo "... Ui/TitleScreen/DevSquadPanel.obj"
+	@echo "... Ui/TitleScreen/DevSquadPanel.o"
 	@echo "... Ui/TitleScreen/DevSquadPanel.i"
 	@echo "... Ui/TitleScreen/DevSquadPanel.s"
-	@echo "... Ui/TitleScreen/Discord.obj"
+	@echo "... Ui/TitleScreen/Discord.o"
 	@echo "... Ui/TitleScreen/Discord.i"
 	@echo "... Ui/TitleScreen/Discord.s"
-	@echo "... Ui/TitleScreen/Fullscreen.obj"
+	@echo "... Ui/TitleScreen/Fullscreen.o"
 	@echo "... Ui/TitleScreen/Fullscreen.i"
 	@echo "... Ui/TitleScreen/Fullscreen.s"
-	@echo "... Ui/TitleScreen/Gardn.obj"
+	@echo "... Ui/TitleScreen/Gardn.o"
 	@echo "... Ui/TitleScreen/Gardn.i"
 	@echo "... Ui/TitleScreen/Gardn.s"
-	@echo "... Ui/TitleScreen/Github.obj"
+	@echo "... Ui/TitleScreen/Github.o"
 	@echo "... Ui/TitleScreen/Github.i"
 	@echo "... Ui/TitleScreen/Github.s"
-	@echo "... Ui/TitleScreen/Inventory.obj"
+	@echo "... Ui/TitleScreen/Inventory.o"
 	@echo "... Ui/TitleScreen/Inventory.i"
 	@echo "... Ui/TitleScreen/Inventory.s"
-	@echo "... Ui/TitleScreen/LevelBar.obj"
+	@echo "... Ui/TitleScreen/LevelBar.o"
 	@echo "... Ui/TitleScreen/LevelBar.i"
 	@echo "... Ui/TitleScreen/LevelBar.s"
-	@echo "... Ui/TitleScreen/MobGallery.obj"
+	@echo "... Ui/TitleScreen/MobGallery.o"
 	@echo "... Ui/TitleScreen/MobGallery.i"
 	@echo "... Ui/TitleScreen/MobGallery.s"
-	@echo "... Ui/TitleScreen/Settings.obj"
+	@echo "... Ui/TitleScreen/Settings.o"
 	@echo "... Ui/TitleScreen/Settings.i"
 	@echo "... Ui/TitleScreen/Settings.s"
-	@echo "... Ui/TitleScreen/Squad.obj"
+	@echo "... Ui/TitleScreen/Squad.o"
 	@echo "... Ui/TitleScreen/Squad.i"
 	@echo "... Ui/TitleScreen/Squad.s"
-	@echo "... Ui/ToggleBox.obj"
+	@echo "... Ui/ToggleBox.o"
 	@echo "... Ui/ToggleBox.i"
 	@echo "... Ui/ToggleBox.s"
-	@echo "... Ui/Tooltip/Mob.obj"
+	@echo "... Ui/Tooltip/Mob.o"
 	@echo "... Ui/Tooltip/Mob.i"
 	@echo "... Ui/Tooltip/Mob.s"
-	@echo "... Ui/Tooltip/Petal.obj"
+	@echo "... Ui/Tooltip/Petal.o"
 	@echo "... Ui/Tooltip/Petal.i"
 	@echo "... Ui/Tooltip/Petal.s"
-	@echo "... Ui/Tooltip/Squad.obj"
+	@echo "... Ui/Tooltip/Squad.o"
 	@echo "... Ui/Tooltip/Squad.i"
 	@echo "... Ui/Tooltip/Squad.s"
-	@echo "... workspaces/TestNewGame/Shared/Api.obj"
+	@echo "... workspaces/TestNewGame/Shared/Api.o"
 	@echo "... workspaces/TestNewGame/Shared/Api.i"
 	@echo "... workspaces/TestNewGame/Shared/Api.s"
-	@echo "... workspaces/TestNewGame/Shared/Binary.obj"
+	@echo "... workspaces/TestNewGame/Shared/Binary.o"
 	@echo "... workspaces/TestNewGame/Shared/Binary.i"
 	@echo "... workspaces/TestNewGame/Shared/Binary.s"
-	@echo "... workspaces/TestNewGame/Shared/Bitset.obj"
+	@echo "... workspaces/TestNewGame/Shared/Bitset.o"
 	@echo "... workspaces/TestNewGame/Shared/Bitset.i"
 	@echo "... workspaces/TestNewGame/Shared/Bitset.s"
-	@echo "... workspaces/TestNewGame/Shared/Component/Ai.obj"
+	@echo "... workspaces/TestNewGame/Shared/Component/Ai.o"
 	@echo "... workspaces/TestNewGame/Shared/Component/Ai.i"
 	@echo "... workspaces/TestNewGame/Shared/Component/Ai.s"
-	@echo "... workspaces/TestNewGame/Shared/Component/Arena.obj"
+	@echo "... workspaces/TestNewGame/Shared/Component/Arena.o"
 	@echo "... workspaces/TestNewGame/Shared/Component/Arena.i"
 	@echo "... workspaces/TestNewGame/Shared/Component/Arena.s"
-	@echo "... workspaces/TestNewGame/Shared/Component/Centipede.obj"
+	@echo "... workspaces/TestNewGame/Shared/Component/Centipede.o"
 	@echo "... workspaces/TestNewGame/Shared/Component/Centipede.i"
 	@echo "... workspaces/TestNewGame/Shared/Component/Centipede.s"
-	@echo "... workspaces/TestNewGame/Shared/Component/Drop.obj"
+	@echo "... workspaces/TestNewGame/Shared/Component/Drop.o"
 	@echo "... workspaces/TestNewGame/Shared/Component/Drop.i"
 	@echo "... workspaces/TestNewGame/Shared/Component/Drop.s"
-	@echo "... workspaces/TestNewGame/Shared/Component/Flower.obj"
+	@echo "... workspaces/TestNewGame/Shared/Component/Flower.o"
 	@echo "... workspaces/TestNewGame/Shared/Component/Flower.i"
 	@echo "... workspaces/TestNewGame/Shared/Component/Flower.s"
-	@echo "... workspaces/TestNewGame/Shared/Component/Health.obj"
+	@echo "... workspaces/TestNewGame/Shared/Component/Health.o"
 	@echo "... workspaces/TestNewGame/Shared/Component/Health.i"
 	@echo "... workspaces/TestNewGame/Shared/Component/Health.s"
-	@echo "... workspaces/TestNewGame/Shared/Component/Mob.obj"
+	@echo "... workspaces/TestNewGame/Shared/Component/Mob.o"
 	@echo "... workspaces/TestNewGame/Shared/Component/Mob.i"
 	@echo "... workspaces/TestNewGame/Shared/Component/Mob.s"
-	@echo "... workspaces/TestNewGame/Shared/Component/Nest.obj"
+	@echo "... workspaces/TestNewGame/Shared/Component/Nest.o"
 	@echo "... workspaces/TestNewGame/Shared/Component/Nest.i"
 	@echo "... workspaces/TestNewGame/Shared/Component/Nest.s"
-	@echo "... workspaces/TestNewGame/Shared/Component/Petal.obj"
+	@echo "... workspaces/TestNewGame/Shared/Component/Petal.o"
 	@echo "... workspaces/TestNewGame/Shared/Component/Petal.i"
 	@echo "... workspaces/TestNewGame/Shared/Component/Petal.s"
-	@echo "... workspaces/TestNewGame/Shared/Component/Physical.obj"
+	@echo "... workspaces/TestNewGame/Shared/Component/Physical.o"
 	@echo "... workspaces/TestNewGame/Shared/Component/Physical.i"
 	@echo "... workspaces/TestNewGame/Shared/Component/Physical.s"
-	@echo "... workspaces/TestNewGame/Shared/Component/PlayerInfo.obj"
+	@echo "... workspaces/TestNewGame/Shared/Component/PlayerInfo.o"
 	@echo "... workspaces/TestNewGame/Shared/Component/PlayerInfo.i"
 	@echo "... workspaces/TestNewGame/Shared/Component/PlayerInfo.s"
-	@echo "... workspaces/TestNewGame/Shared/Component/Relations.obj"
+	@echo "... workspaces/TestNewGame/Shared/Component/Relations.o"
 	@echo "... workspaces/TestNewGame/Shared/Component/Relations.i"
 	@echo "... workspaces/TestNewGame/Shared/Component/Relations.s"
-	@echo "... workspaces/TestNewGame/Shared/Component/Web.obj"
+	@echo "... workspaces/TestNewGame/Shared/Component/Web.o"
 	@echo "... workspaces/TestNewGame/Shared/Component/Web.i"
 	@echo "... workspaces/TestNewGame/Shared/Component/Web.s"
-	@echo "... workspaces/TestNewGame/Shared/Crypto.obj"
+	@echo "... workspaces/TestNewGame/Shared/Crypto.o"
 	@echo "... workspaces/TestNewGame/Shared/Crypto.i"
 	@echo "... workspaces/TestNewGame/Shared/Crypto.s"
-	@echo "... workspaces/TestNewGame/Shared/SimulationCommon.obj"
+	@echo "... workspaces/TestNewGame/Shared/SimulationCommon.o"
 	@echo "... workspaces/TestNewGame/Shared/SimulationCommon.i"
 	@echo "... workspaces/TestNewGame/Shared/SimulationCommon.s"
-	@echo "... workspaces/TestNewGame/Shared/StaticData.obj"
+	@echo "... workspaces/TestNewGame/Shared/StaticData.o"
 	@echo "... workspaces/TestNewGame/Shared/StaticData.i"
 	@echo "... workspaces/TestNewGame/Shared/StaticData.s"
-	@echo "... workspaces/TestNewGame/Shared/Utilities.obj"
+	@echo "... workspaces/TestNewGame/Shared/Utilities.o"
 	@echo "... workspaces/TestNewGame/Shared/Utilities.i"
 	@echo "... workspaces/TestNewGame/Shared/Utilities.s"
-	@echo "... workspaces/TestNewGame/Shared/Vector.obj"
+	@echo "... workspaces/TestNewGame/Shared/Vector.o"
 	@echo "... workspaces/TestNewGame/Shared/Vector.i"
 	@echo "... workspaces/TestNewGame/Shared/Vector.s"
-	@echo "... workspaces/TestNewGame/Shared/pb.obj"
+	@echo "... workspaces/TestNewGame/Shared/pb.o"
 	@echo "... workspaces/TestNewGame/Shared/pb.i"
 	@echo "... workspaces/TestNewGame/Shared/pb.s"
 .PHONY : help

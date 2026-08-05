@@ -33,7 +33,7 @@
 #include <Shared/pb.h>
 #include <Shared/MagicNumber.h>
 
-double CRAFT_XP_GAINS[rr_rarity_id_max - 1] = {1, 5, 25, 125, 500, 2500, 12500, 50000, 250000, 1000000, 5000000, 25000000, 125000000, 500000000, 2500000000, 10000000000};
+double CRAFT_XP_GAINS[rr_rarity_id_max] = {1, 5, 25, 125, 500, 2500, 12500, 50000, 250000, 1000000, 125000000, 10000000000};
 
 void rr_server_client_init(struct rr_server_client *this)
 {
@@ -187,7 +187,7 @@ void rr_server_client_craft_petal(struct rr_server_client *this,
                                   struct rr_server *server, uint8_t id,
                                   uint8_t rarity, uint32_t count)
 {
-    if (id >= rr_petal_id_max || rarity >= rr_rarity_id_max - 1)
+    if (id >= rr_petal_id_max || rarity > rr_rarity_id_eternal)
         return;
     if (count < 5)
         return;
